@@ -12,11 +12,17 @@ mods/
     textures/
 ```
 
+## Mods
+
+- [Balanced Pig Mixer](mods/FS25_PigMixerUABaseGameBalancedRecipe) makes pig feed from any combination of the 12 base-game pig-feed crops in the vanilla ratios. Original mod by Alexander_Tarasenko. Modified by Lemmiwinkzzzz.
+
 ## Add a mod
 
 1. Create a folder under `mods/` with a unique name such as `FS25_ExampleMod`.
 2. Put `modDesc.xml` at the top of that folder and preserve the mod's internal file paths.
 3. Set the mod's version in its own `modDesc.xml` so it can be updated independently.
+
+Use `Lemmiwinkzzzz` for the `<author>` field on new and modified mod entries. For a modified mod, name the original creator and credit Lemmiwinkzzzz as the modifier in each localized description.
 
 ## Package a mod
 

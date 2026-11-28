@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="pigMixerUABalancedProductionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>
+			<en>Pig Feed Production (Base Game Balanced)</en>
+			<de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
+			<uk>Виробництво корму для свиней (базова суміш)</uk>
+		</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+        </functions>
+        <image>store_PigMixerUA.dds</image>
+        <price>36000</price>
+		<dailyUpkeep>10</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>		
+        <vertexBufferMemoryUsage>657664</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>118784</indexBufferMemoryUsage>
+        <textureMemoryUsage>6684672</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+    <base>
+        <filename>PigMixerUA.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+		<boughtWithFarmland>true</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testAreaStart01" endNode="testAreaEnd01" />
+        </testAreas>
+        <sounds>
+            <place template="smallImp"/>
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearAreaStart01" widthNode="clearAreaWidth01" heightNode="clearAreaHeight01"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+            <levelArea startNode="levelAreaStart01" widthNode="levelAreaWidth01" heightNode="levelAreaHeight01"/>
+        </levelAreas>
+
+        <paintAreas></paintAreas>
+    </leveling>
+
+    <indoorAreas>
+        <indoorArea startNode="indoorAreaStart01" widthNode="indoorAreaWidth01" heightNode="indoorAreaHeight01"/>
+    </indoorAreas>
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01"/>
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateAreaStart01" endNode="tipOcclusionUpdateAreaEnd01"/>
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="unloadTriggerMarker" teleportNode="playerTriggerMarker" />
+    </hotspots>
+
+    <triggerMarkers>
+        <triggerMarker node="warningStripes01"/>        
+        <triggerMarker node="unloadTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconUnload.i3d"/>
+        <triggerMarker node="playerTriggerMarker" adjustToGround="true" filename="$data/shared/assets/marker/markerIconWrench.i3d"/>
+        <triggerMarker node="loadTriggerMarker"   adjustToGround="true" filename="$data/shared/assets/marker/markerIconLoad.i3d" />
+    </triggerMarkers>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="balanced_pig_feed" name="$l10n_balancedPigFeedRecipe" cyclesPerHour="10" costsPerActiveHour="1">
+                <inputs>
+                    <!-- Listed amounts are one example; only the category totals are fixed. -->
+                    <!-- Base: 250 L -->
+                    <input fillType="MAIZE" amount="125" />
+                    <input fillType="SORGHUM" amount="125" />
+                    <!-- Grain: 125 L -->
+                    <input fillType="WHEAT" amount="62.5" />
+                    <input fillType="BARLEY" amount="62.5" />
+                    <!-- Protein: 100 L -->
+                    <input fillType="SOYBEAN" amount="40" />
+                    <input fillType="CANOLA" amount="30" />
+                    <input fillType="SUNFLOWER" amount="30" />
+                    <!-- Roots: 25 L -->
+                    <input fillType="POTATO" amount="5" />
+                    <input fillType="SUGARBEET" amount="5" />
+                    <input fillType="CARROT" amount="5" />
+                    <input fillType="PARSNIP" amount="5" />
+                    <input fillType="BEETROOT" amount="5" />
+                </inputs>
+                <outputs>
+                    <output fillType="PIGFOOD" amount="500" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage isExtension="false" fillLevelSyncThreshold="50">
+            <capacity fillType="MAIZE" capacity="100000" />
+            <capacity fillType="SORGHUM" capacity="100000" />
+            <capacity fillType="WHEAT" capacity="100000" />
+            <capacity fillType="BARLEY" capacity="100000" />
+            <capacity fillType="SOYBEAN" capacity="100000" />
+            <capacity fillType="CANOLA" capacity="100000" />
+            <capacity fillType="SUNFLOWER" capacity="100000" />
+            <capacity fillType="POTATO" capacity="100000" />
+            <capacity fillType="SUGARBEET" capacity="100000" />
+            <capacity fillType="CARROT" capacity="100000" />
+            <capacity fillType="PARSNIP" capacity="100000" />
+            <capacity fillType="BEETROOT" capacity="100000" />
+            <capacity fillType="PIGFOOD" capacity="150000" />
+        
+			<dynamicFillPlane node="bunkerFillVolume" allSidePlanes="false" maxAllowedHeapAngle="10" maxDelta="0.3" defaultFillType="PIGFOOD" />
+		</storage>
+
+        <sellingStation node="sellingStation" appearsOnStats="false" allowMissions="false" supportsExtension="false" hideFromPricesMenu="true">
+            <unloadTrigger exactFillRootNode="exactFillNode" aiNode="unloadTriggerAINode" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT"/>
+			<palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT"/>
+		</sellingStation>
+
+        <loadingStation node="loadingStation" supportsExtension="false">
+            <loadTrigger triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillTypes="PIGFOOD" fillLitersPerSecond="2000" >
+			
+				<sounds>
+                    <loading template="silosActive" />
+                </sounds>
+			</loadTrigger>
+        </loadingStation>
+		
+		<sounds>
+			<active template="silageMixLoop01" linkNode="soundNode" innerRadius="5.00" outerRadius="45.00" fadeIn="0.3" fadeOut="0.3" volumeScale="2.0" loops="0"/>
+        </sounds>
+		
+        <playerTrigger node="playerTrigger" />
+        
+		<animationNodes>
+			<animationNode node="mixerLeft1" rotSpeed="-80" 	    rotAxis="2" turnOnFadeTime="1" turnOffFadeTime="2"/>
+			<animationNode node="mixerLeft2" rotSpeed="-80" 	    rotAxis="2" turnOnFadeTime="1" turnOffFadeTime="2"/>
+			<animationNode node="mixerLeft3" rotSpeed="-80" 	    rotAxis="2" turnOnFadeTime="1" turnOffFadeTime="2"/>
+		</animationNodes>
+		
+    </productionPoint>
+
+    <i3dMappings>
+        <i3dMapping id="clearAreaStart01" node="0>0|0" />
+        <i3dMapping id="clearAreaWidth01" node="0>0|0|0" />
+        <i3dMapping id="clearAreaHeight01" node="0>0|0|1" />
+        <i3dMapping id="levelAreaStart01" node="0>1|0" />
+        <i3dMapping id="levelAreaWidth01" node="0>1|0|0" />
+        <i3dMapping id="levelAreaHeight01" node="0>1|0|1" />        
+        <i3dMapping id="indoorAreaStart01" node="0>2|0" />
+        <i3dMapping id="indoorAreaWidth01" node="0>2|0|0" />
+        <i3dMapping id="indoorAreaHeight01" node="0>2|0|1" />
+        <i3dMapping id="testAreaStart01" node="0>3|0" />
+        <i3dMapping id="testAreaEnd01" node="0>3|0|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaStart01" node="0>4|0" />
+        <i3dMapping id="tipOcclusionUpdateAreaEnd01" node="0>4|0|0" />
+        <i3dMapping id="infoTrigger" node="0>5" />        
+		<i3dMapping id="sellingStation" node="0>6" />
+        <i3dMapping id="exactFillNode" node="0>6|0" />
+        <i3dMapping id="palletTrigger" node="0>6|1" />
+		<i3dMapping id="unloadTriggerMarker" node="0>6|2" />
+        <i3dMapping id="unloadTriggerAINode" node="0>6|3" />
+        <i3dMapping id="loadingTrigger" node="0>6|4" />
+        <i3dMapping id="loadingTriggerAINode" node="0>6|5" />
+        <i3dMapping id="loadTriggerMarker" node="0>6|6" />
+		<i3dMapping id="playerTrigger" node="0>7|0" />
+        <i3dMapping id="playerTriggerMarker" node="0>7|1" /> 
+		<i3dMapping id="warningStripes01" node="0>8|0" />
+		<i3dMapping id="bunkerFillVolume" node="0>9|0|4" />		
+		<i3dMapping id="mixers1" node="0>9|0|3|0" />
+		<i3dMapping id="mixerLeft1" node="0>9|0|3|0|0" />
+		<i3dMapping id="mixers2" node="0>9|0|3|1" />
+		<i3dMapping id="mixerLeft2" node="0>9|0|3|1|0" />
+		<i3dMapping id="mixers3" node="0>9|0|3|2" />
+		<i3dMapping id="mixerLeft3" node="0>9|0|3|2|0" />
+		<i3dMapping id="soundNode" node="0>11" />
+    </i3dMappings>
+</placeable>

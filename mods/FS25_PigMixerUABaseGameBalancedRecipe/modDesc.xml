@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="104">
+    <author>Lemmiwinkzzzz</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Pig Feed Production (Base Game Balanced)</en>
+        <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
+        <uk>Виробництво корму для свиней (базова суміш)</uk>
+    </title>
+    <description>
+        <en><![CDATA[Make pig feed from all 12 crops in the four base-game feeding groups.
+50% Base: corn or sorghum
+25% Grain: wheat or barley
+20% Protein: soybeans, canola or sunflowers
+5% Roots: potatoes, sugar beet, carrots, parsnips or red beet
+
+Deliver any combination within each group. The recipe quantities shown in the production menu are an example. The mixer holds surplus crops for the next batch and produces one liter of pig feed per liter of crops used.
+
+Category: Placeable - Production Sites
+Price: $36,000
+Daily Upkeep: $10
+Original mod by Alexander_Tarasenko.
+Modified by Lemmiwinkzzzz.]]></en>
+        <de><![CDATA[Schweinefutter aus allen 12 Feldfrüchten der vier Futtergruppen des Basisspiels herstellen.
+50 % Basis: Mais oder Sorghum
+25 % Getreide: Weizen oder Gerste
+20 % Eiweiß: Sojabohnen, Raps oder Sonnenblumen
+5 % Wurzelfrüchte: Kartoffeln, Zuckerrüben, Karotten, Pastinaken oder Rote Bete
+
+Die Feldfrüchte jeder Gruppe können beliebig kombiniert werden. Die Mengen im Produktionsmenü zeigen ein Beispiel. Überschüsse bleiben für die nächste Mischung im Lager. Aus einem Liter Feldfrüchten entsteht ein Liter Schweinefutter.
+
+Kategorie: Platzierbar - Produktionsstätten
+Preis: 36.000 €
+Tägliche Wartung: 10 €
+Originalmod von Alexander_Tarasenko.
+Überarbeitet von Lemmiwinkzzzz.]]></de>
+        <uk><![CDATA[Виробляйте корм для свиней з усіх 12 культур чотирьох кормових груп базової гри.
+50 % основи: кукурудза або сорго
+25 % зернових: пшениця або ячмінь
+20 % білкових культур: соя, ріпак або соняшник
+5 % коренеплодів: картопля, цукровий буряк, морква, пастернак або столовий буряк
+
+Культури в межах кожної групи можна поєднувати довільно. Кількості в меню виробництва наведено як приклад. Надлишки залишаються у сховищі для наступної партії. З одного літра сировини виходить один літр корму для свиней.
+
+Категорія: Розміщуване — виробничі об’єкти
+Ціна: 36 000 €
+Щоденне утримання: 10 €
+Оригінальний мод створив Alexander_Tarasenko.
+Мод доопрацював Lemmiwinkzzzz.]]></uk>
+    </description>
+    <iconFilename>icon_PigMixerUA.dds</iconFilename>
+    <multiplayer supported="true" />
+    <placeableSpecializations>
+        <specialization name="balancedPigFeed" className="BalancedPigFeed" filename="scripts/BalancedPigFeed.lua" />
+    </placeableSpecializations>
+    <placeableTypes>
+        <type name="pigMixerUABalancedProductionPoint" parent="productionPoint" filename="$dataS/scripts/placeables/Placeable.lua">
+            <specialization name="balancedPigFeed" />
+        </type>
+    </placeableTypes>
+    <storeItems>
+        <storeItem xmlFilename="PigMixerUA.xml" />
+    </storeItems>
+    <l10n>
+        <text name="balancedPigFeedRecipe">
+            <en>Balanced Pig Feed (50/25/20/5)</en>
+            <de>Ausgewogenes Schweinefutter (50/25/20/5)</de>
+            <uk>Збалансований корм для свиней (50/25/20/5)</uk>
+        </text>
+    </l10n>
+</modDesc>
