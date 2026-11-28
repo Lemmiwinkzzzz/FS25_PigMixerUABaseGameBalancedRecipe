@@ -1,0 +1,133 @@
+Species	RLRM subtype	Breed	Sex	Required DLC	RLRM age (months)	Baseline slot	Staged slot	Texture indexes	Status	Source	Donor subtype	Donor age (months)	Donor model
+COW	COW_SWISS_BROWN	SWISS_BROWN	female		0	5	25	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	COW_BROWNSWISS	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS01_Dairy.i3d
+COW	COW_SWISS_BROWN	SWISS_BROWN	female		6	9	26	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	COW_BROWNSWISS	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS02_Dairy.i3d
+COW	COW_SWISS_BROWN	SWISS_BROWN	female		12	1	27	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	COW_BROWNSWISS	12	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS03_Dairy.i3d
+COW	COW_SWISS_BROWN	SWISS_BROWN	female		18	1	28	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	COW_BROWNSWISS	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS04_Dairy.i3d
+COW	BULL_SWISS_BROWN	SWISS_BROWN	male		0	5	29	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_BROWNSWISS	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS01_Dairy.i3d
+COW	BULL_SWISS_BROWN	SWISS_BROWN	male		6	9	30	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_BROWNSWISS	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS02_Dairy.i3d
+COW	BULL_SWISS_BROWN	SWISS_BROWN	male		12	1	31	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_BROWNSWISS	15	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS03_Dairy.i3d
+COW	BULL_SWISS_BROWN	SWISS_BROWN	male		18	1	32	7,8	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_BROWNSWISS	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS04_Dairy.i3d
+COW	COW_HOLSTEIN	HOLSTEIN	female		0	6	33	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	COW_HOLSTEIN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS01_Dairy.i3d
+COW	COW_HOLSTEIN	HOLSTEIN	female		6	10	34	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	COW_HOLSTEIN	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS02_Dairy.i3d
+COW	COW_HOLSTEIN	HOLSTEIN	female		12	2	35	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	COW_HOLSTEIN	12	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS03_Dairy.i3d
+COW	COW_HOLSTEIN	HOLSTEIN	female		18	2	36	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	COW_HOLSTEIN	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_F_GS04_Dairy.i3d
+COW	BULL_HOLSTEIN	HOLSTEIN	male		0	6	37	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_HOLSTEIN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS01_Dairy.i3d
+COW	BULL_HOLSTEIN	HOLSTEIN	male		6	10	38	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_HOLSTEIN	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS02_Dairy.i3d
+COW	BULL_HOLSTEIN	HOLSTEIN	male		12	2	39	1,2,3	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_HOLSTEIN	15	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS03_Dairy.i3d
+COW	BULL_HOLSTEIN	HOLSTEIN	male		18	2	40	1,2,3,4	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_HOLSTEIN	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/dairy/Cattle_M_GS04_Dairy.i3d
+COW	COW_ANGUS	ANGUS	female		0	7	41	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	COW_ANGUS	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS01_BeefDual.i3d
+COW	COW_ANGUS	ANGUS	female		6	11	42	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	COW_ANGUS	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS02_BeefDual.i3d
+COW	COW_ANGUS	ANGUS	female		12	3	43	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	COW_ANGUS	12	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS03_BeefDual.i3d
+COW	COW_ANGUS	ANGUS	female		18	3	44	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	COW_ANGUS	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS04_BeefDual.i3d
+COW	BULL_ANGUS	ANGUS	male		0	7	45	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_ANGUS	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS01_BeefDual.i3d
+COW	BULL_ANGUS	ANGUS	male		6	11	46	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_ANGUS	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS02_BeefDual.i3d
+COW	BULL_ANGUS	ANGUS	male		12	3	47	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_ANGUS	15	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS03_BeefDual.i3d
+COW	BULL_ANGUS	ANGUS	male		18	3	48	3,4	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_ANGUS	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS04_BeefDual.i3d
+COW	COW_LIMOUSIN	LIMOUSIN	female		0	8	49	1	Model staged	FS25_AnimalPackage_vanillaEdition	COW_LIMOUSIN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS01_BeefDual.i3d
+COW	COW_LIMOUSIN	LIMOUSIN	female		6	12	50	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	COW_LIMOUSIN	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS02_BeefDual.i3d
+COW	COW_LIMOUSIN	LIMOUSIN	female		12	4	51	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	COW_LIMOUSIN	12	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS03_BeefDual.i3d
+COW	COW_LIMOUSIN	LIMOUSIN	female		18	4	52	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	COW_LIMOUSIN	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_F_GS04_BeefDual.i3d
+COW	BULL_LIMOUSIN	LIMOUSIN	male		0	8	53	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_LIMOUSIN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS01_BeefDual.i3d
+COW	BULL_LIMOUSIN	LIMOUSIN	male		6	12	54	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_LIMOUSIN	5	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS02_BeefDual.i3d
+COW	BULL_LIMOUSIN	LIMOUSIN	male		12	4	55	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_LIMOUSIN	15	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS03_BeefDual.i3d
+COW	BULL_LIMOUSIN	LIMOUSIN	male		18	4	56	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BULL_LIMOUSIN	28	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/cattle/beef/Cattle_M_GS04_BeefDual.i3d
+COW	COW_HEREFORD	HEREFORD	female		0	18	57	1,12,13	cattle body selection	FS25_CowBreedsRLRM	COW_HEREFORD	0	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleCalfBaby.i3d
+COW	COW_HEREFORD	HEREFORD	female		6	17	58	1,12,13	cattle body selection	FS25_CowBreedsRLRM	COW_HEREFORD	6	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleCalfStep1.i3d
+COW	COW_HEREFORD	HEREFORD	female		12	16	59	1,12,13	cattle body selection	FS25_CowBreedsRLRM	COW_HEREFORD	12	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleAngus.i3d
+COW	COW_HEREFORD	HEREFORD	female		18	16	60	1,12,13	cattle body selection	FS25_CowBreedsRLRM	COW_HEREFORD	18	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleAngus.i3d
+COW	BULL_HEREFORD	HEREFORD	male		0	18	61	1,12,13	cattle body selection	FS25_CowBreedsRLRM	BULL_HEREFORD	0	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleCalfBaby.i3d
+COW	BULL_HEREFORD	HEREFORD	male		6	17	62	1,12,13	cattle body selection	FS25_CowBreedsRLRM	BULL_HEREFORD	6	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleCalfStep1.i3d
+COW	BULL_HEREFORD	HEREFORD	male		12	16	63	1,12,13	cattle body selection	FS25_CowBreedsRLRM	BULL_HEREFORD	12	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleAngus.i3d
+COW	BULL_HEREFORD	HEREFORD	male		18	16	64	1,12,13	cattle body selection	FS25_CowBreedsRLRM	BULL_HEREFORD	18	assets/FS25_CowBreedsRLRM/models/cow/angus/cattleAngus.i3d
+COW	COW_HIGHLAND_CATTLE	HIGHLAND	female	highlandsFishingPack	0	19	65	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	COW_HIGHLAND_CATTLE	0	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleCalfHighlandBaby.i3d
+COW	COW_HIGHLAND_CATTLE	HIGHLAND	female	highlandsFishingPack	6	20	66	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	COW_HIGHLAND_CATTLE	6	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleCalfHighland.i3d
+COW	COW_HIGHLAND_CATTLE	HIGHLAND	female	highlandsFishingPack	12	21	67	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	COW_HIGHLAND_CATTLE	12	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleHighland.i3d
+COW	COW_HIGHLAND_CATTLE	HIGHLAND	female	highlandsFishingPack	18	21	68	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	COW_HIGHLAND_CATTLE	18	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleHighland.i3d
+COW	BULL_HIGHLAND_CATTLE	HIGHLAND	male	highlandsFishingPack	0	19	69	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	BULL_HIGHLAND_CATTLE	0	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleCalfHighlandBaby.i3d
+COW	BULL_HIGHLAND_CATTLE	HIGHLAND	male	highlandsFishingPack	6	20	70	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	BULL_HIGHLAND_CATTLE	6	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleCalfHighland.i3d
+COW	BULL_HIGHLAND_CATTLE	HIGHLAND	male	highlandsFishingPack	12	21	71	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	BULL_HIGHLAND_CATTLE	12	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleHighland.i3d
+COW	BULL_HIGHLAND_CATTLE	HIGHLAND	male	highlandsFishingPack	18	21	72	1,2,3,4	cattle body selection	FS25_CowBreedsRLRM	BULL_HIGHLAND_CATTLE	18	assets/FS25_CowBreedsRLRM/models/cow/highland/cattleHighland.i3d
+COW	COW_BRAHMAN	BRAHMAN	female	beansAndAlpacasPack	0	22	73		cattle body selection	FS25_CowBreedsRLRM	COW_BRAHMAN	0	assets/FS25_CowBreedsRLRM/models/cow/brahman/brahmanCalfBaby.i3d
+COW	COW_BRAHMAN	BRAHMAN	female	beansAndAlpacasPack	6	23	74		cattle body selection	FS25_CowBreedsRLRM	COW_BRAHMAN	6	assets/FS25_CowBreedsRLRM/models/cow/brahman/brahmanCalf.i3d
+COW	COW_BRAHMAN	BRAHMAN	female	beansAndAlpacasPack	12	24	75		cattle body selection	FS25_CowBreedsRLRM	COW_BRAHMAN	12	assets/FS25_CowBreedsRLRM/models/cow/brahman/cattleBrahman.i3d
+COW	COW_BRAHMAN	BRAHMAN	female	beansAndAlpacasPack	18	24	76		cattle body selection	FS25_CowBreedsRLRM	COW_BRAHMAN	18	assets/FS25_CowBreedsRLRM/models/cow/brahman/cattleBrahman.i3d
+COW	BULL_BRAHMAN	BRAHMAN	male	beansAndAlpacasPack	0	22	77		cattle body selection	FS25_CowBreedsRLRM	BULL_BRAHMAN	0	assets/FS25_CowBreedsRLRM/models/cow/brahman/brahmanCalfBaby.i3d
+COW	BULL_BRAHMAN	BRAHMAN	male	beansAndAlpacasPack	6	23	78		cattle body selection	FS25_CowBreedsRLRM	BULL_BRAHMAN	6	assets/FS25_CowBreedsRLRM/models/cow/brahman/brahmanCalf.i3d
+COW	BULL_BRAHMAN	BRAHMAN	male	beansAndAlpacasPack	12	24	79		cattle body selection	FS25_CowBreedsRLRM	BULL_BRAHMAN	12	assets/FS25_CowBreedsRLRM/models/cow/brahman/cattleBrahman.i3d
+COW	BULL_BRAHMAN	BRAHMAN	male	beansAndAlpacasPack	18	24	80		cattle body selection	FS25_CowBreedsRLRM	BULL_BRAHMAN	18	assets/FS25_CowBreedsRLRM/models/cow/brahman/cattleBrahman.i3d
+COW	COW_WATERBUFFALO	WATER_BUFFALO	female		0	13	81		cattle body selection	FS25_CowBreedsRLRM	COW_WATERBUFFALO	0	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffaloCalfBaby.i3d
+COW	COW_WATERBUFFALO	WATER_BUFFALO	female		6	14	82		cattle body selection	FS25_CowBreedsRLRM	COW_WATERBUFFALO	6	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffaloCalf.i3d
+COW	COW_WATERBUFFALO	WATER_BUFFALO	female		12	15	83		cattle body selection	FS25_CowBreedsRLRM	COW_WATERBUFFALO	12	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffalo.i3d
+COW	COW_WATERBUFFALO	WATER_BUFFALO	female		18	15	84		cattle body selection	FS25_CowBreedsRLRM	COW_WATERBUFFALO	18	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffalo.i3d
+COW	BULL_WATERBUFFALO	WATER_BUFFALO	male		0	13	85		cattle body selection	FS25_CowBreedsRLRM	BULL_WATERBUFFALO	0	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffaloCalfBaby.i3d
+COW	BULL_WATERBUFFALO	WATER_BUFFALO	male		6	14	86		cattle body selection	FS25_CowBreedsRLRM	BULL_WATERBUFFALO	6	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffaloCalf.i3d
+COW	BULL_WATERBUFFALO	WATER_BUFFALO	male		12	15	87		cattle body selection	FS25_CowBreedsRLRM	BULL_WATERBUFFALO	12	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffalo.i3d
+COW	BULL_WATERBUFFALO	WATER_BUFFALO	male		18	15	88		cattle body selection	FS25_CowBreedsRLRM	BULL_WATERBUFFALO	18	assets/FS25_CowBreedsRLRM/models/cow/waterBuffalo/waterBuffalo.i3d
+PIG	PIG_LANDRACE	LANDRACE	female		0	1	10	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS01_type01.i3d
+PIG	PIG_LANDRACE	LANDRACE	female		3	2	11	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS02_type01.i3d
+PIG	PIG_LANDRACE	LANDRACE	female		6	3	12	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS03_type01.i3d
+PIG	BOAR_LANDRACE	LANDRACE	male		0	1	13	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
+PIG	BOAR_LANDRACE	LANDRACE	male		3	2	14	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
+PIG	BOAR_LANDRACE	LANDRACE	male		6	3	15	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		0	4	4		Black Pied textures pending				—
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		3	5	5		Black Pied textures pending				—
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		6	6	6		Black Pied textures pending				—
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		0	4	4		Black Pied textures pending				—
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		3	5	5		Black Pied textures pending				—
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		6	6	6		Black Pied textures pending				—
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		0	7	16	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS01_type01.i3d
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		3	8	17	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS02_type01.i3d
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		6	9	18	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS03_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		0	7	19	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		3	8	20	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		6	9	21	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
+SHEEP	SHEEP_LANDRACE	LANDRACE	female		0	1	16		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	SHEEP_LANDRACE	LANDRACE	female		3	2	17		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	SHEEP_LANDRACE	LANDRACE	female		8	3	18		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	RAM_LANDRACE	LANDRACE	male		0	1	19		ram anatomy	FS25_SheepBreedsRLRM	RAM_LANDRACE	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	RAM_LANDRACE	LANDRACE	male		3	2	20		ram anatomy	FS25_SheepBreedsRLRM	RAM_LANDRACE	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	RAM_LANDRACE	LANDRACE	male		8	3	21		ram anatomy	FS25_SheepBreedsRLRM	RAM_LANDRACE	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	SHEEP_STEINSCHAF	STEINSCHAF	female		0	4	22		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_STEINSCHAF	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	SHEEP_STEINSCHAF	STEINSCHAF	female		3	5	23		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_STEINSCHAF	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	SHEEP_STEINSCHAF	STEINSCHAF	female		8	6	24		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_STEINSCHAF	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	RAM_STEINSCHAF	STEINSCHAF	male		0	4	25		ram anatomy	FS25_SheepBreedsRLRM	RAM_STEINSCHAF	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	RAM_STEINSCHAF	STEINSCHAF	male		3	5	26		ram anatomy	FS25_SheepBreedsRLRM	RAM_STEINSCHAF	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	RAM_STEINSCHAF	STEINSCHAF	male		8	6	27		ram anatomy	FS25_SheepBreedsRLRM	RAM_STEINSCHAF	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	SHEEP_SWISS_MOUNTAIN	SWISS_MOUNTAIN	female		0	7	28		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_SWISS_MOUNTAIN	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	SHEEP_SWISS_MOUNTAIN	SWISS_MOUNTAIN	female		3	8	29		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_SWISS_MOUNTAIN	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	SHEEP_SWISS_MOUNTAIN	SWISS_MOUNTAIN	female		8	9	30		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_SWISS_MOUNTAIN	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	RAM_SWISS_MOUNTAIN	SWISS_MOUNTAIN	male		0	7	31		ram anatomy	FS25_SheepBreedsRLRM	RAM_SWISS_MOUNTAIN	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	RAM_SWISS_MOUNTAIN	SWISS_MOUNTAIN	male		3	8	32		ram anatomy	FS25_SheepBreedsRLRM	RAM_SWISS_MOUNTAIN	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	RAM_SWISS_MOUNTAIN	SWISS_MOUNTAIN	male		8	9	33		ram anatomy	FS25_SheepBreedsRLRM	RAM_SWISS_MOUNTAIN	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	SHEEP_BLACK_WELSH	BLACK_WELSH	female		0	10	34		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_BLACK_WELSH	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	SHEEP_BLACK_WELSH	BLACK_WELSH	female		3	11	35		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_BLACK_WELSH	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	SHEEP_BLACK_WELSH	BLACK_WELSH	female		8	12	36		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_BLACK_WELSH	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	RAM_BLACK_WELSH	BLACK_WELSH	male		0	10	37		ram anatomy	FS25_SheepBreedsRLRM	RAM_BLACK_WELSH	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
+SHEEP	RAM_BLACK_WELSH	BLACK_WELSH	male		3	11	38		ram anatomy	FS25_SheepBreedsRLRM	RAM_BLACK_WELSH	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
+SHEEP	RAM_BLACK_WELSH	BLACK_WELSH	male		8	12	39		ram anatomy	FS25_SheepBreedsRLRM	RAM_BLACK_WELSH	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d
+SHEEP	GOAT	GOAT	female		0	13	40	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	DOE_THURINGIAN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_F_GS01.i3d
+SHEEP	GOAT	GOAT	female		3	14	41	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	DOE_THURINGIAN	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_F_GS02.i3d
+SHEEP	GOAT	GOAT	female		8	15	42	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	DOE_THURINGIAN	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_F_GS03.i3d
+SHEEP	RAM_GOAT	GOAT	male		0	13	43	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BUCK_THURINGIAN	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_M_GS01.i3d
+SHEEP	RAM_GOAT	GOAT	male		3	14	44	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BUCK_THURINGIAN	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_M_GS02.i3d
+SHEEP	RAM_GOAT	GOAT	male		8	15	45	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BUCK_THURINGIAN	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/sheep/dualpurpose/goats_M_GS03.i3d
+HORSE	HORSE_GRAY	GRAY	female		0	1	1		Excluded				—
+HORSE	STALLION_GRAY	GRAY	male		0	1	1		Excluded				—
+HORSE	HORSE_PINTO	PINTO	female		0	2	2		Excluded				—
+HORSE	STALLION_PINTO	PINTO	male		0	2	2		Excluded				—
+HORSE	HORSE_PALOMINO	PALOMINO	female		0	3	3		Excluded				—
+HORSE	STALLION_PALOMINO	PALOMINO	male		0	3	3		Excluded				—
+HORSE	HORSE_CHESTNUT	CHESTNUT	female		0	4	4		Excluded				—
+HORSE	STALLION_CHESTNUT	CHESTNUT	male		0	4	4		Excluded				—
+HORSE	HORSE_BAY	BAY	female		0	5	5		Excluded				—
+HORSE	STALLION_BAY	BAY	male		0	5	5		Excluded				—
+HORSE	HORSE_BLACK	BLACK	female		0	6	6		Excluded				—
+HORSE	STALLION_BLACK	BLACK	male		0	6	6		Excluded				—
+HORSE	HORSE_SEAL_BROWN	SEAL_BROWN	female		0	7	7		Excluded				—
+HORSE	STALLION_SEAL_BROWN	SEAL_BROWN	male		0	7	7		Excluded				—
+HORSE	HORSE_DUN	DUN	female		0	8	8		Excluded				—
+HORSE	STALLION_DUN	DUN	male		0	8	8		Excluded				—
+CHICKEN	CHICKEN	CHICKEN	female		0	3	3		Original model retained				—
+CHICKEN	CHICKEN	CHICKEN	female		6	1	1		Original model retained				—
+CHICKEN	CHICKEN_ROOSTER	CHICKEN	male		0	3	3		Original model retained				—
+CHICKEN	CHICKEN_ROOSTER	CHICKEN	male		6	2	2		Original model retained				—
