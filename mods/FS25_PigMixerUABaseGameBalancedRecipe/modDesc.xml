@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="104">
     <author>Lemmiwinkzzzz</author>
-    <version>1.1.0.0</version>
+    <version>1.2.0.0</version>
     <title>
         <en>Pig Feed Production (Base Game Balanced)</en>
         <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
@@ -14,7 +14,7 @@
 20% Protein: soybeans, canola or sunflowers
 5% Roots: potatoes, sugar beet, carrots, parsnips or red beet
 
-Deliver any combination within each group. The production menu shows the total needed per group and the crops you can use. The mixer holds surplus crops for the next batch and produces one liter of pig feed per liter of crops used.
+Each cycle produces 1,000 L of pig feed. Crops share storage within their group. Base holds 100,000 L, Grain 50,000 L, Protein 40,000 L, and Roots 10,000 L. Finished feed has a separate 75,000 L bin. The production menu shows how much is in each input pool and lists the crops it accepts.
 
 Category: Placeable - Production Sites
 Price: $36,000
@@ -27,7 +27,7 @@ Modified by Lemmiwinkzzzz.]]></en>
 20 % Eiweiß: Sojabohnen, Raps oder Sonnenblumen
 5 % Wurzelfrüchte: Kartoffeln, Zuckerrüben, Karotten, Pastinaken oder Rote Bete
 
-Die Feldfrüchte jeder Gruppe können beliebig kombiniert werden. Das Produktionsmenü zeigt die benötigte Gesamtmenge und die geeigneten Feldfrüchte je Gruppe. Überschüsse bleiben für die nächste Mischung im Lager. Aus einem Liter Feldfrüchten entsteht ein Liter Schweinefutter.
+Pro Zyklus entstehen 1.000 L Schweinefutter. Die Feldfrüchte einer Gruppe teilen sich den Lagerplatz. Die Basis fasst 100.000 L, Getreide 50.000 L, Eiweiß 40.000 L und Wurzelfrüchte 10.000 L. Fertiges Futter hat ein eigenes Lager mit 75.000 L. Das Produktionsmenü zeigt den Lagerstand und die geeigneten Feldfrüchte jeder Gruppe.
 
 Kategorie: Platzierbar - Produktionsstätten
 Preis: 36.000 €
@@ -40,7 +40,7 @@ Originalmod von Alexander_Tarasenko.
 20 % білкових культур: соя, ріпак або соняшник
 5 % коренеплодів: картопля, цукровий буряк, морква, пастернак або столовий буряк
 
-Культури в межах кожної групи можна поєднувати довільно. У меню виробництва вказано потрібну загальну кількість і доступні культури для кожної групи. Надлишки залишаються у сховищі для наступної партії. З одного літра сировини виходить один літр корму для свиней.
+За цикл виробляється 1 000 л корму для свиней. Культури кожної групи використовують спільний обсяг сховища. Для основи доступно 100 000 л, для зернових 50 000 л, для білкових культур 40 000 л, для коренеплодів 10 000 л. Готовий корм зберігається окремо в бункері на 75 000 л. У меню виробництва показано запас і допустимі культури кожної групи.
 
 Категорія: Розміщуване — виробничі об’єкти
 Ціна: 36 000 €
@@ -71,6 +71,11 @@ Originalmod von Alexander_Tarasenko.
             <en>Mix any crops within each group.</en>
             <de>Feldfrüchte je Gruppe frei kombinieren.</de>
             <uk>Довільно поєднуйте культури в кожній групі.</uk>
+        </text>
+        <text name="balancedPigFeedStored">
+            <en>Stored %s / %s</en>
+            <de>Lagerstand %s / %s</de>
+            <uk>У сховищі %s / %s</uk>
         </text>
         <text name="balancedPigFeedBase">
             <en>Base</en>

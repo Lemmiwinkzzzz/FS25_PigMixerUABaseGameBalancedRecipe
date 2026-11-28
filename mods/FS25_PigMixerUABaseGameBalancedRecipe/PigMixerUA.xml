@@ -88,44 +88,45 @@
         <productions sharedThroughputCapacity="false">
             <production id="balanced_pig_feed" name="$l10n_balancedPigFeedRecipe" cyclesPerHour="10" costsPerActiveHour="1">
                 <inputs>
-                    <!-- Listed amounts are one example; only the category totals are fixed. -->
-                    <!-- Base: 250 L -->
-                    <input fillType="MAIZE" amount="125" />
-                    <input fillType="SORGHUM" amount="125" />
-                    <!-- Grain: 125 L -->
-                    <input fillType="WHEAT" amount="62.5" />
-                    <input fillType="BARLEY" amount="62.5" />
-                    <!-- Protein: 100 L -->
-                    <input fillType="SOYBEAN" amount="40" />
-                    <input fillType="CANOLA" amount="30" />
-                    <input fillType="SUNFLOWER" amount="30" />
-                    <!-- Roots: 25 L -->
-                    <input fillType="POTATO" amount="5" />
-                    <input fillType="SUGARBEET" amount="5" />
-                    <input fillType="CARROT" amount="5" />
-                    <input fillType="PARSNIP" amount="5" />
-                    <input fillType="BEETROOT" amount="5" />
+                    <!-- The Lua recipe uses the sum of each group and selects crops based on stock. -->
+                    <!-- Base: 500 L -->
+                    <input fillType="MAIZE" amount="250" />
+                    <input fillType="SORGHUM" amount="250" />
+                    <!-- Grain: 250 L -->
+                    <input fillType="WHEAT" amount="125" />
+                    <input fillType="BARLEY" amount="125" />
+                    <!-- Protein: 200 L -->
+                    <input fillType="SOYBEAN" amount="80" />
+                    <input fillType="CANOLA" amount="60" />
+                    <input fillType="SUNFLOWER" amount="60" />
+                    <!-- Roots: 50 L -->
+                    <input fillType="POTATO" amount="10" />
+                    <input fillType="SUGARBEET" amount="10" />
+                    <input fillType="CARROT" amount="10" />
+                    <input fillType="PARSNIP" amount="10" />
+                    <input fillType="BEETROOT" amount="10" />
                 </inputs>
                 <outputs>
-                    <output fillType="PIGFOOD" amount="500" />
+                    <output fillType="PIGFOOD" amount="1000" />
                 </outputs>
             </production>
         </productions>
 
         <storage isExtension="false" fillLevelSyncThreshold="50">
+            <!-- Crops in the same recipe group share this capacity in Lua. -->
             <capacity fillType="MAIZE" capacity="100000" />
             <capacity fillType="SORGHUM" capacity="100000" />
-            <capacity fillType="WHEAT" capacity="100000" />
-            <capacity fillType="BARLEY" capacity="100000" />
-            <capacity fillType="SOYBEAN" capacity="100000" />
-            <capacity fillType="CANOLA" capacity="100000" />
-            <capacity fillType="SUNFLOWER" capacity="100000" />
-            <capacity fillType="POTATO" capacity="100000" />
-            <capacity fillType="SUGARBEET" capacity="100000" />
-            <capacity fillType="CARROT" capacity="100000" />
-            <capacity fillType="PARSNIP" capacity="100000" />
-            <capacity fillType="BEETROOT" capacity="100000" />
-            <capacity fillType="PIGFOOD" capacity="150000" />
+            <capacity fillType="WHEAT" capacity="50000" />
+            <capacity fillType="BARLEY" capacity="50000" />
+            <capacity fillType="SOYBEAN" capacity="40000" />
+            <capacity fillType="CANOLA" capacity="40000" />
+            <capacity fillType="SUNFLOWER" capacity="40000" />
+            <capacity fillType="POTATO" capacity="10000" />
+            <capacity fillType="SUGARBEET" capacity="10000" />
+            <capacity fillType="CARROT" capacity="10000" />
+            <capacity fillType="PARSNIP" capacity="10000" />
+            <capacity fillType="BEETROOT" capacity="10000" />
+            <capacity fillType="PIGFOOD" capacity="75000" />
         
 			<dynamicFillPlane node="bunkerFillVolume" allSidePlanes="false" maxAllowedHeapAngle="10" maxDelta="0.3" defaultFillType="PIGFOOD" />
 		</storage>

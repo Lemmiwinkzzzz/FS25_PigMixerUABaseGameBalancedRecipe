@@ -14,10 +14,10 @@ function BalancedPigFeed.prerequisitesPresent(specializations)
 end
 
 function BalancedPigFeed.registerEventListeners(placeableType)
-    SpecializationUtil.registerEventListener(placeableType, "onFinalizePlacement", BalancedPigFeed)
+    SpecializationUtil.registerEventListener(placeableType, "onLoad", BalancedPigFeed)
 end
 
-local function getGroups(production)
+local function getGroups(production, storage)
     local inputsByType = {}
     for _, input in ipairs(production.inputs) do
         inputsByType[input.type] = input
@@ -25,12 +25,13 @@ local function getGroups(production)
 
     local groups = {}
     for _, definition in ipairs(ingredientGroups) do
-        local group = { title = definition.title, inputs = {}, amount = 0 }
+        local group = { title = definition.title, inputs = {}, amount = 0, capacity = 0 }
         for _, cropName in ipairs(definition.crops) do
             local fillType = g_fillTypeManager:getFillTypeIndexByName(cropName)
             local input = inputsByType[fillType]
             if input ~= nil then
                 group.amount = group.amount + input.amount
+                group.capacity = storage:getCapacity(fillType)
                 table.insert(group.inputs, { source = input })
             end
         end
@@ -38,6 +39,70 @@ local function getGroups(production)
     end
 
     return groups
+end
+
+local function getGroupFillLevel(storage, group)
+    local fillLevel = 0
+    for _, crop in ipairs(group.inputs) do
+        fillLevel = fillLevel + storage:getFillLevel(crop.source.type)
+    end
+    return fillLevel
+end
+
+local function configureStorage(storage, groups)
+    local groupByFillType = {}
+    for _, group in ipairs(groups) do
+        for _, crop in ipairs(group.inputs) do
+            groupByFillType[crop.source.type] = group
+        end
+    end
+
+    local originalGetFreeCapacity = storage.getFreeCapacity
+    storage.getFreeCapacity = function(instance, fillType)
+        local group = groupByFillType[fillType]
+        if group ~= nil then
+            return math.max(0, group.capacity - getGroupFillLevel(instance, group))
+        end
+        return originalGetFreeCapacity(instance, fillType)
+    end
+
+    local restoringSave = false
+    local originalLoad = storage.loadFromXMLFile
+    storage.loadFromXMLFile = function(instance, ...)
+        restoringSave = true
+        local ok, result = pcall(originalLoad, instance, ...)
+        restoringSave = false
+        if not ok then
+            error(result, 0)
+        end
+        return result
+    end
+
+    local originalSetFillLevel = storage.setFillLevel
+    storage.setFillLevel = function(instance, fillLevel, fillType, fillInfo)
+        local capacity = instance.capacities[fillType]
+        if capacity == nil then
+            return originalSetFillLevel(instance, fillLevel, fillType, fillInfo)
+        end
+
+        local oldLevel = instance:getFillLevel(fillType)
+        if instance.isServer and not restoringSave and fillLevel > oldLevel then
+            fillLevel = math.min(fillLevel, oldLevel + instance:getFreeCapacity(fillType))
+        end
+
+        if fillLevel <= capacity then
+            return originalSetFillLevel(instance, fillLevel, fillType, fillInfo)
+        end
+
+        -- Keep existing stock above the new limit on load and while it drains.
+        instance.capacities[fillType] = fillLevel
+        local ok, result = pcall(originalSetFillLevel, instance, fillLevel, fillType, fillInfo)
+        instance.capacities[fillType] = capacity
+        if not ok then
+            error(result, 0)
+        end
+        return result
+    end
 end
 
 local function addRecipeText(template, layout, text, bold, maxLines)
@@ -69,9 +134,9 @@ local function populateRecipeCell(frame, superFunc, list, section, index, cell)
         return
     end
 
-    local production = frame:getSelectedProduction()
+    local production, point = frame:getSelectedProduction()
     local groups = production ~= nil and production.balancedPigFeedGroups
-    if not groups then
+    if not groups or point == nil then
         return
     end
 
@@ -87,7 +152,9 @@ local function populateRecipeCell(frame, superFunc, list, section, index, cell)
         inputLayout.elements[i]:delete()
     end
 
-    local totalAmount = production.outputs[1].amount
+    local output = production.outputs[1]
+    local totalAmount = output.amount
+    local storageText = g_i18n:getText("balancedPigFeedStored", modName)
     addRecipeText(template, inputLayout, g_i18n:getText("balancedPigFeedMixHint", modName), false, 2)
     for _, group in ipairs(groups) do
         local title = g_i18n:getText(group.title, modName)
@@ -95,12 +162,20 @@ local function populateRecipeCell(frame, superFunc, list, section, index, cell)
         local header = string.format("%s (%.0f%%)  %s", title, 100 * group.amount / totalAmount, amount)
         addRecipeText(template, inputLayout, header, true, 2)
 
+        local stored = g_i18n:formatNumber(getGroupFillLevel(point.storage, group), 0)
+        local capacity = g_i18n:formatVolume(group.capacity, 0)
+        addRecipeText(template, inputLayout, string.format(storageText, stored, capacity), false, 2)
+
         local cropTitles = {}
         for _, crop in ipairs(group.inputs) do
             cropTitles[#cropTitles + 1] = g_fillTypeManager:getFillTypeTitleByIndex(crop.source.type)
         end
         addRecipeText(template, inputLayout, table.concat(cropTitles, ", "), false, 3)
     end
+
+    local stored = g_i18n:formatNumber(point.storage:getFillLevel(output.type), 0)
+    local capacity = g_i18n:formatVolume(point.storage:getCapacity(output.type), 0)
+    addRecipeText(template, outputLayout, string.format(storageText, stored, capacity), false, 2)
 
     local height = math.max(inputLayout:invalidateLayout(), outputLayout:invalidateLayout())
     cell:setSize(cell.size[1], height)
@@ -191,7 +266,7 @@ local function updateProduction(point, originalUpdate, production, groups, ...)
     return result
 end
 
-function BalancedPigFeed:onFinalizePlacement()
+function BalancedPigFeed:onLoad()
     local point = self.spec_productionPoint.productionPoint
     if point == nil then
         return
@@ -202,8 +277,9 @@ function BalancedPigFeed:onFinalizePlacement()
         return
     end
 
-    local groups = getGroups(production)
+    local groups = getGroups(production, point.storage)
     production.balancedPigFeedGroups = groups
+    configureStorage(point.storage, groups)
     if not self.isServer then
         return
     end
