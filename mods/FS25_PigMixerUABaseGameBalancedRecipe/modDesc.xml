@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="104">
     <author>Lemmiwinkzzzz</author>
-    <version>1.0.0.0</version>
+    <version>1.1.0.0</version>
     <title>
         <en>Pig Feed Production (Base Game Balanced)</en>
         <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
@@ -14,7 +14,7 @@
 20% Protein: soybeans, canola or sunflowers
 5% Roots: potatoes, sugar beet, carrots, parsnips or red beet
 
-Deliver any combination within each group. The recipe quantities shown in the production menu are an example. The mixer holds surplus crops for the next batch and produces one liter of pig feed per liter of crops used.
+Deliver any combination within each group. The production menu shows the total needed per group and the crops you can use. The mixer holds surplus crops for the next batch and produces one liter of pig feed per liter of crops used.
 
 Category: Placeable - Production Sites
 Price: $36,000
@@ -27,7 +27,7 @@ Modified by Lemmiwinkzzzz.]]></en>
 20 % Eiweiß: Sojabohnen, Raps oder Sonnenblumen
 5 % Wurzelfrüchte: Kartoffeln, Zuckerrüben, Karotten, Pastinaken oder Rote Bete
 
-Die Feldfrüchte jeder Gruppe können beliebig kombiniert werden. Die Mengen im Produktionsmenü zeigen ein Beispiel. Überschüsse bleiben für die nächste Mischung im Lager. Aus einem Liter Feldfrüchten entsteht ein Liter Schweinefutter.
+Die Feldfrüchte jeder Gruppe können beliebig kombiniert werden. Das Produktionsmenü zeigt die benötigte Gesamtmenge und die geeigneten Feldfrüchte je Gruppe. Überschüsse bleiben für die nächste Mischung im Lager. Aus einem Liter Feldfrüchten entsteht ein Liter Schweinefutter.
 
 Kategorie: Platzierbar - Produktionsstätten
 Preis: 36.000 €
@@ -40,7 +40,7 @@ Originalmod von Alexander_Tarasenko.
 20 % білкових культур: соя, ріпак або соняшник
 5 % коренеплодів: картопля, цукровий буряк, морква, пастернак або столовий буряк
 
-Культури в межах кожної групи можна поєднувати довільно. Кількості в меню виробництва наведено як приклад. Надлишки залишаються у сховищі для наступної партії. З одного літра сировини виходить один літр корму для свиней.
+Культури в межах кожної групи можна поєднувати довільно. У меню виробництва вказано потрібну загальну кількість і доступні культури для кожної групи. Надлишки залишаються у сховищі для наступної партії. З одного літра сировини виходить один літр корму для свиней.
 
 Категорія: Розміщуване — виробничі об’єкти
 Ціна: 36 000 €
@@ -63,9 +63,34 @@ Originalmod von Alexander_Tarasenko.
     </storeItems>
     <l10n>
         <text name="balancedPigFeedRecipe">
-            <en>Balanced Pig Feed (50/25/20/5)</en>
-            <de>Ausgewogenes Schweinefutter (50/25/20/5)</de>
-            <uk>Збалансований корм для свиней (50/25/20/5)</uk>
+            <en>Balanced Pig Feed</en>
+            <de>Ausgewogenes Schweinefutter</de>
+            <uk>Збалансований корм для свиней</uk>
+        </text>
+        <text name="balancedPigFeedMixHint">
+            <en>Mix any crops within each group.</en>
+            <de>Feldfrüchte je Gruppe frei kombinieren.</de>
+            <uk>Довільно поєднуйте культури в кожній групі.</uk>
+        </text>
+        <text name="balancedPigFeedBase">
+            <en>Base</en>
+            <de>Basis</de>
+            <uk>Основа</uk>
+        </text>
+        <text name="balancedPigFeedGrain">
+            <en>Grain</en>
+            <de>Getreide</de>
+            <uk>Зернові</uk>
+        </text>
+        <text name="balancedPigFeedProtein">
+            <en>Protein</en>
+            <de>Eiweiß</de>
+            <uk>Білкові культури</uk>
+        </text>
+        <text name="balancedPigFeedRoots">
+            <en>Roots</en>
+            <de>Wurzelfrüchte</de>
+            <uk>Коренеплоди</uk>
         </text>
     </l10n>
 </modDesc>

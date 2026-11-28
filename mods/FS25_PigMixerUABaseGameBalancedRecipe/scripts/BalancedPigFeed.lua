@@ -1,11 +1,12 @@
 BalancedPigFeed = {}
 
+local modName = g_currentModName
 local recipeId = "balanced_pig_feed"
-local cropNamesByGroup = {
-    { "MAIZE", "SORGHUM" },
-    { "WHEAT", "BARLEY" },
-    { "SOYBEAN", "CANOLA", "SUNFLOWER" },
-    { "POTATO", "SUGARBEET", "CARROT", "PARSNIP", "BEETROOT" }
+local ingredientGroups = {
+    { title = "balancedPigFeedBase", crops = { "MAIZE", "SORGHUM" } },
+    { title = "balancedPigFeedGrain", crops = { "WHEAT", "BARLEY" } },
+    { title = "balancedPigFeedProtein", crops = { "SOYBEAN", "CANOLA", "SUNFLOWER" } },
+    { title = "balancedPigFeedRoots", crops = { "POTATO", "SUGARBEET", "CARROT", "PARSNIP", "BEETROOT" } }
 }
 
 function BalancedPigFeed.prerequisitesPresent(specializations)
@@ -23,9 +24,9 @@ local function getGroups(production)
     end
 
     local groups = {}
-    for _, cropNames in ipairs(cropNamesByGroup) do
-        local group = { inputs = {}, amount = 0 }
-        for _, cropName in ipairs(cropNames) do
+    for _, definition in ipairs(ingredientGroups) do
+        local group = { title = definition.title, inputs = {}, amount = 0 }
+        for _, cropName in ipairs(definition.crops) do
             local fillType = g_fillTypeManager:getFillTypeIndexByName(cropName)
             local input = inputsByType[fillType]
             if input ~= nil then
@@ -37,6 +38,80 @@ local function getGroups(production)
     end
 
     return groups
+end
+
+local function addRecipeText(template, layout, text, bold, maxLines)
+    local row = template:clone(layout)
+    row:getDescendantByName("icon"):delete()
+    row:getDescendantByName("amount"):delete()
+
+    local label = row:getDescendantByName("name")
+    label.textBold = bold
+    label.textAlignment = RenderText.ALIGN_LEFT
+    label.textMaxWidth = nil
+    label.textMaxNumLines = maxLines
+    label:setPosition(0, label.position[2])
+    label:setSize(row.size[1], label.size[2])
+    label:setText(text)
+
+    if maxLines > 1 then
+        local _, lines = label:getTextHeight()
+        if lines > 1 then
+            row:setSize(row.size[1], row.size[2] * lines)
+            label:setSize(label.size[1], label.size[2] * lines)
+        end
+    end
+end
+
+local function populateRecipeCell(frame, superFunc, list, section, index, cell)
+    superFunc(frame, list, section, index, cell)
+    if list ~= frame.detailsList or cell.name ~= "recipeCell" then
+        return
+    end
+
+    local production = frame:getSelectedProduction()
+    local groups = production ~= nil and production.balancedPigFeedGroups
+    if not groups then
+        return
+    end
+
+    local inputLayout = cell:getAttribute("inputLayout")
+    local outputLayout = cell:getAttribute("outputLayout")
+    local template = frame.recipeItemTemplate
+    if inputLayout == nil or outputLayout == nil or template == nil then
+        return
+    end
+
+    -- The game draws the crop-level inputs first. Replace only this recipe's input rows.
+    for i = #inputLayout.elements, 1, -1 do
+        inputLayout.elements[i]:delete()
+    end
+
+    local totalAmount = production.outputs[1].amount
+    addRecipeText(template, inputLayout, g_i18n:getText("balancedPigFeedMixHint", modName), false, 2)
+    for _, group in ipairs(groups) do
+        local title = g_i18n:getText(group.title, modName)
+        local amount = g_i18n:formatVolume(group.amount, 0)
+        local header = string.format("%s (%.0f%%)  %s", title, 100 * group.amount / totalAmount, amount)
+        addRecipeText(template, inputLayout, header, true, 2)
+
+        local cropTitles = {}
+        for _, crop in ipairs(group.inputs) do
+            cropTitles[#cropTitles + 1] = g_fillTypeManager:getFillTypeTitleByIndex(crop.source.type)
+        end
+        addRecipeText(template, inputLayout, table.concat(cropTitles, ", "), false, 3)
+    end
+
+    local height = math.max(inputLayout:invalidateLayout(), outputLayout:invalidateLayout())
+    cell:setSize(cell.size[1], height)
+    list.cellDatabase.recipeCell.size[2] = height
+    cell:updateAnchorDeltas(true)
+    list:buildSectionInfo()
+end
+
+if InGameMenuProductionFrame ~= nil and InGameMenuProductionFrame.populateCellForItemInSection ~= nil then
+    InGameMenuProductionFrame.populateCellForItemInSection = Utils.overwrittenFunction(
+        InGameMenuProductionFrame.populateCellForItemInSection, populateRecipeCell)
 end
 
 -- Round a capacity expressed in liters down if converting back would exceed it.
@@ -117,24 +192,24 @@ local function updateProduction(point, originalUpdate, production, groups, ...)
 end
 
 function BalancedPigFeed:onFinalizePlacement()
-    if not self.isServer then
-        return
-    end
-
     local point = self.spec_productionPoint.productionPoint
     if point == nil then
         return
     end
 
     local production = point.productionsIdToObj[recipeId]
-    if production == nil or point.balancedPigFeedInstalled then
+    if production == nil or production.balancedPigFeedGroups ~= nil then
         return
     end
 
     local groups = getGroups(production)
+    production.balancedPigFeedGroups = groups
+    if not self.isServer then
+        return
+    end
+
     local originalUpdate = point.updateProduction
     point.updateProduction = function(instance, ...)
         return updateProduction(instance, originalUpdate, production, groups, ...)
     end
-    point.balancedPigFeedInstalled = true
 end
