@@ -15,6 +15,7 @@ mods/
 ## Mods
 
 - [Balanced Pig Mixer](mods/FS25_PigMixerUABaseGameBalancedRecipe) makes pig feed from any combination of the 12 base-game pig-feed crops in the vanilla ratios. Original mod by Alexander_Tarasenko. Modified by Lemmiwinkzzzz.
+- [Male Pig Models for RLRM](mods/FS25_MalePigModelsRLRM) fits paired boar and sow visuals for the three RLRM pig breeds. Pig models by BavarianRedneck and Chissel. Adapted by Lemmiwinkzzzz.
 
 ## Add a mod
 

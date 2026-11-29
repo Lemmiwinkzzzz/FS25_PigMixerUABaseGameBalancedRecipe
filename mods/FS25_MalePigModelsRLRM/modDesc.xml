@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="115">
+    <author>Lemmiwinkzzzz</author>
+    <version>0.2.0.0</version>
+    <title>
+        <en>Male Pig Models for RLRM</en>
+    </title>
+    <description>
+        <en><![CDATA[Paired boar and sow visuals for German Landrace, Berkshire, and Bentheim Black Pied at the existing RLRM pig visual ages.
+
+Requires Realistic Livestock - Ritter (FS25_RealisticLivestockRM).
+Original pig models by BavarianRedneck and Chissel (Animal Package Vanilla Edition).
+Black Pied coat reference by Chissel (Enhanced Animal System).
+Adapted for RLRM by Lemmiwinkzzzz.]]></en>
+    </description>
+    <iconFilename>icon_MalePigModelsRLRM.dds</iconFilename>
+    <multiplayer supported="true" />
+    <dependencies>
+        <dependency>FS25_RealisticLivestockRM</dependency>
+    </dependencies>
+    <extraSourceFiles>
+        <sourceFile filename="scripts/PigAccessoryPlacements.lua" />
+        <sourceFile filename="scripts/PigAccessories.lua" />
+    </extraSourceFiles>
+</modDesc>
