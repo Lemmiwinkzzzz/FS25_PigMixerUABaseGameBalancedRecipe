@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="115">
+  <author>Lemmiwinkzzzz</author>
+  <version>0.1.0.0</version>
+  <title><en>RLRM Visual Animal Pack</en></title>
+  <description>
+    <en><![CDATA[Visual replacements for the existing cattle, pigs, sheep and goats in Realistic Livestock - Ritter 1.4.2.0. Includes distinct male and female appearances and two Black Pied pig coats. Uses the existing livestock breeds, age thresholds and DLC requirements.
+
+Pack integration by Lemmiwinkzzzz. Based on assets from Animal Package Vanilla Edition by BavarianRedneck and Chissel, Cow Breeds and Sheep Breeds by Con_Gan, Enhanced Animal System by Chissel, and Realistic Livestock - Ritter by Ritter.]]></en>
+  </description>
+  <iconFilename>icon.dds</iconFilename>
+  <multiplayer supported="true"/>
+  <dependencies>
+    <dependency>FS25_RealisticLivestockRM</dependency>
+  </dependencies>
+  <extraSourceFiles>
+    <sourceFile filename="scripts/AccessoryPlacements.lua"/>
+    <sourceFile filename="scripts/AccessoryBindings.lua"/>
+    <sourceFile filename="scripts/VisualVariants.lua"/>
+  </extraSourceFiles>
+</modDesc>

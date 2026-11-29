@@ -1,6 +1,8 @@
 # RLRM Visual Animal Pack
 
-CO-01 development by **Lemmiwinkzzzz** for Ritter's Realistic Livestock 1.4.2.0. The target is `FS25_RLRM_MaleAnimalModels.zip`, version 0.1.0.0. This source checkpoint stages model definitions, assets and Black Pied coat candidates for inspection. An installable test pack still needs compatible RLRM accessory attachments.
+CO-01 development by **Lemmiwinkzzzz** for Ritter's Realistic Livestock 1.4.2.0. The installable candidate is `FS25_RLRM_MaleAnimalModels.zip`, version 0.1.0.0. It includes 112 visual overrides and loads through RLRM's animal pack bridge.
+
+Put the ZIP directly in the FS25 `mods` directory and enable it alongside `FS25_RealisticLivestockRM` 1.4.2.0. Leave the donor mods disabled on the test save. They contain their own breed and model overrides. Highland and Brahman retain the original DLC requirements.
 
 ## Source archives
 
@@ -43,6 +45,8 @@ python tools/black_pied_atlases.py /path/to/source-zips /path/to/projection.npz 
 python tools/stage_visuals.py /path/to/source-zips /path/to/private-full-staging --stage-assets \
     --black-pied-atlases /path/to/private-atlases
 python tools/audit_accessories.py /path/to/source-zips /path/to/private-full-staging /path/to/accessory-report.csv
+python tools/assemble_pack.py /path/to/private-full-staging \
+    /path/to/source-zips/FS25_RealisticLivestockRM.zip /path/to/FS25_RLRM_MaleAnimalModels.zip
 ```
 
 All 4,557 FS25 juvenile UV vertices matched a donor piglet UV vertex within 0.000001 UV units. The FS25 female stage-3 model matched 5,362 of 5,363 vertices against the FS22 fattening pig. The two boar layouts differ. Blender projected 677,303 occupied FS25 boar UV pixels onto the scaled FS22 surface. The median separation was 0.89 mm and the 95th percentile was 4.04 mm. The transfer applies the two FS22 pigmentation maps to the existing FS25 diffuse detail. The female uses the FS22 fattening pig's pattern on the matching female layout. Juveniles use the donor piglet patterns.
@@ -57,7 +61,7 @@ The command creates six local previews and three candidate DXT1 atlases. Two run
 | Preserve baseline subtype definitions and unaffected model slots | Passed for staged XML | All original model slots match after path rebasing. Four chicken stages and sixteen horse stages have their original indices. No alpaca override exists. |
 | Switch male and female cattle and sheep appearances | Partially verified | Donor body and anatomy nodes are present. The pack-scoped hook passes focused Lua mocks. Engine rendering and animations are pending. |
 | Adapt both Black Pied patterns to FS25 | Passed static checks | Three atlases and six previews generated privately. Both texture variants are staged for each sex and age. |
-| Preserve RLRM tags, monitors and IDs | Blocked for integration | The [static scene-tree report](evidence/accessory-paths.csv) identifies inherited paths that point to different nodes or do not resolve. |
-| Assemble and validate the installable ZIP | Pending | Final accessory mappings, descriptors, packaging and game acceptance remain open. |
+| Preserve RLRM tags, monitors and IDs | Passed static checks | The pack uses 448 RLRM template placements on verified donor node names. Engine placement and text rendering remain untested. |
+| Assemble and validate the installable ZIP | Passed static checks | ZIP CRC, root descriptors, model and texture indices, asset closure and packaged Lua syntax passed. Game acceptance is pending. |
 
-The RLRM accessory probe traced each retained numeric path through the XML scene tree where both I3Ds were available. Of the 304 paths that resolved to a named baseline node, 180 either resolved to a differently named donor node or had no donor node at that index. Of those, 168 also lacked the original anchor name in the donor skeleton. For example, the adult Brown Swiss baseline `bumId` path reaches `hoof_f_Helper.R` in the staged donor. Same-name nodes also require compatibility checks for hierarchy and placement. Sixteen DLC-related stages used external game assets and were skipped in this probe.
+The [initial accessory probe](evidence/accessory-paths.csv) found 180 inherited paths that failed to match the donor scene tree. The pack now supplies its own placements for every replacement stage using RLRM's runtime attachment API. Cow Breeds and Sheep Breeds reuse their existing accessory positions. Animal Package fittings combine donor tag positions and named bones with scaled offsets from the RLRM originals. Goat right-ear positions mirror the donor left ear. The new fittings still need an in-game visual check, especially adult cattle nose rings, rump IDs and spray marks. The vanilla ears and selected donor reference nodes are hidden in the packaged I3D scene, while the mesh and skin binding files are unchanged.

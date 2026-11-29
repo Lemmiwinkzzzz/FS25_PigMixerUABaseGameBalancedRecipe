@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rlrmPack name="RLRM Visual Animal Pack" author="Lemmiwinkzzzz" version="0.1.0.0">
+  <animals path="animals.xml"/>
+</rlrmPack>
