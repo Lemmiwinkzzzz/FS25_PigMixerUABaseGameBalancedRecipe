@@ -19,6 +19,7 @@ RLRM_SHA = '73645c892fc37049d9d97840a55c8c78ce1627defd50fd85360ce19b27fcf15f'
 DONOR_SHA = '3edd84a8d0c187180c3462f9055c20d1e7385566dbb0a27913f5e426b8a1d217'
 DONOR_CONFIG = 'animals/domesticated/pig/husbandryAnimalsPig.xml'
 GAME_PATHS = ('$data/', '$dataS/')
+CONFIG_ASSET_ATTRIBUTES = ('filename', 'filenamePosed', 'animation')
 VISUAL_AGES = (0, 3, 6)
 COAT_ATLASES = (
     'pigs_FM_GS0102_diffuse.dds',
@@ -62,7 +63,7 @@ def relative_member(archive, config, reference):
 
 def rebase_nodes(xml, archive, config, folder):
     for node in xml.iter():
-        for key in ('filename', 'filenamePosed', 'animation'):
+        for key in CONFIG_ASSET_ATTRIBUTES:
             reference = node.get(key)
             if reference is not None and not reference.startswith(GAME_PATHS):
                 node.set(key, f'{folder}/{relative_member(archive, config, reference)}')
@@ -71,7 +72,7 @@ def rebase_nodes(xml, archive, config, folder):
 def stage_references(pack, config, archives):
     pending = {
         value for node in config.iter() for key, value in node.attrib.items()
-        if key in ('filename', 'filenamePosed', 'animation') and not value.startswith(GAME_PATHS)
+        if key in CONFIG_ASSET_ATTRIBUTES and not value.startswith(GAME_PATHS)
     }
     written = set()
     while pending:
@@ -108,6 +109,17 @@ def stage_references(pack, config, archives):
             if changed:
                 write_xml(model, dest)
                 continue
+        elif dest.suffix.lower() == '.xml':
+            # Locomotion XML resolves its animation XML relative to its own directory.
+            for node in ET.fromstring(data).iter():
+                for key in CONFIG_ASSET_ATTRIBUTES:
+                    ref = node.get(key)
+                    if ref is None or ref.startswith(GAME_PATHS):
+                        continue
+                    resolved = posixpath.normpath(posixpath.join(posixpath.dirname(member), ref))
+                    if resolved not in archive.NameToInfo:
+                        raise ValueError(f'{relative}: missing asset {ref}')
+                    pending.add(f'{folder}/{resolved}')
         dest.write_bytes(data)
     return len(written)
 

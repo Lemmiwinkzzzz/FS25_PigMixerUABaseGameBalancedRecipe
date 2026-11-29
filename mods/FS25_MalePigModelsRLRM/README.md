@@ -1,6 +1,6 @@
 # Male Pig Models for RLRM
 
-**Lemmiwinkzzzz** · Candidate **0.2.0.0** · `FS25_MalePigModelsRLRM.zip`
+**Lemmiwinkzzzz** · Candidate **0.2.0.1** · `FS25_MalePigModelsRLRM.zip`
 
 A native Animal Pack for Ritter's Realistic Livestock 1.4.2.0. It fits paired boar and sow models to the existing German Landrace, Berkshire, and Bentheim Black Pied subtypes at 0, 3, and 6 months. The two Black Pied patterns are fitted to the same pig geometry. The pack uses RLRM's existing tags and activity monitor on the donor rigs.
 
@@ -38,9 +38,11 @@ The source folder contains the mod descriptors and build tools. The resulting ZI
 
 ## Candidate verification
 
+Version 0.2.0.1 packages the animation XML referenced by the donor locomotion files for the newborn, juvenile, and adult rigs. The earlier ZIP omitted all three animation XML files, and FS25 reported a missing file when loading the pack.
+
 The staged ZIP passed CRC, model index, and local I3D reference checks. All 18 breed, sex, and age assignments fit in 17 pig model slots. The comparison with RLRM verified the stock row settings, state timers, sounds, and saved coat counts for those assignments. All 16 packaged shape files match their input archives byte for byte. The Black Pied diffuse atlases retain the donor alpha channel and the six occupied texture tiles. Blender previews confirmed that both coats map onto the juvenile, sow, and boar meshes.
 
-Two assembly runs using the same inputs produced a byte-identical `FS25_MalePigModelsRLRM.zip` of 48,240,603 bytes. SHA-256 `9f296df7a04c44023c23c1be47e0817048af83fed0a1efa5e909cafd5ffbc518`.
+Two assembly runs using the same inputs produced a byte-identical `FS25_MalePigModelsRLRM.zip` of 48,243,638 bytes. SHA-256 `2401555ee0a6d9610403154f0d79af09c94d809f877deaf8572c2d86ce924dee`.
 
 ## In-game check
 
