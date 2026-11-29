@@ -1,4 +1,4 @@
-# Balanced Pig Mixer
+# Pig Feed Production (Base Game Balanced)
 
 **Lemmiwinkzzzz** · Version **1.4.1.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
 
