@@ -1,30 +1,32 @@
-# Farming Simulator 25 Mods
+# Balanced Pig Mixer
 
-Each mod lives in its own folder under `mods/`. Keep its `modDesc.xml`, scripts, models, textures, and any other files it needs in that folder. The folder name is the mod's unique ID and the filename of its ZIP.
+**Lemmiwinkzzzz** · Version **1.4.1.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
 
-```text
-mods/
-  FS25_ExampleMod/
-    modDesc.xml
-    scripts/
-  FS25_AnotherMod/
-    modDesc.xml
-    textures/
+A Farming Simulator 25 production site that turns any mix of the accepted crops within each group into balanced pig food. Each cycle uses 1,000 L of ingredients and produces 1,000 L of pig food.
+
+| Group | Used per cycle | Shared storage | Accepted crops |
+| --- | ---: | ---: | --- |
+| Base | 500 L | 100,000 L | Corn, sorghum |
+| Grain | 250 L | 50,000 L | Wheat, barley |
+| Protein | 200 L | 40,000 L | Soybeans, canola, sunflowers |
+| Roots | 50 L | 10,000 L | Potatoes, sugar beet, carrots, parsnips, red beet |
+
+The mixer costs **$80,000** and has **75,000 L** of finished feed storage. Production is rated at 240 cycles per in-game month with enough ingredients and room for the output.
+
+## Download and install
+
+Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/MODS_FarmingSimulator25/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.4.1.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+
+## Credits
+
+Original mod by **Alexander_Tarasenko**. Balanced recipe, shared storage, and interface changes by **Lemmiwinkzzzz**.
+
+## Build from source
+
+Run this from the repository root. The game expects `modDesc.xml` at the root of the ZIP.
+
+```sh
+zip -r FS25_PigMixerUABaseGameBalancedRecipe.zip \
+  modDesc.xml PigMixerUA.xml PigMixerUA.i3d PigMixerUA.i3d.shapes \
+  icon_PigMixerUA.dds store_PigMixerUA.dds scripts
 ```
-
-## Mods
-
-- [Balanced Pig Mixer](mods/FS25_PigMixerUABaseGameBalancedRecipe) makes pig feed from any combination of the 12 base-game pig-feed crops in the vanilla ratios. Original mod by Alexander_Tarasenko. Modified by Lemmiwinkzzzz.
-- [Male Pig Models for RLRM](mods/FS25_MalePigModelsRLRM) fits paired boar and sow visuals for the three RLRM pig breeds. Pig models by BavarianRedneck and Chissel. Adapted by Lemmiwinkzzzz.
-
-## Add a mod
-
-1. Create a folder under `mods/` with a unique name such as `FS25_ExampleMod`.
-2. Put `modDesc.xml` at the top of that folder and preserve the mod's internal file paths.
-3. Set the mod's version in its own `modDesc.xml` so it can be updated independently.
-
-Use `Lemmiwinkzzzz` for the `<author>` field on new and modified mod entries. For a modified mod, name the original creator and credit Lemmiwinkzzzz as the modifier in each localized description.
-
-## Package a mod
-
-ZIP the contents of a single mod folder so `modDesc.xml` is at the root of the archive. Name the archive after the folder, for example `FS25_ExampleMod.zip`, and put it in the Farming Simulator 25 mods folder.
