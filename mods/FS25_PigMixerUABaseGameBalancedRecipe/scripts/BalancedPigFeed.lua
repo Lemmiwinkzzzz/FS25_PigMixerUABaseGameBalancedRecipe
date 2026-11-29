@@ -73,6 +73,39 @@ local function getNumberOfItemsInSection(frame, superFunc, list, section)
     return count
 end
 
+local function restoreMaterialLabel(label)
+    local original = label.balancedPigFeedLayout
+    if original ~= nil then
+        label.textMaxWidth = original.maxWidth
+        label.textLayoutMode = original.layoutMode
+        label.textMinSize = original.minSize
+        label:setSize(original.width)
+        label.balancedPigFeedLayout = nil
+    end
+end
+
+local function setIncomingGroupLabel(cell, group)
+    local label = cell:getAttribute("fillType")
+    label.balancedPigFeedLayout = {
+        width = label.size[1],
+        maxWidth = label.textMaxWidth,
+        layoutMode = label.textLayoutMode,
+        minSize = label.textMinSize
+    }
+    -- The remaining width belongs to the native volume and percentage labels.
+    label.textMaxWidth = nil
+    label.textLayoutMode = TextElement.LAYOUT_MODE.RESIZE
+    label.textMinSize = label.defaultTextSize * 0.6
+    label:setSize(cell.absSize[1] * 0.64)
+
+    local cropTitles = {}
+    for _, crop in ipairs(group.inputs) do
+        cropTitles[#cropTitles + 1] = g_fillTypeManager:getFillTypeTitleByIndex(crop.source.type)
+    end
+    local title = g_i18n:getText(group.title, modName)
+    label:setText(string.format("%s (%s)", title, table.concat(cropTitles, ", ")))
+end
+
 local function populateIncomingGroup(frame, superFunc, list, section, index, cell, group, production, point)
     local fillType = group.inputs[1].source.type
     local storage = point.storage
@@ -114,7 +147,7 @@ local function populateIncomingGroup(frame, superFunc, list, section, index, cel
         error(err, 0)
     end
 
-    cell:getAttribute("fillType"):setText(g_i18n:getText(group.title, modName))
+    setIncomingGroupLabel(cell, group)
 end
 
 local function configureStorage(storage, groups)
@@ -197,7 +230,8 @@ local function addRecipeText(template, layout, text, bold, maxLines)
 end
 
 local function populateCellForItemInSection(frame, superFunc, list, section, index, cell)
-    if cell.name == "fillTypeCell" then
+    if list == frame.detailsList and cell.name == "fillTypeCell" then
+        restoreMaterialLabel(cell:getAttribute("fillType"))
         local groups, production, point = getIncomingGroups(frame, list, section)
         local group = groups ~= nil and groups[index]
         if group and group.inputs[1] ~= nil then
@@ -211,9 +245,9 @@ local function populateCellForItemInSection(frame, superFunc, list, section, ind
         return
     end
 
-    local production, point = frame:getSelectedProduction()
+    local production = frame:getSelectedProduction()
     local groups = production ~= nil and production.balancedPigFeedGroups
-    if not groups or point == nil then
+    if not groups then
         return
     end
 
@@ -224,35 +258,26 @@ local function populateCellForItemInSection(frame, superFunc, list, section, ind
         return
     end
 
-    -- The game draws the crop-level inputs first. Replace only this recipe's input rows.
+    -- Replace the crop-level recipe with the quantities for one batch.
     for i = #inputLayout.elements, 1, -1 do
         inputLayout.elements[i]:delete()
     end
+    for i = #outputLayout.elements, 1, -1 do
+        outputLayout.elements[i]:delete()
+    end
 
-    local output = production.outputs[1]
-    local totalAmount = output.amount
-    local storageText = g_i18n:getText("balancedPigFeedStored", modName)
-    addRecipeText(template, inputLayout, g_i18n:getText("balancedPigFeedMixHint", modName), false, 2)
+    local batchAmountText = g_i18n:getText("balancedPigFeedBatchAmount", modName)
     for _, group in ipairs(groups) do
         local title = g_i18n:getText(group.title, modName)
         local amount = g_i18n:formatVolume(group.amount, 0)
-        local header = string.format("%s (%.0f%%)  %s", title, 100 * group.amount / totalAmount, amount)
-        addRecipeText(template, inputLayout, header, true, 2)
-
-        local stored = g_i18n:formatNumber(getGroupFillLevel(point.storage, group), 0)
-        local capacity = g_i18n:formatVolume(group.capacity, 0)
-        addRecipeText(template, inputLayout, string.format(storageText, stored, capacity), false, 2)
-
-        local cropTitles = {}
-        for _, crop in ipairs(group.inputs) do
-            cropTitles[#cropTitles + 1] = g_fillTypeManager:getFillTypeTitleByIndex(crop.source.type)
-        end
-        addRecipeText(template, inputLayout, table.concat(cropTitles, ", "), false, 3)
+        addRecipeText(template, inputLayout, string.format(batchAmountText, amount, title), false, 2)
     end
 
-    local stored = g_i18n:formatNumber(point.storage:getFillLevel(output.type), 0)
-    local capacity = g_i18n:formatVolume(point.storage:getCapacity(output.type), 0)
-    addRecipeText(template, outputLayout, string.format(storageText, stored, capacity), false, 2)
+    local output = production.outputs[1]
+    local batchOutputText = g_i18n:getText("balancedPigFeedBatchOutput", modName)
+    local outputAmount = g_i18n:formatVolume(output.amount, 0)
+    local outputTitle = g_fillTypeManager:getFillTypeTitleByIndex(output.type)
+    addRecipeText(template, outputLayout, string.format(batchOutputText, outputAmount, outputTitle), true, 3)
 
     local height = math.max(inputLayout:invalidateLayout(), outputLayout:invalidateLayout())
     cell:setSize(cell.size[1], height)
