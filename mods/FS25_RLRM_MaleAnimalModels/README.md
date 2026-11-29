@@ -1,6 +1,6 @@
 # RLRM Visual Animal Pack
 
-CO-01 development by **Lemmiwinkzzzz** for Ritter's Realistic Livestock 1.4.2.0. The target is `FS25_RLRM_MaleAnimalModels.zip`, version 0.1.0.0. This source checkpoint stages model definitions and assets for inspection. An installable pack still needs the Black Pied pig textures and compatible RLRM accessory attachments.
+CO-01 development by **Lemmiwinkzzzz** for Ritter's Realistic Livestock 1.4.2.0. The target is `FS25_RLRM_MaleAnimalModels.zip`, version 0.1.0.0. This source checkpoint stages model definitions, assets and Black Pied coat candidates for inspection. An installable test pack still needs compatible RLRM accessory attachments.
 
 ## Source archives
 
@@ -25,23 +25,39 @@ python tools/stage_visuals.py /path/to/source-zips /path/to/private-staging --st
 texlua tools/check_visual_variants.lua scripts/VisualVariants.lua
 ```
 
-The first command successfully staged 106 overrides and 289 asset files with Python 3.12.14. The staged data includes the complete original cow, pig and sheep model lists plus appended donor slots. The overlay has existing subtype IDs, existing age thresholds, new visual indices and texture selections. The script checks that the original model slots match after path rebasing and that every assignment points to an appended model slot for an existing age. The overrides do not introduce subtype definitions or DLC gates. RLRM's Highland and Brahman rules stay in the baseline definitions.
+The first command stages 106 overrides and 289 asset files with Python 3.12.14. The full command below stages all 112 overrides. The staged data includes the complete original cow, pig and sheep model lists plus appended donor slots. The overlay has existing subtype IDs, existing age thresholds, new visual indices and texture selections. The script checks that the original model slots match after path rebasing and that every assignment points to an appended model slot for an existing age. RLRM's Highland and Brahman rules stay in the baseline definitions.
 
 The Lua mock ran under LuaTeX 1.18.0. It exercised Hereford body selection, castration refresh, ram anatomy, atlas parameter copying and scope isolation from other mods' models. The hook delegates to RLRM's original functions and reads animal state to set scene-node visibility and shader parameters. FS25, GIANTS Editor, the owner's save and the DLCs were unavailable for runtime testing.
 
 See [visual stages](evidence/visual-stages.tsv) for model, sex, coat, age and DLC coverage, and the [staged asset inventory](evidence/staged-assets.txt) for archive member paths. The goat candidate uses the Animal Package's Thuringian visuals for the existing RLRM goat pair. The donor uses shared juvenile designs for sheep, and the existing chicken configuration uses a shared chick model and distinct adult hen and rooster models.
+
+## Black Pied coat candidates
+
+Use the local `.i3d.shapes` reader modules `i3d_shapes_reader` and `i3d_shapes_models` to export the two boar body meshes. Those modules are an external input to the audit and are absent from this branch. Any exporter that writes equivalent `positions`, `uv` and zero-based `triangles` arrays in NumPy NPZ format can supply the same inputs to the projection. Run with Blender 4.3 and Python with NumPy, SciPy and Pillow with DXT1 support.
+
+```sh
+PYTHONPATH=/path/to/local-shape-reader python tools/export_boar_meshes.py /path/to/source-zips /path/to/private-meshes
+blender --background --factory-startup --python-exit-code 1 --python tools/project_boar_uv.py -- \
+    /path/to/private-meshes/fs22-boar.npz /path/to/private-meshes/fs25-boar.npz /path/to/projection.npz
+python tools/black_pied_atlases.py /path/to/source-zips /path/to/projection.npz /path/to/private-atlases
+python tools/stage_visuals.py /path/to/source-zips /path/to/private-full-staging --stage-assets \
+    --black-pied-atlases /path/to/private-atlases
+python tools/audit_accessories.py /path/to/source-zips /path/to/private-full-staging /path/to/accessory-report.csv
+```
+
+All 4,557 FS25 juvenile UV vertices matched a donor piglet UV vertex within 0.000001 UV units. The FS25 female stage-3 model matched 5,362 of 5,363 vertices against the FS22 fattening pig. The two boar layouts differ. Blender projected 677,303 occupied FS25 boar UV pixels onto the scaled FS22 surface. The median separation was 0.89 mm and the 95th percentile was 4.04 mm. The transfer applies the two FS22 pigmentation maps to the existing FS25 diffuse detail. The female uses the FS22 fattening pig's pattern on the matching female layout. Juveniles use the donor piglet patterns.
+
+The command creates six local previews and three candidate DXT1 atlases. Two runs produced byte-identical atlases and previews. An independent comparison confirmed the original DDS headers, base alpha and occupied mip blocks. The atlas resolutions remain 2048 × 4096 for juveniles and 4096 × 8192 for each adult sex. The 9 juvenile and 10 adult mips whose blocks align with the empty row were updated. Shared blocks at the smallest mip sizes retain their original bytes. The staged Black Pied entries select tiles 7 and 8 at the three original RLRM ages for each sex. Engine sampling and appearance are pending.
 
 ## Open work
 
 | Requirement | Status | Evidence |
 | --- | --- | --- |
 | Pin and verify all five sources | Passed | Version, SHA-256 and ZIP integrity verified from release archives. |
-| Preserve baseline subtype definitions and unaffected model slots | Passed for staged XML | All original model slots match after path rebasing. Six Black Pied stages, four chicken stages and sixteen horse stages have their original indices. No alpaca override exists. |
+| Preserve baseline subtype definitions and unaffected model slots | Passed for staged XML | All original model slots match after path rebasing. Four chicken stages and sixteen horse stages have their original indices. No alpaca override exists. |
 | Switch male and female cattle and sheep appearances | Partially verified | Donor body and anatomy nodes are present. The pack-scoped hook passes focused Lua mocks. Engine rendering and animations are pending. |
-| Adapt both Black Pied patterns to FS25 | Blocked for integration | Read-only mesh comparison found matching juvenile UV coordinates and a near-exact match on the female model. The male UV layouts differ. See the notes below. |
-| Preserve RLRM tags, monitors and IDs | Blocked for integration | A static scene-tree probe found donor paths that point to different nodes or do not resolve. Engine attachment behavior remains untested. |
-| Assemble and validate the installable ZIP | Pending | Asset staging and a Lua hook exist. Final descriptors, texture processing, accessory mapping, packaging and game acceptance remain open. |
+| Adapt both Black Pied patterns to FS25 | Passed static checks | Three atlases and six previews generated privately. Both texture variants are staged for each sex and age. |
+| Preserve RLRM tags, monitors and IDs | Blocked for integration | The [static scene-tree report](evidence/accessory-paths.csv) identifies inherited paths that point to different nodes or do not resolve. |
+| Assemble and validate the installable ZIP | Pending | Final accessory mappings, descriptors, packaging and game acceptance remain open. |
 
-In the pig mesh probe, all 4,557 FS25 juvenile UV vertices matched a donor piglet UV vertex within 0.000001 UV units. The FS25 female stage-3 model matched 5,362 of 5,363 vertices against the FS22 fattening pig. The FS25 male stage-3 model matched zero of 5,954 coordinates against the FS22 boar at the same tolerance. These are UV-vertex proximity checks. Anatomical projection and preview checks are still required for the male model. The FS25 diffuse atlases are DXT1 with a 2-by-4 grid and an unused row. The source atlases remained unchanged during staging.
-
-The RLRM accessory probe traced each retained numeric path through the XML scene tree where both I3Ds were available. Of the 286 paths that resolved to a named baseline node, 162 either resolved to a differently named donor node or had no donor node at that index. For example, the adult Brown Swiss baseline `bumId` path reaches `hoof_f_Helper.R` in the staged donor. Same-name paths also require compatibility checks for hierarchy and placement. Sixteen DLC-related stages used external game assets and were skipped in this probe.
+The RLRM accessory probe traced each retained numeric path through the XML scene tree where both I3Ds were available. Of the 304 paths that resolved to a named baseline node, 180 either resolved to a differently named donor node or had no donor node at that index. Of those, 168 also lacked the original anchor name in the donor skeleton. For example, the adult Brown Swiss baseline `bumId` path reaches `hoof_f_Helper.R` in the staged donor. Same-name nodes also require compatibility checks for hierarchy and placement. Sixteen DLC-related stages used external game assets and were skipped in this probe.

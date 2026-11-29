@@ -47,6 +47,9 @@ VANILLA_CONFIG = {
 STAGE_SELECTION = {'COW': (0, 1, 2, 3), 'PIG': (0, 1, 2), 'SHEEP': (0, 1, 2)}
 COW_VARIANTS = {'HEREFORD', 'HIGHLAND', 'BRAHMAN', 'WATER_BUFFALO'}
 RAM_VARIANTS = {'LANDRACE', 'STEINSCHAF', 'SWISS_MOUNTAIN', 'BLACK_WELSH'}
+BLACK_PIED_ATLASES = (
+    'pigs_FM_GS0102_diffuse.dds', 'pigs_F_GS0304_diffuse.dds', 'pigs_M_GS0304_diffuse.dds',
+)
 GAME_PREFIXES = ('$data/', '$dataS/', '$pdlcdir$')
 
 
@@ -94,7 +97,7 @@ def baseline_config_path(species):
     return path.removeprefix(f'$moddir${BASELINE}/')
 
 
-def get_donor_stages(subtype, animal_type, baseline_stages, archives):
+def get_donor_stages(subtype, animal_type, baseline_stages, archives, black_pied):
     breed = subtype.attrib['breed']
     subtype_id = subtype.attrib['subType']
     if animal_type == 'COW' and breed in COW_VARIANTS:
@@ -107,7 +110,10 @@ def get_donor_stages(subtype, animal_type, baseline_stages, archives):
         # The first twelve donor model slots are the four RLRM sheep breeds in baseline order.
         return SHEEP_PACK, 'models/sheep/animals.xml', subtype_id, 'ram anatomy', baseline_stages
 
-    pair = VANILLA_PAIRS[animal_type].get(breed)
+    if animal_type == 'PIG' and breed == 'BLACK_PIED' and black_pied:
+        pair = VANILLA_PAIRS['PIG']['LANDRACE']
+    else:
+        pair = VANILLA_PAIRS[animal_type].get(breed)
     if pair is None:
         return None
 
@@ -119,7 +125,7 @@ def get_donor_stages(subtype, animal_type, baseline_stages, archives):
     return VANILLA_PACK, config_path, donor_id, None, [donor_stages[i] for i in STAGE_SELECTION[animal_type]]
 
 
-def stage_species(species, archives, overrides):
+def stage_species(species, archives, overrides, black_pied):
     animal_type = species.attrib['type']
     original_path = baseline_config_path(species)
     model_config = read_xml(archives[BASELINE], original_path)
@@ -134,7 +140,7 @@ def stage_species(species, archives, overrides):
 
     for subtype in species.findall('subType'):
         baseline_stages = subtype.findall('./visuals/visual')
-        selected = get_donor_stages(subtype, animal_type, baseline_stages, archives)
+        selected = get_donor_stages(subtype, animal_type, baseline_stages, archives, black_pied)
         if selected is None:
             continue
         source, donor_config_path, donor_id, runtime, donor_stages = selected
@@ -147,6 +153,13 @@ def stage_species(species, archives, overrides):
             model = deepcopy(baseline_model)
             donor_assets = deepcopy(donor_model.find('assets'))
             rebase_model(donor_assets, source, donor_config_path, archives[source])
+            new_coats = animal_type == 'PIG' and subtype.get('breed') == 'BLACK_PIED'
+            if new_coats:
+                if len(donor_assets.findall('texture')) != 6:
+                    raise ValueError(f'Unexpected Black Pied model atlas for {subtype_id}')
+                for tile_u in range(2):
+                    ET.SubElement(donor_assets, 'texture', multi='true', tileUIndex=str(tile_u), tileVIndex='3',
+                                  numTilesU='2', numTilesV='4', mirrorV='false')
             old_assets = model.find('assets')
             position = list(model).index(old_assets)
             model.remove(old_assets)
@@ -164,6 +177,8 @@ def stage_species(species, archives, overrides):
 
             visual = ET.SubElement(output_visuals, 'visual', minAge=baseline_stage.attrib['minAge'], visualAnimalIndex=str(model_index))
             texture_values = donor_stage.find('textureIndexes')
+            if new_coats:
+                texture_values = ET.fromstring('<textureIndexes><value>7</value><value>8</value></textureIndexes>')
             if texture_values is not None:
                 for value in texture_values.findall('value'):
                     if not 1 <= int(value.text) <= len(donor_assets.findall('texture')):
@@ -223,6 +238,16 @@ def write_xml(element, path):
     ET.ElementTree(element).write(path, encoding='utf-8', xml_declaration=True)
 
 
+def stage_pig_atlases(staging, private_atlases):
+    for filename in BLACK_PIED_ATLASES:
+        original = staging / 'assets' / VANILLA_PACK / 'animals' / 'domesticated' / 'pig' / 'textures' / filename
+        modified = private_atlases / filename
+        with original.open('rb') as old, modified.open('rb') as new:
+            if old.read(128) != new.read(128) or original.stat().st_size != modified.stat().st_size:
+                raise ValueError(f'Incompatible DDS header or mip payload length for {filename}')
+        shutil.copyfile(modified, original)
+
+
 def verify_staging(baseline, overrides, configs, archives):
     original_types = {species.attrib['type']: species for species in baseline.findall('animal')}
     model_configs = dict(configs)
@@ -279,7 +304,10 @@ def main():
     parser.add_argument('archives', type=Path, help='Directory of the five pinned source ZIPs')
     parser.add_argument('output', type=Path, help='New directory for staging XML and mapping evidence')
     parser.add_argument('--stage-assets', action='store_true', help='Copy required files into private local staging')
+    parser.add_argument('--black-pied-atlases', type=Path, help='Stage the three locally generated Black Pied atlases')
     args = parser.parse_args()
+    if args.black_pied_atlases is not None and not args.stage_assets:
+        parser.error('--black-pied-atlases requires --stage-assets')
     with ExitStack() as stack:
         archives = open_sources(args.archives, stack)
         baseline = read_xml(archives[BASELINE], 'xml/animals.xml')
@@ -289,7 +317,7 @@ def main():
         bindings = []
         for species in baseline.findall('animal'):
             if species.get('type') in VANILLA_PAIRS:
-                path, config, records = stage_species(species, archives, overrides)
+                path, config, records = stage_species(species, archives, overrides, args.black_pied_atlases is not None)
                 configs.append((path, config))
                 bindings.extend(records)
 
@@ -302,6 +330,8 @@ def main():
         (args.output / 'coverage.json').write_text(json.dumps(coverage, indent=2) + '\n', encoding='utf-8')
         if args.stage_assets:
             assets = stage_assets(configs, archives, args.output)
+            if args.black_pied_atlases is not None:
+                stage_pig_atlases(args.output, args.black_pied_atlases)
             (args.output / 'assets.txt').write_text('\n'.join(assets) + '\n', encoding='utf-8')
             print(f'Staged {len(assets)} archive files')
         print(f'Verified five source archives and staged {len(bindings)} visual overrides')

@@ -69,18 +69,18 @@ PIG	PIG_LANDRACE	LANDRACE	female		6	3	12	1,2	Model staged	FS25_AnimalPackage_van
 PIG	BOAR_LANDRACE	LANDRACE	male		0	1	13	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
 PIG	BOAR_LANDRACE	LANDRACE	male		3	2	14	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
 PIG	BOAR_LANDRACE	LANDRACE	male		6	3	15	1,2	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
-PIG	PIG_BLACK_PIED	BLACK_PIED	female		0	4	4		Black Pied textures pending				—
-PIG	PIG_BLACK_PIED	BLACK_PIED	female		3	5	5		Black Pied textures pending				—
-PIG	PIG_BLACK_PIED	BLACK_PIED	female		6	6	6		Black Pied textures pending				—
-PIG	BOAR_BLACK_PIED	BLACK_PIED	male		0	4	4		Black Pied textures pending				—
-PIG	BOAR_BLACK_PIED	BLACK_PIED	male		3	5	5		Black Pied textures pending				—
-PIG	BOAR_BLACK_PIED	BLACK_PIED	male		6	6	6		Black Pied textures pending				—
-PIG	PIG_BERKSHIRE	BERKSHIRE	female		0	7	16	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS01_type01.i3d
-PIG	PIG_BERKSHIRE	BERKSHIRE	female		3	8	17	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS02_type01.i3d
-PIG	PIG_BERKSHIRE	BERKSHIRE	female		6	9	18	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS03_type01.i3d
-PIG	BOAR_BERKSHIRE	BERKSHIRE	male		0	7	19	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
-PIG	BOAR_BERKSHIRE	BERKSHIRE	male		3	8	20	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
-PIG	BOAR_BERKSHIRE	BERKSHIRE	male		6	9	21	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		0	4	16	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS01_type01.i3d
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		3	5	17	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS02_type01.i3d
+PIG	PIG_BLACK_PIED	BLACK_PIED	female		6	6	18	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	SOW_LANDRACE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS03_type01.i3d
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		0	4	19	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		3	5	20	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
+PIG	BOAR_BLACK_PIED	BLACK_PIED	male		6	6	21	7,8	Two projected coat variants staged	FS25_AnimalPackage_vanillaEdition	BOAR_LANDRACE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		0	7	22	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS01_type01.i3d
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		3	8	23	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS02_type01.i3d
+PIG	PIG_BERKSHIRE	BERKSHIRE	female		6	9	24	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	SOW_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_F_GS03_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		0	7	25	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	0	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS01_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		3	8	26	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	3	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS02_type01.i3d
+PIG	BOAR_BERKSHIRE	BERKSHIRE	male		6	9	27	5,6	Model staged	FS25_AnimalPackage_vanillaEdition	BOAR_BERKSHIRE	6	assets/FS25_AnimalPackage_vanillaEdition/animals/domesticated/pig/straightEars/Pigs_M_GS03_type01.i3d
 SHEEP	SHEEP_LANDRACE	LANDRACE	female		0	1	16		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	0	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLambBaby.i3d
 SHEEP	SHEEP_LANDRACE	LANDRACE	female		3	2	17		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	3	assets/FS25_SheepBreedsRLRM/models/sheep/sheepLamb.i3d
 SHEEP	SHEEP_LANDRACE	LANDRACE	female		8	3	18		ram anatomy	FS25_SheepBreedsRLRM	SHEEP_LANDRACE	8	assets/FS25_SheepBreedsRLRM/models/sheep/sheepEwe.i3d

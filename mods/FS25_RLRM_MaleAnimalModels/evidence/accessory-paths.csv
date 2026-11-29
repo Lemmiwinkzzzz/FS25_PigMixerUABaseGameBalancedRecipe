@@ -1,0 +1,401 @@
+Subtype,Age,Accessory,Path,Baseline node,Donor node,Same anchor name in donor,Status
+COW_SWISS_BROWN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_SWISS_BROWN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_SWISS_BROWN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_SWISS_BROWN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_SWISS_BROWN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_SWISS_BROWN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_SWISS_BROWN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+COW_SWISS_BROWN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_SWISS_BROWN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_SWISS_BROWN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_SWISS_BROWN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_SWISS_BROWN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_SWISS_BROWN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+COW_SWISS_BROWN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_SWISS_BROWN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_SWISS_BROWN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_SWISS_BROWN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_SWISS_BROWN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_SWISS_BROWN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_SWISS_BROWN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+BULL_SWISS_BROWN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_SWISS_BROWN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_SWISS_BROWN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_SWISS_BROWN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_SWISS_BROWN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_SWISS_BROWN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+BULL_SWISS_BROWN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_SWISS_BROWN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_HOLSTEIN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_HOLSTEIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_HOLSTEIN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_HOLSTEIN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_HOLSTEIN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_HOLSTEIN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_HOLSTEIN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+COW_HOLSTEIN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_HOLSTEIN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_HOLSTEIN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_HOLSTEIN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_HOLSTEIN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_HOLSTEIN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+COW_HOLSTEIN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_HOLSTEIN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_HOLSTEIN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_HOLSTEIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_HOLSTEIN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_HOLSTEIN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_HOLSTEIN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_HOLSTEIN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_HOLSTEIN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+BULL_HOLSTEIN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_HOLSTEIN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_HOLSTEIN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_HOLSTEIN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_HOLSTEIN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_HOLSTEIN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTag,,0,Donor path differs
+BULL_HOLSTEIN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_HOLSTEIN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_ANGUS,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_ANGUS,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_ANGUS,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_ANGUS,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_ANGUS,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_ANGUS,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_ANGUS,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_ANGUS,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_ANGUS,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_ANGUS,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_ANGUS,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_ANGUS,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+COW_ANGUS,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_ANGUS,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_ANGUS,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_ANGUS,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_ANGUS,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_ANGUS,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+COW_ANGUS,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_ANGUS,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_ANGUS,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_ANGUS,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_ANGUS,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_ANGUS,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_ANGUS,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_ANGUS,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_ANGUS,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_ANGUS,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_ANGUS,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_ANGUS,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_ANGUS,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_ANGUS,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BULL_ANGUS,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_ANGUS,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_ANGUS,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_ANGUS,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_ANGUS,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_ANGUS,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BULL_ANGUS,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_ANGUS,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_LIMOUSIN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_LIMOUSIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+COW_LIMOUSIN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_LIMOUSIN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_LIMOUSIN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_LIMOUSIN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_LIMOUSIN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+COW_LIMOUSIN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_LIMOUSIN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_LIMOUSIN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+COW_LIMOUSIN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+COW_LIMOUSIN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+COW_LIMOUSIN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+COW_LIMOUSIN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+COW_LIMOUSIN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_LIMOUSIN,0,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_LIMOUSIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,6,marker,0|0|0|4,,hoof_b_Helper.R,1,Baseline path could not be resolved
+BULL_LIMOUSIN,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_LIMOUSIN,12,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_LIMOUSIN,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_LIMOUSIN,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_LIMOUSIN,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BULL_LIMOUSIN,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_LIMOUSIN,12,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+BULL_LIMOUSIN,18,marker,0|0|0|7,sprayedMarker,,0,Donor path differs
+BULL_LIMOUSIN,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BULL_LIMOUSIN,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BULL_LIMOUSIN,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BULL_LIMOUSIN,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,,0,Donor path differs
+BULL_LIMOUSIN,18,bumId,0|0|0|6,bumId,hoof_f_Helper.R,0,Donor path differs
+COW_HEREFORD,0,marker,0|0|0|4,,,1,Baseline path could not be resolved
+COW_HEREFORD,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_HEREFORD,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_HEREFORD,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_HEREFORD,6,marker,0|0|0|4,,,1,Baseline path could not be resolved
+COW_HEREFORD,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+COW_HEREFORD,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+COW_HEREFORD,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+COW_HEREFORD,12,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+COW_HEREFORD,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_HEREFORD,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_HEREFORD,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+COW_HEREFORD,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+COW_HEREFORD,12,bumId,0|0|0|6,bumId,bumId,1,Same node name
+COW_HEREFORD,18,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+COW_HEREFORD,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_HEREFORD,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_HEREFORD,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+COW_HEREFORD,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+COW_HEREFORD,18,bumId,0|0|0|6,bumId,bumId,1,Same node name
+BULL_HEREFORD,0,marker,0|0|0|4,,,1,Baseline path could not be resolved
+BULL_HEREFORD,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_HEREFORD,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_HEREFORD,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_HEREFORD,6,marker,0|0|0|4,,,1,Baseline path could not be resolved
+BULL_HEREFORD,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,,,1,Baseline path could not be resolved
+BULL_HEREFORD,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,,,1,Baseline path could not be resolved
+BULL_HEREFORD,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,,,1,Baseline path could not be resolved
+BULL_HEREFORD,12,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+BULL_HEREFORD,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_HEREFORD,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_HEREFORD,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+BULL_HEREFORD,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+BULL_HEREFORD,12,bumId,0|0|0|6,bumId,bumId,1,Same node name
+BULL_HEREFORD,18,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+BULL_HEREFORD,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_HEREFORD,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_HEREFORD,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+BULL_HEREFORD,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+BULL_HEREFORD,18,bumId,0|0|0|6,bumId,bumId,1,Same node name
+COW_HIGHLAND_CATTLE,0,,,,,,External game model
+COW_HIGHLAND_CATTLE,6,,,,,,External game model
+COW_HIGHLAND_CATTLE,12,,,,,,External game model
+COW_HIGHLAND_CATTLE,18,,,,,,External game model
+BULL_HIGHLAND_CATTLE,0,,,,,,External game model
+BULL_HIGHLAND_CATTLE,6,,,,,,External game model
+BULL_HIGHLAND_CATTLE,12,,,,,,External game model
+BULL_HIGHLAND_CATTLE,18,,,,,,External game model
+COW_BRAHMAN,0,,,,,,External game model
+COW_BRAHMAN,6,,,,,,External game model
+COW_BRAHMAN,12,,,,,,External game model
+COW_BRAHMAN,18,,,,,,External game model
+BULL_BRAHMAN,0,,,,,,External game model
+BULL_BRAHMAN,6,,,,,,External game model
+BULL_BRAHMAN,12,,,,,,External game model
+BULL_BRAHMAN,18,,,,,,External game model
+COW_WATERBUFFALO,0,marker,0|0|0|4,sprayedMarker,sprayedMarker,1,Same node name
+COW_WATERBUFFALO,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_WATERBUFFALO,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_WATERBUFFALO,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+COW_WATERBUFFALO,6,marker,0|0|0|4,sprayedMarker,sprayedMarker,1,Same node name
+COW_WATERBUFFALO,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_WATERBUFFALO,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_WATERBUFFALO,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+COW_WATERBUFFALO,12,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+COW_WATERBUFFALO,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_WATERBUFFALO,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_WATERBUFFALO,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+COW_WATERBUFFALO,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+COW_WATERBUFFALO,12,bumId,0|0|0|6,bumId,bumId,1,Same node name
+COW_WATERBUFFALO,18,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+COW_WATERBUFFALO,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+COW_WATERBUFFALO,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+COW_WATERBUFFALO,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+COW_WATERBUFFALO,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+COW_WATERBUFFALO,18,bumId,0|0|0|6,bumId,bumId,1,Same node name
+BULL_WATERBUFFALO,0,marker,0|0|0|4,sprayedMarker,sprayedMarker,1,Same node name
+BULL_WATERBUFFALO,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_WATERBUFFALO,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_WATERBUFFALO,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+BULL_WATERBUFFALO,6,marker,0|0|0|4,sprayedMarker,sprayedMarker,1,Same node name
+BULL_WATERBUFFALO,6,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_WATERBUFFALO,6,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_WATERBUFFALO,6,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+BULL_WATERBUFFALO,12,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+BULL_WATERBUFFALO,12,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_WATERBUFFALO,12,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_WATERBUFFALO,12,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+BULL_WATERBUFFALO,12,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+BULL_WATERBUFFALO,12,bumId,0|0|0|6,bumId,bumId,1,Same node name
+BULL_WATERBUFFALO,18,marker,0|0|0|7,sprayedMarker,sprayedMarker,1,Same node name
+BULL_WATERBUFFALO,18,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+BULL_WATERBUFFALO,18,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+BULL_WATERBUFFALO,18,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+BULL_WATERBUFFALO,18,noseRing,0|0|0|0|0|0|0|0|0|7,noseRing,noseRing,1,Same node name
+BULL_WATERBUFFALO,18,bumId,0|0|0|6,bumId,bumId,1,Same node name
+PIG_LANDRACE,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_LANDRACE,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_LANDRACE,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_LANDRACE,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_LANDRACE,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_LANDRACE,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_LANDRACE,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+PIG_LANDRACE,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+PIG_LANDRACE,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+BOAR_LANDRACE,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_LANDRACE,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_LANDRACE,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_LANDRACE,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_LANDRACE,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_LANDRACE,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_LANDRACE,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+BOAR_LANDRACE,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+BOAR_LANDRACE,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+PIG_BLACK_PIED,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_BLACK_PIED,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_BLACK_PIED,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_BLACK_PIED,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_BLACK_PIED,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_BLACK_PIED,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_BLACK_PIED,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+PIG_BLACK_PIED,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+PIG_BLACK_PIED,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+BOAR_BLACK_PIED,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_BLACK_PIED,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_BLACK_PIED,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_BLACK_PIED,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_BLACK_PIED,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_BLACK_PIED,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_BLACK_PIED,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+BOAR_BLACK_PIED,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+BOAR_BLACK_PIED,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+PIG_BERKSHIRE,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_BERKSHIRE,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_BERKSHIRE,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_BERKSHIRE,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+PIG_BERKSHIRE,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+PIG_BERKSHIRE,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+PIG_BERKSHIRE,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+PIG_BERKSHIRE,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+PIG_BERKSHIRE,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+BOAR_BERKSHIRE,0,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_BERKSHIRE,0,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_BERKSHIRE,0,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_BERKSHIRE,3,monitor,0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+BOAR_BERKSHIRE,3,earTagLeft,0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+BOAR_BERKSHIRE,3,earTagRight,0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+BOAR_BERKSHIRE,6,monitor,0|0|0|0|0|0|0|0|0|0|1|0|0|1,monitor,,0,Donor path differs
+BOAR_BERKSHIRE,6,earTagLeft,0|0|0|0|0|0|0|0|0|0|1|0|0|0,earTag,,0,Donor path differs
+BOAR_BERKSHIRE,6,earTagRight,0|0|0|0|0|0|0|0|0|0|2|0|0|0,earTagRight,,0,Donor path differs
+SHEEP_LANDRACE,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_LANDRACE,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_LANDRACE,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_LANDRACE,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_LANDRACE,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_LANDRACE,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_LANDRACE,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_LANDRACE,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_LANDRACE,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+RAM_LANDRACE,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_LANDRACE,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_LANDRACE,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_LANDRACE,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_LANDRACE,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_LANDRACE,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_LANDRACE,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_LANDRACE,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_LANDRACE,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+SHEEP_STEINSCHAF,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_STEINSCHAF,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_STEINSCHAF,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_STEINSCHAF,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_STEINSCHAF,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_STEINSCHAF,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_STEINSCHAF,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_STEINSCHAF,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_STEINSCHAF,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+RAM_STEINSCHAF,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_STEINSCHAF,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_STEINSCHAF,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_STEINSCHAF,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_STEINSCHAF,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_STEINSCHAF,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_STEINSCHAF,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_STEINSCHAF,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_STEINSCHAF,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+SHEEP_SWISS_MOUNTAIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_SWISS_MOUNTAIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_SWISS_MOUNTAIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_SWISS_MOUNTAIN,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_SWISS_MOUNTAIN,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_SWISS_MOUNTAIN,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_SWISS_MOUNTAIN,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_SWISS_MOUNTAIN,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_SWISS_MOUNTAIN,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+RAM_SWISS_MOUNTAIN,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_SWISS_MOUNTAIN,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_SWISS_MOUNTAIN,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_SWISS_MOUNTAIN,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_SWISS_MOUNTAIN,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_SWISS_MOUNTAIN,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_SWISS_MOUNTAIN,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_SWISS_MOUNTAIN,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_SWISS_MOUNTAIN,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+SHEEP_BLACK_WELSH,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_BLACK_WELSH,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_BLACK_WELSH,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_BLACK_WELSH,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_BLACK_WELSH,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_BLACK_WELSH,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+SHEEP_BLACK_WELSH,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+SHEEP_BLACK_WELSH,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+SHEEP_BLACK_WELSH,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+RAM_BLACK_WELSH,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_BLACK_WELSH,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_BLACK_WELSH,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_BLACK_WELSH,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_BLACK_WELSH,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_BLACK_WELSH,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTagRight,1,Same node name
+RAM_BLACK_WELSH,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,monitor,1,Same node name
+RAM_BLACK_WELSH,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,earTag,1,Same node name
+RAM_BLACK_WELSH,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,earTag,1,Donor path differs
+GOAT,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+GOAT,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+GOAT,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+GOAT,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+GOAT,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+GOAT,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+GOAT,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+GOAT,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+GOAT,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+RAM_GOAT,0,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+RAM_GOAT,0,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+RAM_GOAT,0,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+RAM_GOAT,3,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+RAM_GOAT,3,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+RAM_GOAT,3,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
+RAM_GOAT,8,monitor,0|0|0|0|0|0|0|0|0|1|0|1,monitor,,0,Donor path differs
+RAM_GOAT,8,earTagLeft,0|0|0|0|0|0|0|0|0|1|0|0,earTag,,0,Donor path differs
+RAM_GOAT,8,earTagRight,0|0|0|0|0|0|0|0|0|2|0|0,earTagRight,,0,Donor path differs
