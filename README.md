@@ -15,7 +15,7 @@ The mixer costs **$80,000** and has **75,000 L** of finished feed storage. Produ
 
 ## Download and install
 
-Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/MODS_FarmingSimulator25/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.4.1.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.4.1.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
 
 ## Credits
 
