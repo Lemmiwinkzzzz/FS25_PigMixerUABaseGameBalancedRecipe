@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="104">
     <author>Lemmiwinkzzzz</author>
-    <version>1.4.0.0</version>
+    <version>1.4.1.0</version>
     <title>
         <en>Pig Feed Production (Base Game Balanced)</en>
         <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
@@ -17,7 +17,7 @@
 Each cycle produces 1,000 L of pig feed. Crops share storage within their group. Base holds 100,000 L, Grain 50,000 L, Protein 40,000 L, and Roots 10,000 L. Finished feed has a separate 75,000 L bin. The production menu shows how much is in each input pool and lists the crops it accepts.
 
 Category: Placeable - Production Sites
-Price: $36,000
+Price: $80,000
 Daily Upkeep: $10
 Original mod by Alexander_Tarasenko.
 Modified by Lemmiwinkzzzz.]]></en>
@@ -30,7 +30,7 @@ Modified by Lemmiwinkzzzz.]]></en>
 Pro Zyklus entstehen 1.000 L Schweinefutter. Die Feldfrüchte einer Gruppe teilen sich den Lagerplatz. Die Basis fasst 100.000 L, Getreide 50.000 L, Eiweiß 40.000 L und Wurzelfrüchte 10.000 L. Fertiges Futter hat ein eigenes Lager mit 75.000 L. Das Produktionsmenü zeigt den Lagerstand und die geeigneten Feldfrüchte jeder Gruppe.
 
 Kategorie: Platzierbar - Produktionsstätten
-Preis: 36.000 €
+Preis: 80.000 €
 Tägliche Wartung: 10 €
 Originalmod von Alexander_Tarasenko.
 Überarbeitet von Lemmiwinkzzzz.]]></de>
@@ -43,7 +43,7 @@ Originalmod von Alexander_Tarasenko.
 За цикл виробляється 1 000 л корму для свиней. Культури кожної групи використовують спільний обсяг сховища. Для основи доступно 100 000 л, для зернових 50 000 л, для білкових культур 40 000 л, для коренеплодів 10 000 л. Готовий корм зберігається окремо в бункері на 75 000 л. У меню виробництва показано запас і допустимі культури кожної групи.
 
 Категорія: Розміщуване — виробничі об’єкти
-Ціна: 36 000 €
+Ціна: 80 000 €
 Щоденне утримання: 10 €
 Оригінальний мод створив Alexander_Tarasenko.
 Мод доопрацював Lemmiwinkzzzz.]]></uk>

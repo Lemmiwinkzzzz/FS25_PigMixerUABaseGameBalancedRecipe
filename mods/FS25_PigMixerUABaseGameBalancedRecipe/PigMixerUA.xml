@@ -10,7 +10,7 @@
             <function>$l10n_function_productionPoint</function>
         </functions>
         <image>store_PigMixerUA.dds</image>
-        <price>36000</price>
+        <price>80000</price>
 		<dailyUpkeep>10</dailyUpkeep>
         <lifetime>1000</lifetime>
         <rotation>0</rotation>
