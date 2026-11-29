@@ -49,6 +49,74 @@ local function getGroupFillLevel(storage, group)
     return fillLevel
 end
 
+local function getIncomingGroups(frame, list, section)
+    if list ~= frame.detailsList or section ~= 1 then
+        return nil
+    end
+
+    local production, point = frame:getSelectedProduction()
+    if production == nil or point == nil or point.storage == nil or point.sortedInputFillTypes == nil then
+        return nil
+    end
+
+    return production.balancedPigFeedGroups, production, point
+end
+
+local function getNumberOfItemsInSection(frame, superFunc, list, section)
+    local count = superFunc(frame, list, section)
+    if count ~= nil and count > 0 then
+        local groups = getIncomingGroups(frame, list, section)
+        if groups ~= nil then
+            return #groups
+        end
+    end
+    return count
+end
+
+local function populateIncomingGroup(frame, superFunc, list, section, index, cell, group, production, point)
+    local fillType = group.inputs[1].source.type
+    local storage = point.storage
+    local stored = getGroupFillLevel(storage, group)
+    local function getFillLevel(_, requestedType)
+        if requestedType == fillType then
+            return stored
+        end
+        return storage:getFillLevel(requestedType)
+    end
+
+    -- Give the native row a display-only view of this pool so its text, percentage,
+    -- and bar are all derived from the same total. The live storage stays untouched.
+    local displayStorage = setmetatable({
+        getFillLevel = getFillLevel,
+        getFreeCapacity = function(_, requestedType)
+            return storage:getFreeCapacity(requestedType)
+        end,
+        fillLevels = setmetatable({ [fillType] = stored }, { __index = storage.fillLevels })
+    }, { __index = storage })
+    local displayFillTypes = { unpack(point.sortedInputFillTypes) }
+    displayFillTypes[index] = fillType
+    local displayPoint = setmetatable({
+        sortedInputFillTypes = displayFillTypes,
+        storage = displayStorage,
+        getFillLevel = getFillLevel
+    }, { __index = point })
+
+    local selectedPoint = frame.selectedProductionPoint
+    local getSelectedProduction = rawget(frame, "getSelectedProduction")
+    frame.selectedProductionPoint = displayPoint
+    frame.getSelectedProduction = function()
+        return production, displayPoint
+    end
+    local ok, err = pcall(superFunc, frame, list, section, index, cell)
+    frame.getSelectedProduction = getSelectedProduction
+    frame.selectedProductionPoint = selectedPoint
+    if not ok then
+        error(err, 0)
+    end
+
+    cell:getAttribute("fillType"):setText(g_i18n:getText(group.title, modName))
+end
+
 local function configureStorage(storage, groups)
     local groupByFillType = {}
     for _, group in ipairs(groups) do
@@ -128,7 +196,16 @@ local function addRecipeText(template, layout, text, bold, maxLines)
     end
 end
 
-local function populateRecipeCell(frame, superFunc, list, section, index, cell)
+local function populateCellForItemInSection(frame, superFunc, list, section, index, cell)
+    if cell.name == "fillTypeCell" then
+        local groups, production, point = getIncomingGroups(frame, list, section)
+        local group = groups ~= nil and groups[index]
+        if group and group.inputs[1] ~= nil then
+            populateIncomingGroup(frame, superFunc, list, section, index, cell, group, production, point)
+            return
+        end
+    end
+
     superFunc(frame, list, section, index, cell)
     if list ~= frame.detailsList or cell.name ~= "recipeCell" then
         return
@@ -186,7 +263,11 @@ end
 
 if InGameMenuProductionFrame ~= nil and InGameMenuProductionFrame.populateCellForItemInSection ~= nil then
     InGameMenuProductionFrame.populateCellForItemInSection = Utils.overwrittenFunction(
-        InGameMenuProductionFrame.populateCellForItemInSection, populateRecipeCell)
+        InGameMenuProductionFrame.populateCellForItemInSection, populateCellForItemInSection)
+    if InGameMenuProductionFrame.getNumberOfItemsInSection ~= nil then
+        InGameMenuProductionFrame.getNumberOfItemsInSection = Utils.overwrittenFunction(
+            InGameMenuProductionFrame.getNumberOfItemsInSection, getNumberOfItemsInSection)
+    end
 end
 
 -- Round a capacity expressed in liters down if converting back would exceed it.
