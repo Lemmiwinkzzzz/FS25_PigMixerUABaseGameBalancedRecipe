@@ -93,6 +93,7 @@ def stage_references(pack, config, archives):
             changed = False
             refs = [(node, 'filename') for node in model.findall('./Files/File')]
             refs += [(node, 'externalShapesFile') for node in model.findall('Shapes') if node.get('externalShapesFile')]
+            refs += [(node, 'externalAnimFile') for node in model.findall('Animation') if node.get('externalAnimFile')]
             for node, attr in refs:
                 ref = node.attrib[attr]
                 if ref.startswith(GAME_PATHS):
