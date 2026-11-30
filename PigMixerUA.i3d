@@ -107,6 +107,7 @@
       <Normalmap fileId="46"/>
       <Glossmap fileId="47"/>
     </Material>
+    <Material name="augerEnamel_mat" materialId="50" diffuseColor="0.055 0.121 0.102 1" specularColor="0.36 0.64 0.18"/>
     <Material name="augerGraphite_mat" materialId="49" diffuseColor="0.065 0.072 0.068 1" specularColor="0.22 0.5 0"/>
     <Material name="UnnamedMaterial" materialId="18" diffuseColor="1 1 1 1">
     </Material>
@@ -290,6 +291,8 @@
         <TransformGroup name="leftSiloFeedAuger" translation="5.79448 0 -3.15568" nodeId="172">
           <Shape name="feedAugerMetal" shapeId="31" materialIds="16" nodeId="173" castsShadows="true" receiveShadows="true" clipDistance="300"/>
           <Shape name="motorAndSkirt" shapeId="32" materialIds="49" nodeId="174" castsShadows="true" receiveShadows="true" clipDistance="175"/>
+          <Shape name="formedHousingAndSaddle" shapeId="38" materialIds="50" nodeId="181" castsShadows="true" receiveShadows="true" clipDistance="300"/>
+          <Shape name="standFoundation" shapeId="39" materialIds="9" nodeId="182" castsShadows="true" receiveShadows="true" clipDistance="300"/>
         </TransformGroup>
       </TransformGroup>
       <TransformGroup name="collisions" nodeId="167">
@@ -299,6 +302,11 @@
           <Shape name="binEndRight" translation="1.02 1.68 6.64" rotation="0.0000 0 0" shapeId="35" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="178"/>
           <Shape name="binFloor" translation="1.02 0.22 0" rotation="0.0000 0 0" shapeId="36" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="179"/>
           <Shape name="augerCasing" translation="5.79448 3.17 -6.65568" rotation="-18.0296 0 0" shapeId="37" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="180"/>
+          <Shape name="standPlinth" translation="5.79448 0.06500 -6.07207" rotation="0.0000 0 0" shapeId="40" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="183"/>
+          <Shape name="standPostL" translation="5.40448 1.53945 -6.65207" rotation="0.0000 0 0" shapeId="41" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="184"/>
+          <Shape name="standPostR" translation="6.18448 1.53945 -6.65207" rotation="0.0000 0 0" shapeId="41" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="185"/>
+          <Shape name="standRail" translation="5.79448 2.87889 -6.65207" rotation="0.0000 0 0" shapeId="42" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="186"/>
+          <Shape name="outletChute" translation="5.79448 5.50000 -8.08568" rotation="51.7796 0 0" shapeId="43" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="187"/>
         <Shape name="tipCollision" translation="-2.66775 0 0" shapeId="30" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="168" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="18"/>
       </TransformGroup>
       <TransformGroup name="soundNode" translation="1.03027 1.8456 -0.0452465" nodeId="169"/>
