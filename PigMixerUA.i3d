@@ -314,6 +314,8 @@
           <Shape name="standPostR" translation="6.18448 1.53945 -6.65207" rotation="0.0000 0 0" shapeId="41" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="185"/>
           <Shape name="standRail" translation="5.79448 2.87889 -6.65207" rotation="0.0000 0 0" shapeId="42" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="186"/>
           <Shape name="outletChute" translation="5.79448 5.50000 -8.08568" rotation="51.7796 0 0" shapeId="43" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="187"/>
+          <Shape name="siloBoot" shapeId="45" translation="5.794480 0.415000 -3.175680" rotation="0.000000 0 0" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="189"/>
+          <Shape name="takeoffTube" shapeId="46" translation="5.794480 0.455434 -4.630680" rotation="7.840990 0 0" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="190"/>
         <Shape name="tipCollision" translation="-2.66775 0 0" shapeId="30" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="168" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="18"/>
       </TransformGroup>
       <TransformGroup name="soundNode" translation="1.03027 1.8456 -0.0452465" nodeId="169"/>
