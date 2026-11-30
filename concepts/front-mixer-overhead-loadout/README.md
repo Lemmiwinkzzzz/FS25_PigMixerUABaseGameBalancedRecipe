@@ -1,0 +1,30 @@
+# Pig feed mixing station
+
+A ground-up visual proposal for Lemmiwinkzzzz’s FS25 pig feed mod. The front of the site is the loader approach. The trailer lane runs along its left side, viewed from that approach.
+
+![Concept view with four pieces of equipment identified](concept.jpg)
+
+### Layout and operation
+
+- **Front mixer (A).** A single open green tub on a stationary frame accepts the loader bucket. The concept mouth is about 12.2 by 3.0 m. Three vertical mixing screws are visible from the cab. A gated rear outlet leads to a short enclosed feeder at the foot of the elevator.
+- **Ingredient store (B).** A single exterior shell behind the tub represents 200 m³ of raw storage. Its straight-sided section is approximately 8.4 by 4.8 by 5.0 m, with sloped bottoms below. A covered collection trough and a metering screw return ingredients to the mixer. The existing storage groups handle the individual crops.
+- **Bucket elevator (C).** One slim, enclosed lift serves the two stages in sequence. During receipt, the head diverter directs an individual crop delivery into the ingredient store. During production, stored ingredients come back to the tub and the diverter sends the blended feed into the raised bin. A short chute connects each diverter outlet to a roof inlet. The head drive, access ladder and service landing identify the high point of the system.
+- **Finished-feed loadout (D).** A single overhead hopper holds 75 m³ of finished feed. Four columns support the bin. Bracing runs down the sides, leaving both ends of the trailer lane open. The rack-and-pinion slide gate and short flexible sleeve sit over the pickup point, with the sleeve lip at the existing 4.70 m height.
+
+![Front mixer detail with the open tub and three vertical screws](mixer.jpg)
+
+![Plan showing vehicle approaches, elevator distribution, and the metered return](site-plan.png)
+
+### Real equipment behind the concept
+
+SKIOLD’s Belarus pig-feed installation documents the full process from dosing through mixing, conveying and ready-feed storage. The FS25 layout combines equipment from several real systems to put the loader and trailer where the player needs them. The complete arrangement is an original visual design by Lemmiwinkzzzz. [SKIOLD installation](https://skiold.com/installations/feed-milling-plant-in-belarus)
+
+The mixer takes its open tub and stationary discharge arrangement from the SILOKING StaticLine family. The elevator, distribution, and metered return follow equipment used in feed plants. [SILOKING stationary mixers](https://www.siloking.com/en/product-lines/staticline) · [AGI feed-handling equipment](https://www.aggrowth.com/globalassets/2.0-resources/brochures/commercial/platforms/feed/e8491a8f-6876-4bab-98e6-c668f3d65369.pdf)
+
+FCS lists its 1412 overhead bin at 2,720 ft³, approximately 77,000 L. Its drawings and photographs provide a close visual reference for the mod’s 75,000 L usable capacity. The concept adapts the frame height to the existing game spout. [FCS loadout range](https://fcsmfg.com/product/advantage-overhead-loadout-bin/) · [FCS 1412 drawing (PDF)](https://fcsmfg.com/wp-content/uploads/2023/02/adv-ohlo-65t.pdf)
+
+### FS25 baseline
+
+The concept uses v1.5.3.0’s $80,000 purchase price, $10 daily upkeep, 1,000 L output per cycle, 50/25/20/5 recipe, 100,000 / 50,000 / 40,000 / 10,000 L input pools and 75,000 L finished-feed storage. Production speed, operating cost, supported crops, UI and 2,000 L/s trailer loading follow that same baseline. All dimensions and finishes shown here are for visual design review.
+
+The playable baseline is pinned to the existing source and download commits. [Saved source](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/tree/fallback-before-redesign-1.5.3.0) · [Playable v1.5.3.0 ZIP](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/104e1fa64ea5646728d1144403b3e79d89def2a4/FS25_PigMixerUABaseGameBalancedRecipe/1.5.3.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
