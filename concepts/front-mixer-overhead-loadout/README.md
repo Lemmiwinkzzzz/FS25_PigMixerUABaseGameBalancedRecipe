@@ -4,6 +4,18 @@ A ground-up visual proposal for Lemmiwinkzzzz’s FS25 pig feed mod. The front o
 
 ![Concept view with four pieces of equipment identified](concept.jpg)
 
+### Size comparison
+
+Measured from the loader side, the current v1.5.3.0 equipment is 15.7 m wide, 9.3 m deep and 8.5 m tall. The proposed equipment is 17.5 m wide, 9.4 m deep and 16.0 m tall. The elevator sets the new height. The finished-feed bin roof peaks at 12.2 m, with the trailer spout at 4.7 m.
+
+![Current and proposed equipment from the same angle and at the same scale](size-comparison.jpg)
+
+The current in-game placement area measures 18 × 22 m. The proposed concrete apron measures 22.5 × 15 m and leaves 4.2 m in front of the mixer. Where a loader cannot approach across the adjoining yard, the recommended apron is 22.5 × 21 m. The extra 6 m at the front gives the loader a 10.2 m straight approach, close to the current 10.4 m.
+
+![Top views comparing the current placement area and the proposed apron](footprint-comparison.jpg)
+
+Below their eaves, the proposed ingredient and finished-feed bin shells enclose about 236,000 L and 81,000 L respectively. These gross geometric volumes include the tapered bottoms. They allow room for the 200,000 L ingredient capacity and 75,000 L finished-feed capacity used in the game.
+
 ### Layout and operation
 
 - **Front mixer (A).** A single open green tub on a stationary frame accepts the loader bucket. The concept mouth is about 12.2 by 3.0 m. Three vertical mixing screws are visible from the cab. A gated rear outlet leads to a short enclosed feeder at the foot of the elevator.
