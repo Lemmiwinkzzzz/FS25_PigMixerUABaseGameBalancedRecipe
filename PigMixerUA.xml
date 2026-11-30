@@ -137,7 +137,8 @@
 		</sellingStation>
 
         <loadingStation node="loadingStation" supportsExtension="false">
-            <loadTrigger triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillTypes="PIGFOOD" fillLitersPerSecond="2000" >
+            <loadTrigger dischargeNode="feedSpout" dischargeWidth="0.28" dischargeLength="0.28" triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillTypes="PIGFOOD" fillLitersPerSecond="2000">
+                <effectNode effectClass="ParticleEffect" effectNode="feedEmitter" particleType="unloading" materialType="unloading" />
 			
 				<sounds>
                     <loading template="silosActive" />
@@ -179,6 +180,9 @@
         <i3dMapping id="palletTrigger" node="0>6|1" />
 		<i3dMapping id="unloadTriggerMarker" node="0>6|2" />
         <i3dMapping id="unloadTriggerAINode" node="0>6|3" />
+        <i3dMapping id="loadingStation" node="0>6" />
+        <i3dMapping id="feedSpout" node="0>6|7" />
+        <i3dMapping id="feedEmitter" node="0>6|7|0" />
         <i3dMapping id="loadingTrigger" node="0>6|4" />
         <i3dMapping id="loadingTriggerAINode" node="0>6|5" />
         <i3dMapping id="loadTriggerMarker" node="0>6|6" />

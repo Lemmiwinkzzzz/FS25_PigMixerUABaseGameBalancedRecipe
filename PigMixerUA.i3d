@@ -107,6 +107,7 @@
       <Normalmap fileId="46"/>
       <Glossmap fileId="47"/>
     </Material>
+    <Material name="augerGraphite_mat" materialId="49" diffuseColor="0.065 0.072 0.068 1" specularColor="0.22 0.5 0"/>
     <Material name="UnnamedMaterial" materialId="18" diffuseColor="1 1 1 1">
     </Material>
     <Material name="warningStripes_mat" materialId="19">
@@ -152,13 +153,16 @@
       </TransformGroup>
       <Shape name="infoTrigger" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="70" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
       <TransformGroup name="sellingStation" nodeId="71">
-        <Shape name="exactFillRootNode" translation="-2.609 0.157 -0.0320662" rotation="0 90 0" shapeId="2" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="72" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <Shape name="palletTrigger" translation="-2.60861 2.157 -0.0320662" rotation="0 90 0" shapeId="3" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="73" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
+        <Shape name="exactFillRootNode" translation="1.03 2.75 0" rotation="0 90 0" shapeId="2" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="72" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
+        <Shape name="palletTrigger" translation="1.03 3.10 0" rotation="0 90 0" shapeId="3" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="73" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
         <TransformGroup name="unloadTriggerMarker" translation="-2.60861 0 0.967934" nodeId="74"/>
         <TransformGroup name="unloadTriggerAINode" translation="-2.60861 0 -0.0320662" rotation="0 90 0" nodeId="75"/>
-        <Shape name="loadingTrigger" translation="-2.93503 2 0.0777169" shapeId="4" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="76" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="loadingTriggerAINode" translation="-1.91997 0 -0.520351" nodeId="77"/>
-        <TransformGroup name="loadTriggerMarker" translation="-2.60861 0 -1.03207" nodeId="78"/>
+        <Shape name="loadingTrigger" translation="5.79448 2.35 -8.49568" shapeId="4" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="76" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
+        <TransformGroup name="loadingTriggerAINode" translation="5.79448 0 -8.49568" rotation="0 90 0" nodeId="77"/>
+        <TransformGroup name="loadTriggerMarker" translation="5.79448 0 -8.49568" nodeId="78"/>
+        <TransformGroup name="feedSpout" translation="5.79448 4.70 -8.49568" nodeId="170">
+          <Shape name="feedEmitter" shapeId="33" nonRenderable="true" materialIds="15" nodeId="171"/>
+        </TransformGroup>
       </TransformGroup>
       <TransformGroup name="productionPoint" nodeId="79">
         <Shape name="playerTrigger" translation="0.785 1 -7.49207" shapeId="5" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="80" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
@@ -175,7 +179,7 @@
       <TransformGroup name="visuals" nodeId="88">
         <TransformGroup name="mixer" translation="1.05889 -0.687374 0" nodeId="89">
           <Shape name="mixers" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="8" clipDistance="500" nodeId="90" castsShadows="true" receiveShadows="true" materialIds="12">
-            <Shape name="mixerCol" translation="1.05889 -8.68393e-08 -0.993326" rotation="-90 -0 0" shapeId="9" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="91" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="13"/>
+            <TransformGroup name="mixerCol" nodeId="91"/>
           </Shape>
           <Shape name="decals" translation="0 -1.16416 0" shapeId="10" clipDistance="500" nodeId="92" castsShadows="true" receiveShadows="true" materialIds="10"/>
           <Shape name="props" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="11" clipDistance="500" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="11">
@@ -283,8 +287,18 @@
           <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="165" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
         </Shape>
         <Shape name="iconPigDecal" translation="-0.368201 2.73241 5.60576" rotation="90 -90 0" scale="0.6 1 0.6" shapeId="29" clipDistance="100" nodeId="166" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="14"/>
+        <TransformGroup name="leftSiloFeedAuger" translation="5.79448 0 -3.15568" nodeId="172">
+          <Shape name="feedAugerMetal" shapeId="31" materialIds="16" nodeId="173" castsShadows="true" receiveShadows="true" clipDistance="300"/>
+          <Shape name="motorAndSkirt" shapeId="32" materialIds="49" nodeId="174" castsShadows="true" receiveShadows="true" clipDistance="175"/>
+        </TransformGroup>
       </TransformGroup>
       <TransformGroup name="collisions" nodeId="167">
+          <Shape name="binFront" translation="-0.49 1.68 0" rotation="0.0000 0 0" shapeId="34" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="175"/>
+          <Shape name="binBack" translation="2.52 1.68 0" rotation="0.0000 0 0" shapeId="34" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="176"/>
+          <Shape name="binEndLeft" translation="1.02 1.68 -6.64" rotation="0.0000 0 0" shapeId="35" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="177"/>
+          <Shape name="binEndRight" translation="1.02 1.68 6.64" rotation="0.0000 0 0" shapeId="35" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="178"/>
+          <Shape name="binFloor" translation="1.02 0.22 0" rotation="0.0000 0 0" shapeId="36" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="179"/>
+          <Shape name="augerCasing" translation="5.79448 3.17 -6.65568" rotation="-18.0296 0 0" shapeId="37" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="180"/>
         <Shape name="tipCollision" translation="-2.66775 0 0" shapeId="30" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="168" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="18"/>
       </TransformGroup>
       <TransformGroup name="soundNode" translation="1.03027 1.8456 -0.0452465" nodeId="169"/>
