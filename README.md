@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz** · Version **1.5.2.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
+**Lemmiwinkzzzz** · Version **1.5.3.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
 
 A Farming Simulator 25 production site that turns any mix of the accepted crops within each group into balanced pig food. Each cycle uses 1,000 L of ingredients and produces 1,000 L of pig food.
 
@@ -13,11 +13,11 @@ A Farming Simulator 25 production site that turns any mix of the accepted crops 
 
 The mixer costs **$80,000** and has **75,000 L** of finished feed storage. Production is rated at 240 cycles per in-game month with enough ingredients and room for the output.
 
-Use a loader or high-discharge implement to tip crops into the open green bin. To collect finished feed, center the trailer under the raised auger on the left silo and start filling. Beneath that silo, a flanged receiving boot fits the slide gate and feeds a short transfer screw up to the auger inlet. [Model renders](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/tree/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.2.0/renders)
+Use a loader or high-discharge implement to tip crops into the open green bin. To collect finished feed, center the trailer under the raised auger on the left silo and start filling. The left silo's slide gate feeds a rounded screw trough through a flanged adapter. A compact gearmotor drives the transfer screw into the foot of the lift auger. The lift has a separate head drive, a braced saddle, and a flexible discharge sleeve. [Model renders](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/tree/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.3.0/renders)
 
 ## Download and install
 
-Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.2.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.3.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
 
 ## Credits
 
