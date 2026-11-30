@@ -266,18 +266,15 @@ local function populateCellForItemInSection(frame, superFunc, list, section, ind
         outputLayout.elements[i]:delete()
     end
 
-    local batchAmountText = g_i18n:getText("balancedPigFeedBatchAmount", modName)
+    local batchAmountText = "%dx %s"
     for _, group in ipairs(groups) do
         local title = g_i18n:getText(group.title, modName)
-        local amount = g_i18n:formatVolume(group.amount, 0)
-        addRecipeText(template, inputLayout, string.format(batchAmountText, amount, title), false, 2)
+        addRecipeText(template, inputLayout, string.format(batchAmountText, group.amount, title), false, 2)
     end
 
     local output = production.outputs[1]
-    local batchOutputText = g_i18n:getText("balancedPigFeedBatchOutput", modName)
-    local outputAmount = g_i18n:formatVolume(output.amount, 0)
     local outputTitle = g_fillTypeManager:getFillTypeTitleByIndex(output.type)
-    addRecipeText(template, outputLayout, string.format(batchOutputText, outputAmount, outputTitle), true, 3)
+    addRecipeText(template, outputLayout, string.format(batchAmountText, output.amount, outputTitle), true, 3)
 
     local height = math.max(inputLayout:invalidateLayout(), outputLayout:invalidateLayout())
     cell:setSize(cell.size[1], height)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="104">
     <author>Lemmiwinkzzzz</author>
-    <version>1.5.0.0</version>
+    <version>1.5.0.1</version>
     <title>
         <en>Pig Feed Production (Base Game Balanced)</en>
         <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
@@ -72,16 +72,6 @@ Originalmod von Alexander_Tarasenko.
             <en>Balanced Pig Feed</en>
             <de>Ausgewogenes Schweinefutter</de>
             <uk>Збалансований корм для свиней</uk>
-        </text>
-        <text name="balancedPigFeedBatchAmount">
-            <en>%s of %s</en>
-            <de>%s %s</de>
-            <uk>%s — %s</uk>
-        </text>
-        <text name="balancedPigFeedBatchOutput">
-            <en>Produces %s of %s per cycle.</en>
-            <de>Ergibt %s %s pro Zyklus.</de>
-            <uk>За цикл виробляється %s (%s).</uk>
         </text>
         <text name="balancedPigFeedBase">
             <en>Base</en>
