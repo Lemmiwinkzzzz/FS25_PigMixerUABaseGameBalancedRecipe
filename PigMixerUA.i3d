@@ -44,6 +44,7 @@
     <File fileId="4" filename="$data/shared/warningStripes_specular.png"/>
     <File fileId="20" filename="$data/shared/white_diffuse.png"/>
     <File fileId="48" filename="$dataS/menu/hud/fillTypes/hud_fill_pig.png"/>
+    <File fileId="49" filename="augerHardware.dds"/>
   </Files>
 
 
@@ -115,6 +116,11 @@
       <Texture fileId="2"/>
       <Normalmap fileId="3"/>
       <Glossmap fileId="4"/>
+    </Material>
+    <Material name="augerHardwareDecal_mat" materialId="51" alphaBlending="true" customShaderId="16">
+      <Texture fileId="49"/>
+      <Normalmap fileId="42"/>
+      <Glossmap fileId="43"/>
     </Material>
   </Materials>
 
@@ -293,6 +299,7 @@
           <Shape name="motorAndSkirt" shapeId="32" materialIds="49" nodeId="174" castsShadows="true" receiveShadows="true" clipDistance="175"/>
           <Shape name="formedHousingAndSaddle" shapeId="38" materialIds="50" nodeId="181" castsShadows="true" receiveShadows="true" clipDistance="300"/>
           <Shape name="standFoundation" shapeId="39" materialIds="9" nodeId="182" castsShadows="true" receiveShadows="true" clipDistance="300"/>
+          <Shape name="augerHardwareDecals" shapeId="44" materialIds="51" nodeId="188" castsShadows="false" receiveShadows="true" decalLayer="1" clipDistance="50"/>
         </TransformGroup>
       </TransformGroup>
       <TransformGroup name="collisions" nodeId="167">

@@ -30,5 +30,5 @@ Run this from the repository root. The game expects `modDesc.xml` at the root of
 ```sh
 zip -r FS25_PigMixerUABaseGameBalancedRecipe.zip \
   modDesc.xml PigMixerUA.xml PigMixerUA.i3d PigMixerUA.i3d.shapes \
-  icon_PigMixerUA.dds store_PigMixerUA.dds scripts
+  icon_PigMixerUA.dds store_PigMixerUA.dds augerHardware.dds scripts
 ```
