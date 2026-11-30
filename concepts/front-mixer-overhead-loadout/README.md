@@ -2,7 +2,9 @@
 
 A ground-up visual proposal for Lemmiwinkzzzz’s FS25 pig feed mod. The front of the site is the loader approach. The trailer lane runs along its left side, viewed from that approach.
 
-[**View the detailed station, renders and GIANTS Editor model ZIP**](detailed/README.md)
+[**View the revised drive-through station, tractor clearance drawing, renders and model ZIP**](drive-through/README.md)
+
+[Previous detailed station](detailed/README.md)
 
 ### Earlier straight-sided study
 
