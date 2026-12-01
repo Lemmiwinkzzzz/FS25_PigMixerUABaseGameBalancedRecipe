@@ -1,325 +1,189 @@
-<?xml version="1.0" encoding="iso-8859-1"?>
-
-<i3D name="PigMixerUA.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
-  <Asset>
-    <Export program="GIANTS Editor 64bit" version="10.0.8"/>
-  </Asset>
-
-  <Files>
-    <File fileId="45" filename="$data/maps/mapEU/textures/props/roofVents_diffuse.png"/>
-    <File fileId="46" filename="$data/maps/mapEU/textures/props/roofVents_normal.png"/>
-    <File fileId="47" filename="$data/maps/mapEU/textures/props/roofVents_specular.png"/>
-    <File fileId="44" filename="$data/placeables/agi/shared/agiBinManagerDecal_diffuse.png"/>
-    <File fileId="41" filename="$data/placeables/agi/shared/agiDecals_diffuse.png"/>
-    <File fileId="34" filename="$data/placeables/agi/shared/agiSilos_diffuse.png"/>
-    <File fileId="35" filename="$data/placeables/agi/shared/agiSilos_normal.png"/>
-    <File fileId="36" filename="$data/placeables/agi/shared/agiSilos_specular.png"/>
-    <File fileId="38" filename="$data/placeables/agi/shared/agiSilos_vmask.png"/>
-    <File fileId="28" filename="$data/placeables/planET/bga99kw/bgaConcrete_diffuse.dds"/>
-    <File fileId="29" filename="$data/placeables/planET/bga99kw/bgaConcrete_normal.dds"/>
-    <File fileId="30" filename="$data/placeables/planET/bga99kw/bgaConcrete_specular.dds"/>
-    <File fileId="13" filename="$data/placeables/planET/bga99kw/bgaGrid_diffuse.dds"/>
-    <File fileId="14" filename="$data/placeables/planET/bga99kw/bgaGrid_normal.dds"/>
-    <File fileId="15" filename="$data/placeables/planET/bga99kw/bgaGrid_specular.dds"/>
-    <File fileId="17" filename="$data/placeables/planET/bga99kw/bgaProps_diffuse.dds"/>
-    <File fileId="18" filename="$data/placeables/planET/bga99kw/bgaProps_normal.dds"/>
-    <File fileId="19" filename="$data/placeables/planET/bga99kw/bgaProps_specular.dds"/>
-    <File fileId="5" filename="$data/placeables/planET/bga99kw/bgaTile_diffuse.dds"/>
-    <File fileId="6" filename="$data/placeables/planET/bga99kw/bgaTile_normal.dds"/>
-    <File fileId="7" filename="$data/placeables/planET/bga99kw/bgaTile_specular.dds"/>
-    <File fileId="37" filename="$data/shaders/buildingShader.xml"/>
-    <File fileId="16" filename="$data/shaders/decalShader.xml"/>
-    <File fileId="8" filename="$data/shaders/placeableShader.xml"/>
-    <File fileId="21" filename="$data/shaders/vehicleShader.xml"/>
-    <File fileId="31" filename="$data/shared/assets/assetLibraryDecals_diffuse.dds"/>
-    <File fileId="32" filename="$data/shared/assets/assetLibraryDecals_normal.dds"/>
-    <File fileId="33" filename="$data/shared/assets/assetLibraryDecals_vmask.png"/>
-    <File fileId="42" filename="$data/shared/default_normal.png"/>
-    <File fileId="43" filename="$data/shared/default_specular.png"/>
-    <File fileId="23" filename="$data/shared/detailLibrary/flat_normal.png"/>
-    <File fileId="24" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.png"/>
-    <File fileId="22" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.png"/>
-    <File fileId="2" filename="$data/shared/warningStripes_diffuse.png"/>
-    <File fileId="3" filename="$data/shared/warningStripes_normal.png"/>
-    <File fileId="4" filename="$data/shared/warningStripes_specular.png"/>
-    <File fileId="20" filename="$data/shared/white_diffuse.png"/>
-    <File fileId="48" filename="$dataS/menu/hud/fillTypes/hud_fill_pig.png"/>
-    <File fileId="49" filename="augerHardware.dds"/>
-  </Files>
-
-
-  <Materials>
-    <Material name="agiBinManagerDecal_mat" materialId="5" customShaderId="16">
-      <Texture fileId="44"/>
-      <Normalmap fileId="42"/>
-    </Material>
-    <Material name="agiDecals_mat" materialId="6" alphaBlending="true" customShaderId="16">
-      <Texture fileId="41"/>
-      <Normalmap fileId="42"/>
-      <Glossmap fileId="43"/>
-    </Material>
-    <Material name="agiSilos_mat" materialId="7" customShaderId="37">
-      <Texture fileId="34"/>
-      <Normalmap fileId="35"/>
-      <Glossmap fileId="36"/>
-      <Custommap name="mMaskMap" fileId="38"/>
-    </Material>
-    <Material name="assetLibraryDecals_mat" materialId="8">
-      <Texture fileId="31"/>
-      <Normalmap fileId="32"/>
-      <Glossmap fileId="33"/>
-    </Material>
-    <Material name="beton_mat" materialId="9" customShaderId="8">
-      <Texture fileId="28"/>
-      <Normalmap fileId="29"/>
-      <Glossmap fileId="30"/>
-    </Material>
-    <Material name="bgaGrid_mat" materialId="10" customShaderId="16">
-      <Texture fileId="13"/>
-      <Normalmap fileId="14"/>
-      <Glossmap fileId="15"/>
-    </Material>
-    <Material name="bgaProps_mat" materialId="11" customShaderId="8">
-      <Texture fileId="17"/>
-      <Normalmap fileId="18"/>
-      <Glossmap fileId="19"/>
-    </Material>
-    <Material name="bgaTile_mat" materialId="12" customShaderId="8">
-      <Texture fileId="5"/>
-      <Normalmap fileId="6"/>
-      <Glossmap fileId="7"/>
-    </Material>
-    <Material name="col_mat" materialId="13" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
-    </Material>
-    <Material name="hud_fill_pig_mat" materialId="14">
-      <Texture fileId="48"/>
-    </Material>
-    <Material name="lambert1" materialId="15" diffuseColor="0.501961 0.501961 0.501961 1">
-    </Material>
-    <Material name="mixer_mat" materialId="16" customShaderId="21">
-      <Texture fileId="20"/>
-      <Custommap name="detailSpecular" fileId="22"/>
-      <Custommap name="detailNormal" fileId="23"/>
-      <Custommap name="detailDiffuse" fileId="24"/>
-      <CustomParameter name="colorScale" value="0.422111 0.422111 0.422111"/>
-    </Material>
-    <Material name="roofVents_mat" materialId="17" customShaderId="8">
-      <Texture fileId="45"/>
-      <Normalmap fileId="46"/>
-      <Glossmap fileId="47"/>
-    </Material>
-    <Material name="augerEnamel_mat" materialId="50" diffuseColor="0.055 0.121 0.102 1" specularColor="0.36 0.64 0.18"/>
-    <Material name="augerGraphite_mat" materialId="49" diffuseColor="0.065 0.072 0.068 1" specularColor="0.22 0.5 0"/>
-    <Material name="UnnamedMaterial" materialId="18" diffuseColor="1 1 1 1">
-    </Material>
-    <Material name="warningStripes_mat" materialId="19">
-      <Texture fileId="2"/>
-      <Normalmap fileId="3"/>
-      <Glossmap fileId="4"/>
-    </Material>
-    <Material name="augerHardwareDecal_mat" materialId="51" alphaBlending="true" customShaderId="16">
-      <Texture fileId="49"/>
-      <Normalmap fileId="42"/>
-      <Glossmap fileId="43"/>
-    </Material>
-  </Materials>
-
-
-  <Shapes externalShapesFile="PigMixerUA.i3d.shapes">
-  </Shapes>
-
-  <Scene>
-    <TransformGroup name="PigMixerUA" clipDistance="800" nodeId="51">
-      <TransformGroup name="clearAreas" nodeId="52">
-        <TransformGroup name="clearAreaStart01" translation="-11 0 -9" nodeId="53">
-          <TransformGroup name="clearAreaWidth01" translation="0 0 18" nodeId="54"/>
-          <TransformGroup name="clearAreaHeight01" translation="22 0 0" nodeId="55"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="levelAreas" nodeId="56">
-        <TransformGroup name="levelAreaStart01" translation="-11 0 -9" nodeId="57">
-          <TransformGroup name="levelAreaWidth01" translation="0 0 18" nodeId="58"/>
-          <TransformGroup name="levelAreaHeight01" translation="22 0 0" nodeId="59"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="indoorAreas" nodeId="60">
-        <TransformGroup name="indoorAreaStart01" translation="-5.0172 0 -8.4016" nodeId="61">
-          <TransformGroup name="indoorAreaWidth01" translation="0 0 16.456" nodeId="62"/>
-          <TransformGroup name="indoorAreaHeight01" translation="13.982 0 0" nodeId="63"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="testAreas" nodeId="64">
-        <TransformGroup name="testAreaStart01" translation="-11 0 -9" nodeId="65">
-          <TransformGroup name="testAreaEnd01" translation="22 11 18" nodeId="66"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="67">
-        <TransformGroup name="tipOcclusionUpdateAreaStart01" translation="-11 0 -9" nodeId="68">
-          <TransformGroup name="tipOcclusionUpdateAreaEnd01" translation="22 0 18" nodeId="69"/>
-        </TransformGroup>
-      </TransformGroup>
-      <Shape name="infoTrigger" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="70" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-      <TransformGroup name="sellingStation" nodeId="71">
-        <Shape name="exactFillRootNode" translation="1.03 2.75 0" rotation="0 90 0" shapeId="2" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="72" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <Shape name="palletTrigger" translation="1.03 3.10 0" rotation="0 90 0" shapeId="3" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="73" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="unloadTriggerMarker" translation="-2.60861 0 0.967934" nodeId="74"/>
-        <TransformGroup name="unloadTriggerAINode" translation="-2.60861 0 -0.0320662" rotation="0 90 0" nodeId="75"/>
-        <Shape name="loadingTrigger" translation="5.79448 2.35 -8.49568" shapeId="4" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="76" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="loadingTriggerAINode" translation="5.79448 0 -8.49568" rotation="0 90 0" nodeId="77"/>
-        <TransformGroup name="loadTriggerMarker" translation="5.79448 0 -8.49568" nodeId="78"/>
-        <TransformGroup name="feedSpout" translation="5.79448 4.70 -8.49568" nodeId="170">
-          <Shape name="feedEmitter" shapeId="33" nonRenderable="true" materialIds="15" nodeId="171"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="productionPoint" nodeId="79">
-        <Shape name="playerTrigger" translation="0.785 1 -7.49207" shapeId="5" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="80" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="playerTriggerMarker" translation="0.78517 0 -7.69207" nodeId="81"/>
-      </TransformGroup>
-      <TransformGroup name="warningStripes" nodeId="82">
-        <TransformGroup name="warningStripes" translation="-8.5 0 0" clipDistance="200" nodeId="83">
-          <Shape name="warningStripesCorner1" translation="3.5 0 -4.5" shapeId="6" clipDistance="200" nodeId="84" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner2" translation="8.2 4.54747e-15 -4.5" shapeId="7" clipDistance="200" nodeId="85" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner3" translation="8.2 0 4.5" rotation="0 180 0" shapeId="6" clipDistance="200" nodeId="86" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner4" translation="3.5 -1.13687e-15 4.5" rotation="0 180 0" shapeId="7" clipDistance="200" nodeId="87" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="visuals" nodeId="88">
-        <TransformGroup name="mixer" translation="1.05889 -0.687374 0" nodeId="89">
-          <Shape name="mixers" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="8" clipDistance="500" nodeId="90" castsShadows="true" receiveShadows="true" materialIds="12">
-            <TransformGroup name="mixerCol" nodeId="91"/>
-          </Shape>
-          <Shape name="decals" translation="0 -1.16416 0" shapeId="10" clipDistance="500" nodeId="92" castsShadows="true" receiveShadows="true" materialIds="10"/>
-          <Shape name="props" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="11" clipDistance="500" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="11">
-            <Shape name="props.002" translation="1.05889 1.08927e-07 1.24598" rotation="-90 -0 0" shapeId="12" clipDistance="500" nodeId="94" castsShadows="true" receiveShadows="true" materialIds="11"/>
-          </Shape>
-          <TransformGroup name="mixerBlades" translation="0 3.13737 0" nodeId="95">
-            <TransformGroup name="mixers1" translation="-0.370001 -2.11558 3.41431" rotation="-0 90 0" nodeId="96">
-              <Shape name="mixerLeft1" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="97" castsShadows="true" receiveShadows="true" materialIds="16"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<i3D name="PigMixerUA" version="1.6">
+    <Asset>
+        <Export program="Lemmiwinkzzzz model tools" version="1.0" />
+    </Asset>
+    <Files>
+        <File fileId="1" filename="textures/station_diffuse.dds" />
+        <File fileId="2" filename="textures/station_normal.dds" />
+        <File fileId="3" filename="textures/station_specular.dds" />
+        <File fileId="4" filename="$data/shaders/buildingShader.xml" />
+        <File fileId="5" filename="textures/station_mMask.dds" />
+    </Files>
+    <Materials>
+        <Material name="stationSurfaces" materialId="1" customShaderId="4">
+            <Texture fileId="1" />
+            <Normalmap fileId="2" />
+            <Glossmap fileId="3" />
+            <Custommap name="mMaskMap" fileId="5" />
+        </Material>
+        <Material name="utility" materialId="2" diffuseColor="0.5 0.5 0.5 1" />
+    </Materials>
+    <Shapes externalShapesFile="PigMixerUA.i3d.shapes" />
+    <Scene>
+        <TransformGroup name="PigMixerUA" nodeId="200">
+            <TransformGroup name="visuals" nodeId="1" lodDistance="0 75">
+                <TransformGroup name="LOD0" nodeId="2">
+                    <Shape name="ingredientStore" nodeId="3" shapeId="1" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="4" shapeId="2" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadout" nodeId="5" shapeId="3" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="6" shapeId="4" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew1" nodeId="7" shapeId="5" materialIds="1" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew2" nodeId="8" shapeId="6" materialIds="1" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew3" nodeId="9" shapeId="7" materialIds="1" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="10" shapeId="8" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="11" shapeId="9" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="12" shapeId="10" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="13" shapeId="11" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="14" shapeId="12" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="apron" nodeId="15" shapeId="13" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="16" shapeId="14" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="17" shapeId="15" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="roofConnections" nodeId="18" shapeId="16" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="19" shapeId="17" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="20" shapeId="18" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="21" shapeId="19" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="slideBlade" nodeId="22" shapeId="20" materialIds="1" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                </TransformGroup>
+                <TransformGroup name="LOD1" nodeId="100">
+                    <Shape name="ingredientStore" nodeId="23" shapeId="21" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="24" shapeId="22" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadout" nodeId="25" shapeId="23" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="26" shapeId="24" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew1" nodeId="27" shapeId="25" materialIds="1" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew2" nodeId="28" shapeId="26" materialIds="1" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew3" nodeId="29" shapeId="27" materialIds="1" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="30" shapeId="28" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="31" shapeId="29" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="32" shapeId="30" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="33" shapeId="31" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="34" shapeId="32" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="apron" nodeId="35" shapeId="33" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="36" shapeId="34" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="37" shapeId="35" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="roofConnections" nodeId="38" shapeId="36" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="39" shapeId="37" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="40" shapeId="38" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="41" shapeId="39" materialIds="1" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="slideBlade" nodeId="42" shapeId="40" materialIds="1" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                </TransformGroup>
             </TransformGroup>
-            <TransformGroup name="mixers2" translation="-0.370001 -2.11558 -0.185694" rotation="-0 90 0" nodeId="98">
-              <Shape name="mixerLeft2" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="16"/>
+            <TransformGroup name="loadoutCollision" nodeId="201">
+                <Shape name="laneFloor203" nodeId="203" shapeId="41" materialIds="1" translation="5.79000 -0.08000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="loaderFloor204" nodeId="204" shapeId="42" materialIds="1" translation="2.70000 -0.08000 1.93500" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad205" nodeId="205" shapeId="43" materialIds="1" translation="3.68000 0.14000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion206" nodeId="206" shapeId="44" materialIds="1" translation="3.68000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad207" nodeId="207" shapeId="43" materialIds="1" translation="7.90000 0.14000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion208" nodeId="208" shapeId="44" materialIds="1" translation="7.90000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="sideBracing209" nodeId="209" shapeId="45" materialIds="1" translation="5.79000 3.39000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad210" nodeId="210" shapeId="43" materialIds="1" translation="3.68000 0.14000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion211" nodeId="211" shapeId="44" materialIds="1" translation="3.68000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad212" nodeId="212" shapeId="43" materialIds="1" translation="7.90000 0.14000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion213" nodeId="213" shapeId="44" materialIds="1" translation="7.90000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="sideBracing214" nodeId="214" shapeId="45" materialIds="1" translation="5.79000 3.39000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="portalHeader215" nodeId="215" shapeId="46" materialIds="1" translation="3.68000 7.47000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="portalHeader216" nodeId="216" shapeId="46" materialIds="1" translation="7.90000 7.47000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="flexibleSleeve217" nodeId="217" shapeId="47" materialIds="1" translation="5.79000 4.86500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="gateGuides218" nodeId="218" shapeId="48" materialIds="1" translation="6.10000 5.12500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedBinBody219" nodeId="219" shapeId="49" materialIds="1" translation="5.79000 9.25000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper220" nodeId="220" shapeId="50" materialIds="1" translation="5.79000 5.45500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper221" nodeId="221" shapeId="51" materialIds="1" translation="5.79000 6.10000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper222" nodeId="222" shapeId="52" materialIds="1" translation="5.79000 7.00000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
             </TransformGroup>
-            <TransformGroup name="mixers3" translation="-0.370001 -2.11558 -3.78569" rotation="-0 90 0" nodeId="100">
-              <Shape name="mixerLeft3" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="101" castsShadows="true" receiveShadows="true" materialIds="16"/>
+            <TransformGroup name="equipmentDatums" nodeId="202">
+                <TransformGroup name="finishedRoofInlet" nodeId="300" translation="5.79000 12.39000 -9.25000" />
+                <TransformGroup name="ingredientRoofInlet" nodeId="301" translation="6.37000 8.81000 1.65000" />
+                <TransformGroup name="meteredReturnOutlet" nodeId="302" translation="1.92000 3.20000 2.24000" />
+                <TransformGroup name="trailerFillOutlet" nodeId="303" translation="5.79000 4.70000 -9.25000" />
             </TransformGroup>
-          </TransformGroup>
-          <Shape name="bunkerFillVolume" shapeId="14" clipDistance="300" nodeId="102" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          <Shape name="blok" translation="-1.05889 0.687374 0" shapeId="15" clipDistance="500" nodeId="103" castsShadows="true" receiveShadows="true" materialIds="9"/>
-        </TransformGroup>
-        <TransformGroup name="hopperBin1805" translation="5.79448 0 3.78399" rotation="0 -41.8388 0" clipDistance="800" nodeId="104">
-          <TransformGroup name="visuals" nodeId="105">
-            <TransformGroup name="visuals_lod" lodDistance="0 110" nodeId="106">
-              <TransformGroup name="hopperBin1805_lod0" nodeId="107">
-                <TransformGroup name="hopperBin1805_top" nodeId="108">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 5.82263 0" clipDistance="600" nodeId="109"/>
-                  <Shape name="hopperBin1805_screwDecals" shapeId="16" clipDistance="20" nodeId="110" castsShadows="false" receiveShadows="true" decalLayer="1" skinBindNodeIds="110 112 116 119" materialIds="8"/>
-                  <TransformGroup name="hopperBin1805Cover" translation="-0.273679 8.42603 -0.326158" rotation="-178 -38.4741 180" clipDistance="600" nodeId="111">
-                    <TransformGroup name="hopperBin1805CoverScrewDecals" translation="-0.011338 -8.43585 -0.124668" rotation="30 -1e-06 -1e-06" clipDistance="20" nodeId="112"/>
-                  </TransformGroup>
-                  <Shape name="hopperBin1805CoverWire" translation="-1.76363 6.92697 -2.20102" rotation="-32.045 38.4741 0" shapeId="17" clipDistance="600" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="7"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_mid" nodeId="114">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 3.58598 0" clipDistance="600" nodeId="115"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" translation="0 3.58598 0" clipDistance="20" nodeId="116"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_ground" nodeId="117">
-                  <TransformGroup name="hopperBin1805_visual" clipDistance="600" nodeId="118"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" clipDistance="20" nodeId="119"/>
-                  <Shape name="hopperBin1805_decals" rotation="0 -83.8494 0" shapeId="18" clipDistance="100" nodeId="120" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-                  <TransformGroup name="hopperBin1805CoverHandle" translation="-1.77507 3.1439 -2.21463" rotation="90.051 50.5402 -180" clipDistance="600" nodeId="121"/>
-                </TransformGroup>
-                <Shape name="binManager01" translation="0.975859 3.68197 -2.67419" rotation="0 159.561 0" shapeId="19" clipDistance="600" nodeId="122" castsShadows="true" receiveShadows="true" skinBindNodeIds="122 109 111 115 118 121" materialIds="7">
-                  <Shape name="decal" translation="-0.003104 -0.890699 -0.018848" shapeId="20" clipDistance="50" nodeId="123" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
-                </Shape>
-              </TransformGroup>
-              <TransformGroup name="hopperBin1805_lod1" nodeId="124">
-                <Shape name="hopperBin1805" shapeId="21" clipDistance="500" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="7"/>
-              </TransformGroup>
+            <TransformGroup name="equipmentCollision" nodeId="400">
+                <Shape name="tubFront" nodeId="401" shapeId="53" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="-0.49 2.095 0" />
+                <Shape name="tubFrontShoulder" nodeId="402" shapeId="54" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="-0.35 0.871 0" rotation="0 0 30.82" />
+                <Shape name="tubBack" nodeId="403" shapeId="53" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="2.49 2.095 0" />
+                <Shape name="tubBackShoulder" nodeId="404" shapeId="54" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="2.35 0.871 0" rotation="0 0 -30.82" />
+                <Shape name="tubEndL" nodeId="405" shapeId="55" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 1.82 -6.08" />
+                <Shape name="tubEndR" nodeId="406" shapeId="55" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 1.82 6.08" />
+                <Shape name="tubFloor" nodeId="407" shapeId="56" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 0.715 0" />
+                <Shape name="rawStoreBody" nodeId="408" shapeId="57" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 5.69 2.3" />
+                <Shape name="rawCone173" nodeId="409" shapeId="58" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 1.95 2.3" />
+                <Shape name="rawCone217" nodeId="410" shapeId="59" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 2.405 2.3" />
+                <Shape name="rawCone264" nodeId="411" shapeId="60" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 2.925 2.3" />
+                <Shape name="storePost412" nodeId="413" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 -1.65" />
+                <Shape name="storePost414" nodeId="415" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 -1.65" />
+                <Shape name="storePost416" nodeId="417" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 2.3" />
+                <Shape name="storePost418" nodeId="419" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 6.25" />
+                <Shape name="storePost420" nodeId="421" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 6.25" />
+                <Shape name="storePost422" nodeId="423" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 1.5" />
+                <Shape name="storePost424" nodeId="425" shapeId="61" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 3.08" />
+                <Shape name="bootHousing" nodeId="426" shapeId="62" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="5.28 0.64 -4.45" />
+                <Shape name="elevatorLegs" nodeId="427" shapeId="63" nonRenderable="true" materialIds="2" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="5.28 9.36 -4.45" />
             </TransformGroup>
-            <Shape name="decals" translation="0 5.82263 0" rotation="0 105.924 0" shapeId="22" clipDistance="100" nodeId="126" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          </TransformGroup>
-          <TransformGroup name="collisions" nodeId="127">
-            <Shape name="col" translation="0 0.106832 0" rotation="0 -9.61853 0" shapeId="23" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="128" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-            <Shape name="tipCollision" translation="0.083235 0 0.014797" rotation="0 -10.0802 0" shapeId="24" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="129" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          </TransformGroup>
-          <Shape name="occluder" shapeId="25" nodeId="130" castsShadows="true" receiveShadows="true" nonRenderable="true" occluder="true" materialIds="15"/>
-        </TransformGroup>
-        <TransformGroup name="hopperBin1805" translation="5.79448 0 -3.15568" rotation="0 -41.8388 0" clipDistance="800" nodeId="131">
-          <TransformGroup name="visuals" nodeId="132">
-            <TransformGroup name="visuals_lod" lodDistance="0 110" nodeId="133">
-              <TransformGroup name="hopperBin1805_lod0" nodeId="134">
-                <TransformGroup name="hopperBin1805_top" nodeId="135">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 5.82263 0" clipDistance="600" nodeId="136"/>
-                  <Shape name="hopperBin1805_screwDecals" shapeId="16" clipDistance="20" nodeId="137" castsShadows="false" receiveShadows="true" decalLayer="1" skinBindNodeIds="137 139 143 146" materialIds="8"/>
-                  <TransformGroup name="hopperBin1805Cover" translation="-0.273679 8.42603 -0.326158" rotation="-178 -38.4741 180" clipDistance="600" nodeId="138">
-                    <TransformGroup name="hopperBin1805CoverScrewDecals" translation="-0.011338 -8.43585 -0.124668" rotation="30 -1e-06 -1e-06" clipDistance="20" nodeId="139"/>
-                  </TransformGroup>
-                  <Shape name="hopperBin1805CoverWire" translation="-1.76363 6.92697 -2.20102" rotation="-32.045 38.4741 0" shapeId="17" clipDistance="600" nodeId="140" castsShadows="true" receiveShadows="true" materialIds="7"/>
+            <TransformGroup name="site" nodeId="428">
+                <TransformGroup name="clearAreaStart01" nodeId="429" translation="-13.01 0 -13.02">
+                    <TransformGroup name="clearAreaWidth01" nodeId="430" translation="0 0 7.54" />
+                    <TransformGroup name="clearAreaHeight01" nodeId="431" translation="37.6 0 0" />
                 </TransformGroup>
-                <TransformGroup name="hopperBin1805_mid" nodeId="141">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 3.58598 0" clipDistance="600" nodeId="142"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" translation="0 3.58598 0" clipDistance="20" nodeId="143"/>
+                <TransformGroup name="clearAreaStart02" nodeId="432" translation="-4.8 0 -5.48">
+                    <TransformGroup name="clearAreaWidth02" nodeId="433" translation="0 0 14.83" />
+                    <TransformGroup name="clearAreaHeight02" nodeId="434" translation="15 0 0" />
                 </TransformGroup>
-                <TransformGroup name="hopperBin1805_ground" nodeId="144">
-                  <TransformGroup name="hopperBin1805_visual" clipDistance="600" nodeId="145"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" clipDistance="20" nodeId="146"/>
-                  <Shape name="hopperBin1805_decals" rotation="0 -83.8494 0" shapeId="18" clipDistance="100" nodeId="147" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-                  <TransformGroup name="hopperBin1805CoverHandle" translation="-1.77507 3.1439 -2.21463" rotation="90.051 50.5402 -180" clipDistance="600" nodeId="148"/>
+                <TransformGroup name="levelAreaStart01" nodeId="435" translation="-13.01 0 -13.02">
+                    <TransformGroup name="levelAreaWidth01" nodeId="436" translation="0 0 7.54" />
+                    <TransformGroup name="levelAreaHeight01" nodeId="437" translation="37.6 0 0" />
                 </TransformGroup>
-                <Shape name="binManager01" translation="0.975859 3.68197 -2.67419" rotation="0 159.561 0" shapeId="19" clipDistance="600" nodeId="149" castsShadows="true" receiveShadows="true" skinBindNodeIds="149 136 138 142 145 148" materialIds="7">
-                  <Shape name="decal" translation="-0.003104 -0.890699 -0.018848" shapeId="20" clipDistance="50" nodeId="150" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
-                </Shape>
-              </TransformGroup>
-              <TransformGroup name="hopperBin1805_lod1" nodeId="151">
-                <Shape name="hopperBin1805" shapeId="21" clipDistance="500" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="7"/>
-              </TransformGroup>
+                <TransformGroup name="levelAreaStart02" nodeId="438" translation="-4.8 0 -5.48">
+                    <TransformGroup name="levelAreaWidth02" nodeId="439" translation="0 0 14.83" />
+                    <TransformGroup name="levelAreaHeight02" nodeId="440" translation="15 0 0" />
+                </TransformGroup>
+                <TransformGroup name="testAreaStart01" nodeId="441" translation="-13.01 0 -13.02">
+                    <TransformGroup name="testAreaEnd01" nodeId="442" translation="37.6 13.3 7.54" />
+                </TransformGroup>
+                <TransformGroup name="testAreaStart02" nodeId="443" translation="-4.8 0 -5.48">
+                    <TransformGroup name="testAreaEnd02" nodeId="444" translation="15 19.1 14.83" />
+                </TransformGroup>
+                <TransformGroup name="tipOcclusionStart01" nodeId="445" translation="-13.01 0 -13.02">
+                    <TransformGroup name="tipOcclusionEnd01" nodeId="446" translation="37.6 0 7.54" />
+                </TransformGroup>
+                <TransformGroup name="tipOcclusionStart02" nodeId="447" translation="-4.8 0 -5.48">
+                    <TransformGroup name="tipOcclusionEnd02" nodeId="448" translation="15 0 14.83" />
+                </TransformGroup>
+                <TransformGroup name="aiUpdateStart01" nodeId="449" translation="-13.01 0 -13.02">
+                    <TransformGroup name="aiUpdateEnd01" nodeId="450" translation="37.6 0 7.54" />
+                </TransformGroup>
+                <TransformGroup name="aiUpdateStart02" nodeId="451" translation="-4.8 0 -5.48">
+                    <TransformGroup name="aiUpdateEnd02" nodeId="452" translation="15 0 14.83" />
+                </TransformGroup>
+                <TransformGroup name="indoorAreaStart01" nodeId="453" translation="3.56 0 -11.46">
+                    <TransformGroup name="indoorAreaWidth01" nodeId="454" translation="0 0 4.42" />
+                    <TransformGroup name="indoorAreaHeight01" nodeId="455" translation="4.46 0 0" />
+                </TransformGroup>
+                <TransformGroup name="indoorAreaStart02" nodeId="456" translation="3.97 0 -1.9">
+                    <TransformGroup name="indoorAreaWidth02" nodeId="457" translation="0 0 8.4" />
+                    <TransformGroup name="indoorAreaHeight02" nodeId="458" translation="4.8 0 0" />
+                </TransformGroup>
             </TransformGroup>
-            <Shape name="decals" translation="0 5.82263 0" rotation="0 105.924 0" shapeId="22" clipDistance="100" nodeId="153" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          </TransformGroup>
-          <TransformGroup name="collisions" nodeId="154">
-            <Shape name="col" translation="0 0.106832 0" rotation="0 -9.61853 0" shapeId="23" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="155" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-            <Shape name="tipCollision" translation="0.083235 0 0.014797" rotation="0 -10.0802 0" shapeId="24" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="156" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          </TransformGroup>
-          <Shape name="occluder" shapeId="25" nodeId="157" castsShadows="true" receiveShadows="true" nonRenderable="true" occluder="true" materialIds="15"/>
+            <TransformGroup name="operation" nodeId="459">
+                <TransformGroup name="sellingStation" nodeId="460">
+                    <Shape name="exactFillNode" nodeId="461" shapeId="64" nonRenderable="true" materialIds="2" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" translation="1 2.91 0" />
+                    <Shape name="palletTrigger" nodeId="462" shapeId="65" nonRenderable="true" materialIds="2" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" translation="1 2.45 0" />
+                    <TransformGroup name="unloadTriggerMarker" nodeId="463" translation="-2.60861 0 0.967934" />
+                    <TransformGroup name="unloadTriggerAINode" nodeId="464" rotation="0 90 0" translation="-2.60861 0 -0.0320662" />
+                </TransformGroup>
+                <TransformGroup name="loadingStation" nodeId="465">
+                    <TransformGroup name="feedSpout" nodeId="466" translation="5.79 4.695 -9.25">
+                        <Shape name="feedStream" nodeId="475" shapeId="70" rotation="90 0 0" visibility="false" materialIds="2" castsShadows="true" receiveShadows="true" clipDistance="160" />
+                        <Shape name="feedEmitter" nodeId="476" shapeId="71" materialIds="2" nonRenderable="true" />
+                    </TransformGroup>
+                    <Shape name="loadingTrigger" nodeId="467" shapeId="66" nonRenderable="true" materialIds="2" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" translation="5.79 2.295 -9.25" />
+                    <TransformGroup name="loadingTriggerAINode" nodeId="468" rotation="0 -90 0" translation="5.79 0 -9.25" />
+                    <TransformGroup name="loadTriggerMarker" nodeId="469" translation="5.79 0 -9.25" />
+                </TransformGroup>
+                <Shape name="playerTrigger" nodeId="470" shapeId="67" nonRenderable="true" materialIds="2" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" translation="-1.47 1.02 5.42" />
+                <TransformGroup name="playerTriggerMarker" nodeId="471" translation="-1.47 0 5.42" />
+                <Shape name="infoTrigger" nodeId="472" shapeId="68" nonRenderable="true" materialIds="2" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" translation="-0.8 1.15 0.12" />
+                <TransformGroup name="soundNode" nodeId="473" translation="1 1.05 0" />
+                <Shape name="bunkerFillVolume" nodeId="474" materialIds="2" shapeId="69" nonRenderable="true" translation="1 0 0" />
+            </TransformGroup>
         </TransformGroup>
-        <Shape name="mixers.001" translation="0.984476 -0.271114 -3.86839" shapeId="26" clipDistance="500" nodeId="158" castsShadows="true" receiveShadows="true" materialIds="12"/>
-        <Shape name="mixers.001" translation="1.00448 -0.271114 3.11516" shapeId="26" clipDistance="500" nodeId="159" castsShadows="true" receiveShadows="true" materialIds="12"/>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 -3.68165" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="160" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="161" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 -0.083042" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="162" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="163" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 3.52477" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="164" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="165" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="iconPigDecal" translation="-0.368201 2.73241 5.60576" rotation="90 -90 0" scale="0.6 1 0.6" shapeId="29" clipDistance="100" nodeId="166" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="14"/>
-        <TransformGroup name="leftSiloFeedAuger" translation="5.79448 0 -3.15568" nodeId="172">
-          <Shape name="feedAugerMetal" shapeId="31" materialIds="16" nodeId="173" castsShadows="true" receiveShadows="true" clipDistance="300"/>
-          <Shape name="motorAndSkirt" shapeId="32" materialIds="49" nodeId="174" castsShadows="true" receiveShadows="true" clipDistance="175"/>
-          <Shape name="formedHousingAndSaddle" shapeId="38" materialIds="50" nodeId="181" castsShadows="true" receiveShadows="true" clipDistance="300"/>
-          <Shape name="standFoundation" shapeId="39" materialIds="9" nodeId="182" castsShadows="true" receiveShadows="true" clipDistance="300"/>
-          <Shape name="augerHardwareDecals" shapeId="44" materialIds="51" nodeId="188" castsShadows="false" receiveShadows="true" decalLayer="1" clipDistance="50"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="collisions" nodeId="167">
-          <Shape name="binFront" translation="-0.49 1.68 0" rotation="0.0000 0 0" shapeId="34" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="175"/>
-          <Shape name="binBack" translation="2.52 1.68 0" rotation="0.0000 0 0" shapeId="34" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="176"/>
-          <Shape name="binEndLeft" translation="1.02 1.68 -6.64" rotation="0.0000 0 0" shapeId="35" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="177"/>
-          <Shape name="binEndRight" translation="1.02 1.68 6.64" rotation="0.0000 0 0" shapeId="35" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="178"/>
-          <Shape name="binFloor" translation="1.02 0.22 0" rotation="0.0000 0 0" shapeId="36" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="179"/>
-          <Shape name="augerCasing" translation="5.79448 3.17 -6.65568" rotation="-18.0296 0 0" shapeId="37" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="180"/>
-          <Shape name="standPlinth" translation="5.79448 0.06500 -6.07207" rotation="0.0000 0 0" shapeId="40" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="183"/>
-          <Shape name="standPostL" translation="5.40448 1.53945 -6.65207" rotation="0.0000 0 0" shapeId="41" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="184"/>
-          <Shape name="standPostR" translation="6.18448 1.53945 -6.65207" rotation="0.0000 0 0" shapeId="41" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="185"/>
-          <Shape name="standRail" translation="5.79448 2.87889 -6.65207" rotation="0.0000 0 0" shapeId="42" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="186"/>
-          <Shape name="outletChute" translation="5.79448 5.50000 -8.08568" rotation="51.7796 0 0" shapeId="43" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="187"/>
-          <Shape name="siloBoot" shapeId="45" translation="5.794480 0.360000 -3.035680" rotation="0.000000 0 0" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="189"/>
-          <Shape name="takeoffTube" shapeId="46" translation="5.794480 0.455434 -4.630680" rotation="7.840990 0 0" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nonRenderable="true" materialIds="13" nodeId="190"/>
-        <Shape name="tipCollision" translation="-2.66775 0 0" shapeId="30" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="168" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="18"/>
-      </TransformGroup>
-      <TransformGroup name="soundNode" translation="1.03027 1.8456 -0.0452465" nodeId="169"/>
-    </TransformGroup>
-  </Scene>
-
+    </Scene>
 </i3D>

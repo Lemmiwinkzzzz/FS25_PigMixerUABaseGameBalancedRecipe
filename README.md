@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz** · Version **1.5.3.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
+**Lemmiwinkzzzz** · In-game test build **1.6.0.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
 
 A Farming Simulator 25 production site that turns any mix of the accepted crops within each group into balanced pig food. Each cycle uses 1,000 L of ingredients and produces 1,000 L of pig food.
 
@@ -13,15 +13,21 @@ A Farming Simulator 25 production site that turns any mix of the accepted crops 
 
 The mixer costs **$80,000** and has **75,000 L** of finished feed storage. Production is rated at 240 cycles per in-game month with enough ingredients and room for the output.
 
-Use a loader or high-discharge implement to tip crops into the open green bin. To collect finished feed, center the trailer under the raised auger on the left silo and start filling. The left silo's slide gate feeds a rounded screw trough through a flanged adapter. A compact gearmotor drives the transfer screw into the foot of the lift auger. The lift has a separate head drive, a braced saddle, and a flexible discharge sleeve. [Model renders](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/tree/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.3.0/renders)
+Tip the loader bucket over the rim of the green mixer. The physical loose-crop receiver and pallet trigger are inside the tub. The production controls drive the three mixer screws and the mixing loop while the recipe is running.
+
+Drive a trailer under the left-hand overhead bin and start filling. The powered slide opens at the start of loading. A feed stream and unloading particles share the outlet at the bottom of the flexible sleeve. The slide closes when loading stops.
+
+The straight lane is 36 m long, 5.66 m clear between the footings and 4.70 m clear below the sleeve. A 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported mesh and collision shapes. [Dimension drawing](concepts/front-mixer-overhead-loadout/drive-through/clearance.png) · [Station render](concepts/front-mixer-overhead-loadout/field-test/equipment.jpg) · [Gate drive detail](concepts/front-mixer-overhead-loadout/field-test/gear.jpg)
 
 ## Download and install
 
-Download the ZIP, leave it zipped, and place it in your FS25 `mods` folder. Enable **Pig Feed Production (Base Game Balanced)** in the save's mod list. [Download the playable ZIP](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/downloads/FS25_PigMixerUABaseGameBalancedRecipe/1.5.3.0/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the same filename. Enable **Pig Feed Production (Base Game Balanced)** in the save’s mod list. For a field test, place the station where both ends of its longer pad open onto level yard. [Download the installable 1.6.0.0 test mod](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+
+The near model has 36,452 visible triangles. Its native bulk stream adds 1,024 while loading. The crop receiver, both screw LODs and the sound and effect mappings were verified from the packaged files. The loading controls were exercised using GIANTS’ published Lua with test doubles for the engine. In-game audio playback, shader rendering and a live vehicle test are pending.
 
 ## Credits
 
-Original mod by **Alexander_Tarasenko**. Balanced recipe, shared storage, interface changes, and discharge auger by **Lemmiwinkzzzz**.
+Original mod by **Alexander_Tarasenko**. Redesigned station, balanced recipe, shared storage, interface and loadout integration by **Lemmiwinkzzzz**.
 
 ## Build from source
 
@@ -30,5 +36,5 @@ Run this from the repository root. The game expects `modDesc.xml` at the root of
 ```sh
 zip -r FS25_PigMixerUABaseGameBalancedRecipe.zip \
   modDesc.xml PigMixerUA.xml PigMixerUA.i3d PigMixerUA.i3d.shapes \
-  icon_PigMixerUA.dds store_PigMixerUA.dds augerHardware.dds scripts
+  icon_PigMixerUA.dds store_PigMixerUA.dds textures scripts
 ```
