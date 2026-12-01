@@ -22,8 +22,8 @@
             <category>production</category>
             <tab>factories</tab>
         </brush>
-        <vertexBufferMemoryUsage>5352416</vertexBufferMemoryUsage>
-        <indexBufferMemoryUsage>342108</indexBufferMemoryUsage>
+        <vertexBufferMemoryUsage>5309664</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>339756</indexBufferMemoryUsage>
         <textureMemoryUsage>11228568</textureMemoryUsage>
         <audioMemoryUsage>0</audioMemoryUsage>
         <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
@@ -151,11 +151,11 @@
         <i3dMapping id="mixerLeft1" node="0&gt;0|0|4" />
         <i3dMapping id="mixerLeft2" node="0&gt;0|0|5" />
         <i3dMapping id="mixerLeft3" node="0&gt;0|0|6" />
-        <i3dMapping id="gateSlideNear" node="0&gt;0|0|19" />
+        <i3dMapping id="gateSlideNear" node="0&gt;0|0|18" />
         <i3dMapping id="mixerLeft1Far" node="0&gt;0|1|4" />
         <i3dMapping id="mixerLeft2Far" node="0&gt;0|1|5" />
         <i3dMapping id="mixerLeft3Far" node="0&gt;0|1|6" />
-        <i3dMapping id="gateSlideFar" node="0&gt;0|1|19" />
+        <i3dMapping id="gateSlideFar" node="0&gt;0|1|18" />
         <i3dMapping id="clearAreaStart01" node="0&gt;4|0" />
         <i3dMapping id="clearAreaWidth01" node="0&gt;4|0|0" />
         <i3dMapping id="clearAreaHeight01" node="0&gt;4|0|1" />

@@ -2,7 +2,7 @@
 
 A ground-up visual proposal for Lemmiwinkzzzz’s FS25 pig feed mod. The front of the site is the loader approach. The trailer lane runs along its left side, viewed from that approach.
 
-[**Download the installable FS25 pig feed mod for testing**](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip) · [Final station render](field-test/equipment.jpg)
+[**Download the installable FS25 pig feed mod for testing**](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip) · [Station on dirt](field-test/loader-side.jpg)
 
 [Drive-through design and tractor clearance drawing](drive-through/README.md)
 

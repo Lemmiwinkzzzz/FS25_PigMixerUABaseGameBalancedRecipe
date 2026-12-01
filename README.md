@@ -17,15 +17,15 @@ Tip the loader bucket over the rim of the green mixer. The physical loose-crop r
 
 Drive a trailer under the left-hand overhead bin and start filling. The powered slide opens at the start of loading. A feed stream and unloading particles share the outlet at the bottom of the flexible sleeve. The slide closes when loading stops.
 
-The straight lane is 36 m long, 5.66 m clear between the footings and 4.70 m clear below the sleeve. A 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported mesh and collision shapes. [Dimension drawing](concepts/front-mixer-overhead-loadout/drive-through/clearance.png) · [Station render](concepts/front-mixer-overhead-loadout/field-test/equipment.jpg) · [Gate drive detail](concepts/front-mixer-overhead-loadout/field-test/gear.jpg)
+The equipment stands on individual footings. The yard and the 36 m trailer approach use the map’s terrain. The loadout measures 5.66 m between footings and 4.70 m from level ground to the sleeve. A 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported mesh and collision shapes. [Ground-level view](concepts/front-mixer-overhead-loadout/field-test/equipment.jpg) · [Gate drive detail](concepts/front-mixer-overhead-loadout/field-test/gear.jpg)
 
 ## Download and install
 
-Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the same filename. Enable **Pig Feed Production (Base Game Balanced)** in the save’s mod list. For a field test, place the station where both ends of its longer pad open onto level yard. [Download the installable 1.5.3.0 test mod](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the same filename. Enable **Pig Feed Production (Base Game Balanced)** in the save’s mod list. For a field test, place the station on dirt with a straight approach at both ends of the trailer bay. [Download the installable 1.5.3.0 test mod](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip)
 
 ![Current station seen from the loader approach](concepts/front-mixer-overhead-loadout/field-test/loader-side.jpg)
 
-The near model has 36,452 visible triangles. Its native bulk stream adds 1,024 while loading. The crop receiver, both screw LODs and the sound and effect mappings were verified from the packaged files. The loading controls were exercised using GIANTS’ published Lua with test doubles for the engine. In-game audio playback, shader rendering and a live vehicle test are pending.
+The near model has 36,112 visible triangles. Its native bulk stream adds 1,024 while loading. The crop receiver, both screw LODs and the sound and effect mappings were verified from the packaged files. The loading controls were exercised using GIANTS’ published Lua with test doubles for the engine. In-game audio playback, shader rendering and a live vehicle test are pending.
 
 ## Credits
 
