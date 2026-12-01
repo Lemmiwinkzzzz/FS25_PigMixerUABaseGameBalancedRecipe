@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz** · In-game test build **1.6.0.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
+**Lemmiwinkzzzz** · In-game test build **1.5.3.0** · `FS25_PigMixerUABaseGameBalancedRecipe.zip`
 
 A Farming Simulator 25 production site that turns any mix of the accepted crops within each group into balanced pig food. Each cycle uses 1,000 L of ingredients and produces 1,000 L of pig food.
 
@@ -21,7 +21,9 @@ The straight lane is 36 m long, 5.66 m clear between the footings and 4.70 m cle
 
 ## Download and install
 
-Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the same filename. Enable **Pig Feed Production (Base Game Balanced)** in the save’s mod list. For a field test, place the station where both ends of its longer pad open onto level yard. [Download the installable 1.6.0.0 test mod](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the same filename. Enable **Pig Feed Production (Base Game Balanced)** in the save’s mod list. For a field test, place the station where both ends of its longer pad open onto level yard. [Download the installable 1.5.3.0 test mod](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/concept-front-mixer-overhead-loadout/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+
+![Current station seen from the loader approach](concepts/front-mixer-overhead-loadout/field-test/loader-side.jpg)
 
 The near model has 36,452 visible triangles. Its native bulk stream adds 1,024 while loading. The crop receiver, both screw LODs and the sound and effect mappings were verified from the packaged files. The loading controls were exercised using GIANTS’ published Lua with test doubles for the engine. In-game audio playback, shader rendering and a live vehicle test are pending.
 
@@ -30,6 +32,8 @@ The near model has 36,452 visible triangles. Its native bulk stream adds 1,024 w
 Original mod by **Alexander_Tarasenko**. Redesigned station, balanced recipe, shared storage, interface and loadout integration by **Lemmiwinkzzzz**.
 
 ## Build from source
+
+Each updated test ZIP is paired with a fresh render from that build. The mod version advances when a release candidate is prepared.
 
 Run this from the repository root. The game expects `modDesc.xml` at the root of the ZIP.
 
