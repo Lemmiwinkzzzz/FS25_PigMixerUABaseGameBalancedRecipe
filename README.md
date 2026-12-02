@@ -25,10 +25,13 @@ Put the ZIP directly in your FS25 mods folder, replacing the older ZIP with the 
 
 ![Current station seen from the loader approach](concepts/front-mixer-overhead-loadout/field-test/loader-side.jpg)
 
-FS25 supplies the mixer, silo, metalwork, vent and footing materials through the same game-file references used in 1.4.2.0. The Blender images show the packaged geometry with colors sampled from the 1.4.2.0 store image. The feeder detail omits foreground equipment to expose the two connections.
+The steel on the columns, gussets, ladder brackets and motor guards comes from the original 1.4.2.0 silo leg material. The painted enclosures use the original mixer finish. The model uses the base game’s material files. Both texture-coordinate sets on the silo steel follow the same faces on the original model, including the material mask.
 
-The near model has 40,651 visible triangles and the running feed stream adds 1,024. The model has 63 solid collision shapes and 29 dedicated tipping shapes. Package checks cover both detail levels, the clear opening from mixer to elevator, material references, the trailer corridor and the gameplay node mappings. The final field test covers GIANTS collision response, lighting, mixer animation and sound, the trailer stream and save/reload.
+The lower store ladder bolts to crossmembers between the columns. Each diagonal laps a gusset with accessible fasteners. The control conduits enter the mixer end wall through glands. Inside the mixer, the sheet lining continues from the pan to the enclosed conveyor and the elevator boot. [Hardware close-ups](concepts/front-mixer-overhead-loadout/field-test/hardware.jpg) · [Loadout frame](concepts/front-mixer-overhead-loadout/field-test/equipment.jpg) · [Slide and spout](concepts/front-mixer-overhead-loadout/field-test/gear.jpg)
 
+The near model has 43,826 triangles. The active feed stream brings the total to 44,850. The distant model has 22,452 triangles. Offline checks found a path to a footing for every separate mesh piece at both detail levels using a 1 mm contact tolerance. At each level, 313 sightlines from inside the feeder hit its inner sheet metal, and 153 sightlines from below the closed trailer spout hit the sleeve or slide. The slide cleared its fixed guides in 33 positions along its 640 mm stroke.
+
+The Blender renders show the packaged geometry. Their reference colors and silo corrugation come from the 1.4.2.0 shop image. The straight-feeder detail hides foreground equipment to show both connections. FS25 supplies the textures, lighting, animation, sounds and discharge effects during the in-game field test.
 
 ## Credits
 

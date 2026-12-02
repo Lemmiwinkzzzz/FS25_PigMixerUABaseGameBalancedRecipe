@@ -14,9 +14,6 @@
         <File fileId="28" filename="$data/placeables/planET/bga99kw/bgaConcrete_diffuse.dds" />
         <File fileId="29" filename="$data/placeables/planET/bga99kw/bgaConcrete_normal.dds" />
         <File fileId="30" filename="$data/placeables/planET/bga99kw/bgaConcrete_specular.dds" />
-        <File fileId="17" filename="$data/placeables/planET/bga99kw/bgaProps_diffuse.dds" />
-        <File fileId="18" filename="$data/placeables/planET/bga99kw/bgaProps_normal.dds" />
-        <File fileId="19" filename="$data/placeables/planET/bga99kw/bgaProps_specular.dds" />
         <File fileId="5" filename="$data/placeables/planET/bga99kw/bgaTile_diffuse.dds" />
         <File fileId="6" filename="$data/placeables/planET/bga99kw/bgaTile_normal.dds" />
         <File fileId="7" filename="$data/placeables/planET/bga99kw/bgaTile_specular.dds" />
@@ -39,11 +36,6 @@
             <Texture fileId="28" />
             <Normalmap fileId="29" />
             <Glossmap fileId="30" />
-        </Material>
-        <Material name="bgaProps_mat" materialId="11" customShaderId="8">
-            <Texture fileId="17" />
-            <Normalmap fileId="18" />
-            <Glossmap fileId="19" />
         </Material>
         <Material name="bgaTile_mat" materialId="12" customShaderId="8">
             <Texture fileId="5" />
@@ -72,45 +64,45 @@
         <TransformGroup name="PigMixerUA" nodeId="200">
             <TransformGroup name="visuals" nodeId="1" lodDistance="0 75">
                 <TransformGroup name="LOD0" nodeId="2">
-                    <Shape name="ingredientStore" nodeId="3" shapeId="1" materialIds="7 9 11 16 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="elevator" nodeId="4" shapeId="2" materialIds="9 11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="ingredientStore" nodeId="3" shapeId="1" materialIds="7 9 12 16 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="4" shapeId="2" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="loadout" nodeId="5" shapeId="3" materialIds="7 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="mixerBody" nodeId="6" shapeId="4" materialIds="9 11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="6" shapeId="4" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew1" nodeId="7" shapeId="5" materialIds="16" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew2" nodeId="8" shapeId="6" materialIds="16" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew3" nodeId="9" shapeId="7" materialIds="16" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="controls" nodeId="10" shapeId="8" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="transfer" nodeId="11" shapeId="9" materialIds="11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="boot" nodeId="12" shapeId="10" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="access" nodeId="13" shapeId="11" materialIds="11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="storeAccess" nodeId="14" shapeId="12" materialIds="11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="gantry" nodeId="15" shapeId="13" materialIds="9 11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="distributor" nodeId="16" shapeId="14" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="10" shapeId="8" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="11" shapeId="9" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="12" shapeId="10" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="13" shapeId="11" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="14" shapeId="12" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="15" shapeId="13" materialIds="7 9 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="16" shapeId="14" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="roofConnections" nodeId="17" shapeId="15" materialIds="7" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="reclaim" nodeId="18" shapeId="16" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="takeAway" nodeId="19" shapeId="17" materialIds="9 11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="loadoutGate" nodeId="20" shapeId="18" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="18" shapeId="16" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="19" shapeId="17" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="20" shapeId="18" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="slideBlade" nodeId="21" shapeId="19" materialIds="16" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
                 </TransformGroup>
                 <TransformGroup name="LOD1" nodeId="100">
-                    <Shape name="ingredientStore" nodeId="22" shapeId="20" materialIds="7 9 11 16 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="elevator" nodeId="23" shapeId="21" materialIds="9 11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="ingredientStore" nodeId="22" shapeId="20" materialIds="7 9 16 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="23" shapeId="21" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="loadout" nodeId="24" shapeId="22" materialIds="7 17" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="mixerBody" nodeId="25" shapeId="23" materialIds="9 11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="25" shapeId="23" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew1" nodeId="26" shapeId="24" materialIds="16" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew2" nodeId="27" shapeId="25" materialIds="16" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="mixingScrew3" nodeId="28" shapeId="26" materialIds="16" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="controls" nodeId="29" shapeId="27" materialIds="11" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="transfer" nodeId="30" shapeId="28" materialIds="11" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="boot" nodeId="31" shapeId="29" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="access" nodeId="32" shapeId="30" materialIds="11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="storeAccess" nodeId="33" shapeId="31" materialIds="11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="gantry" nodeId="34" shapeId="32" materialIds="9 11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="distributor" nodeId="35" shapeId="33" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="29" shapeId="27" materialIds="7 12" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="30" shapeId="28" materialIds="7 12" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="31" shapeId="29" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="32" shapeId="30" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="33" shapeId="31" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="34" shapeId="32" materialIds="7 9 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="35" shapeId="33" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="roofConnections" nodeId="36" shapeId="34" materialIds="7" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="reclaim" nodeId="37" shapeId="35" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="takeAway" nodeId="38" shapeId="36" materialIds="9 11 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
-                    <Shape name="loadoutGate" nodeId="39" shapeId="37" materialIds="11 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="37" shapeId="35" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="38" shapeId="36" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="39" shapeId="37" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
                     <Shape name="slideBlade" nodeId="40" shapeId="38" materialIds="16" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
                 </TransformGroup>
             </TransformGroup>
@@ -131,10 +123,10 @@
                 <Shape name="finishedHopper218" nodeId="218" shapeId="45" materialIds="13" translation="5.79000 5.45500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
                 <Shape name="finishedHopper219" nodeId="219" shapeId="46" materialIds="13" translation="5.79000 6.10000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
                 <Shape name="finishedHopper220" nodeId="220" shapeId="47" materialIds="13" translation="5.79000 7.00000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
-                <Shape name="sideDiagonal" nodeId="1020" translation="5.79 3.4 -12.4" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="48" materialIds="13" />
-                <Shape name="sideDiagonal" nodeId="1021" translation="5.79 3.4 -12.4" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="48" materialIds="13" />
-                <Shape name="sideDiagonal" nodeId="1022" translation="5.79 3.4 -6.1" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="48" materialIds="13" />
-                <Shape name="sideDiagonal" nodeId="1023" translation="5.79 3.4 -6.1" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="48" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1020" translation="5.79 3.4 -12.591" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="48" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1021" translation="5.79 3.4 -12.563" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="48" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1022" translation="5.79 3.4 -5.909" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="48" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1023" translation="5.79 3.4 -5.937" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="48" materialIds="13" />
             </TransformGroup>
             <TransformGroup name="equipmentDatums" nodeId="202">
                 <TransformGroup name="finishedRoofInlet" nodeId="300" translation="5.79000 12.39000 -9.25000" />
