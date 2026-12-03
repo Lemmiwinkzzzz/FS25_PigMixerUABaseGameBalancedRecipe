@@ -22,8 +22,8 @@
             <category>production</category>
             <tab>factories</tab>
         </brush>
-        <vertexBufferMemoryUsage>6370080</vertexBufferMemoryUsage>
-        <indexBufferMemoryUsage>442170</indexBufferMemoryUsage>
+        <vertexBufferMemoryUsage>6934584</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>460968</indexBufferMemoryUsage>
         <textureMemoryUsage>6684672</textureMemoryUsage>
         <audioMemoryUsage>0</audioMemoryUsage>
         <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
@@ -124,9 +124,11 @@
         <sellingStation node="sellingStation" appearsOnStats="false" allowMissions="false" supportsExtension="false" hideFromPricesMenu="true">
             <unloadTrigger exactFillRootNode="exactFillNode" aiNode="unloadTriggerAINode" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT" />
             <palletTrigger triggerNode="palletTrigger" aiNode="unloadTriggerAINode" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT" />
+            <unloadTrigger exactFillRootNode="frontWearReceiver" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT" />
+            <unloadTrigger exactFillRootNode="rearWearReceiver" fillTypes="MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT" />
         </sellingStation>
-        <loadingStation node="loadingStation" supportsExtension="false">
-            <loadTrigger dischargeNode="feedSpout" dischargeWidth="0.28" dischargeLength="0.28" triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillTypes="PIGFOOD" fillLitersPerSecond="2000">
+        <loadingStation node="loadingStation" supportsExtension="false" fillTypes="PIGFOOD MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT">
+            <loadTrigger dischargeNode="feedSpout" dischargeWidth="0.28" dischargeLength="0.28" triggerNode="loadingTrigger" aiNode="loadingTriggerAINode" fillTypes="PIGFOOD MAIZE SORGHUM WHEAT BARLEY SOYBEAN CANOLA SUNFLOWER POTATO SUGARBEET CARROT PARSNIP BEETROOT" fillLitersPerSecond="2000">
                 <effectNode effectClass="PipeEffect" effectNode="feedStream" materialType="pipe" fadeTime="0.35" maxBending="0" controlPoint="4.69 0 0 0" />
                 <effectNode effectClass="ParticleEffect" effectNode="feedEmitter" particleType="unloading" materialType="unloading" />
                 <sounds>
@@ -203,5 +205,26 @@
         <i3dMapping id="bunkerFillVolume" node="0&gt;5|6" />
         <i3dMapping id="feedStream" node="0&gt;5|1|0|0" />
         <i3dMapping id="feedEmitter" node="0&gt;5|1|0|1" />
+        <i3dMapping id="selectorCrankNear" node="0&gt;0|0|20" />
+        <i3dMapping id="selectorRodNear" node="0&gt;0|0|21" />
+        <i3dMapping id="selectorCylinderNear" node="0&gt;0|0|22" />
+        <i3dMapping id="mixerKnifeNear" node="0&gt;0|0|23" />
+        <i3dMapping id="selectorCrankFar" node="0&gt;0|1|20" />
+        <i3dMapping id="selectorRodFar" node="0&gt;0|1|21" />
+        <i3dMapping id="selectorCylinderFar" node="0&gt;0|1|22" />
+        <i3dMapping id="mixerKnifeFar" node="0&gt;0|1|23" />
+        <i3dMapping id="meteredReturnOutlet" node="0&gt;2|2" />
+        <i3dMapping id="returnCropStream" node="0&gt;2|2|0" />
+        <i3dMapping id="liftClimb" node="0&gt;3|137" />
+        <i3dMapping id="storeClimb" node="0&gt;3|179" />
+        <i3dMapping id="frontWearReceiver" node="0&gt;5|0|4" />
+        <i3dMapping id="rearWearReceiver" node="0&gt;5|0|5" />
     </i3dMappings>
+    <ladders>
+        <ladder triggerNode="liftClimb" />
+        <ladder triggerNode="storeClimb" />
+    </ladders>
+    <pigMixerFlow>
+        <effectNode effectClass="PipeEffect" effectNode="returnCropStream" materialType="pipe" fadeTime="0.24" maxBending="0" controlPoint="2.406 0 0 0" />
+    </pigMixerFlow>
 </placeable>
