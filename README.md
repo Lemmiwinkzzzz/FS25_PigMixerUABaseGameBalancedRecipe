@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz · FS25 field-test build 1.5.3.1**
+**Lemmiwinkzzzz · FS25 field-test build 1.5.3.2**
 
 Tip crops into the green mixer. To collect pig food or take an unused ingredient back out, park a compatible trailer directly under the raised spout and select what to load. Withdrawing a crop frees space in its storage group.
 
@@ -31,9 +31,11 @@ The wrench interaction is in front of the control boxes on the short end. The gr
 
 ## Field test
 
-The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A modeled 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported geometry. The two ladders have 83 individually tested rungs between them. The game model has 48,729 near triangles, or 49,953 including both material streams. The distant model has 25,591 triangles.
+This build repairs the elevator hood and handles, both roof vents, the pressed corners of the green mixer and the two green front braces. The fixed wiring clears the ladder brackets, elevator drive bed and mixer gate. The two roof elbows now enclose their wear liners. [Inspection close-ups](concepts/front-mixer-overhead-loadout/field-test/seams-and-services.jpg) · [Brace joints and wiring](concepts/front-mixer-overhead-loadout/field-test/brace-and-conduit-detail.jpg)
 
-The workbook covers both ends of the support members, collision probes, clearances and the remaining in-game checks. The reusable package test reads the cooked physics meshes and tests the ladder steel and openings, diagonals, mixer floor and drive lane. The renders use the actual near mesh from the ZIP and a palette sampled from the 1.4.2.0 shop image. FS25 provides the in-game shaders, lighting and crop effects. [Mechanical close-ups](concepts/front-mixer-overhead-loadout/field-test/field-update-details.jpg) · [Support and collision checklist](concepts/front-mixer-overhead-loadout/field-test/field-checklist.xlsx) · [Collision regression](tools/check_station.py)
+The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A modeled 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported geometry. The two ladders have 83 individually tested rungs between them. The near model has 48,744 triangles, or 49,968 including both material streams. The distant model has 25,817 triangles.
+
+Use a fresh inspection workbook for every model update. It covers each support's foot, midpoint and head, each electrical route, both model detail levels and the in-game retest. The package checks also test closed metal surfaces, intentional openings and the full diameter of each routed cable. The renders use the packaged near mesh and a palette sampled from the 1.4.2.0 shop image. [12-step checklist](qa/model-iteration-checklist.md) · [Fillable inspection workbook](qa/model-iteration-checklist.xlsx?raw=true) · [Results for 1.5.3.2](qa/inspection-1.5.3.2.md)
 
 ## Credits
 

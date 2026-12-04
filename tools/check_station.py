@@ -31,6 +31,20 @@ for entity in native.entities:
     assert shape.unread_bytes == 0 and shape.id not in meshes
     meshes[shape.id] = shape
 root_node = scene.find("Scene")[0]
+for level in root_node.find(".//TransformGroup[@name='visuals']"):
+    for node in level.findall("Shape"):
+        mesh = meshes[int(node.get("shapeId"))]
+        part = (level.get("name"), node.get("name"))
+        positions = np.array([(p.x, p.y, p.z) for p in mesh.positions])
+        normals = np.array([(n.x, n.y, n.z) for n in mesh.normals])
+        assert positions.shape == normals.shape and np.isfinite(positions).all(), part
+        assert np.isfinite(normals).all() and np.all(np.linalg.norm(normals, axis=1) > 0.9), part
+        for layer in mesh.uv_sets[:2]:
+            assert len(layer) == len(positions) and np.isfinite([(uv.u, uv.v) for uv in layer]).all(), part
+        indices = np.array([(f.p1 - 1, f.p2 - 1, f.p3 - 1) for f in mesh.triangles])
+        assert indices.min() >= 0 and indices.max() < len(positions), part
+        a, b, c = positions[indices].transpose(1, 0, 2)
+        assert np.all(np.linalg.norm(np.cross(b - a, c - a), axis=1) > 1.0e-12), part
 mapped = {}
 for mapping in cfg.find("i3dMappings"):
     node = root_node
