@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz · FS25 field-test build 1.5.3.2**
+**Lemmiwinkzzzz · FS25 field-test build 1.5.3.3**
 
 Tip crops into the green mixer. To collect pig food or take an unused ingredient back out, park a compatible trailer directly under the raised spout and select what to load. Withdrawing a crop frees space in its storage group.
 
@@ -31,11 +31,11 @@ The wrench interaction is in front of the control boxes on the short end. The gr
 
 ## Field test
 
-This build repairs the elevator hood and handles, both roof vents, the pressed corners of the green mixer and the two green front braces. The fixed wiring clears the ladder brackets, elevator drive bed and mixer gate. The two roof elbows now enclose their wear liners. [Inspection close-ups](concepts/front-mixer-overhead-loadout/field-test/seams-and-services.jpg) · [Brace joints and wiring](concepts/front-mixer-overhead-loadout/field-test/brace-and-conduit-detail.jpg)
+The eight fan-cooled drives have open grilles with recessed wheels and shrouds. At the base of the elevator, one conduit enters a sleeve in the footing. The other follows the rear of the fixed crossmember to the feeder junction box. The removable conveyor lid uses the station’s galvanized sheet finish. [Before and after](concepts/front-mixer-overhead-loadout/field-test/motor-and-conduit-comparison.jpg) · [Elevator wiring](concepts/front-mixer-overhead-loadout/field-test/elevator-wiring-1533.jpg)
 
-The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A modeled 19.0 × 3.50 × 4.20 m tractor-and-trailer envelope cleared the exported geometry. The two ladders have 83 individually tested rungs between them. The near model has 48,744 triangles, or 49,968 including both material streams. The distant model has 25,817 triangles.
+The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A 19.0 × 3.50 × 4.20 m vehicle envelope cleared the exported geometry. The two ladders have 83 individually tested rungs. The near model has **48,745 triangles**, or **49,969** with both material streams. The distant model has 26,449 triangles.
 
-Use a fresh inspection workbook for every model update. It covers each support's foot, midpoint and head, each electrical route, both model detail levels and the in-game retest. The package checks also test closed metal surfaces, intentional openings and the full diameter of each routed cable. The renders use the packaged near mesh and a palette sampled from the 1.4.2.0 shop image. [12-step checklist](qa/model-iteration-checklist.md) · [Fillable inspection workbook](qa/model-iteration-checklist.xlsx?raw=true) · [Results for 1.5.3.2](qa/inspection-1.5.3.2.md)
+Use a fresh workbook for each iteration. It includes both ends and the midpoint of every registered support, conduit routing, collision, fan guards viewed from the side and an in-game retest. The renders use the packaged near mesh and colors sampled from the 1.4.2.0 shop image. [12-step checklist](qa/model-iteration-checklist.md) · [Fillable workbook](qa/model-iteration-checklist.xlsx?raw=true) · [1.5.3.3 inspection](qa/inspection-1.5.3.3.md) · [1.5.3.2 inspection](qa/inspection-1.5.3.2.md)
 
 ## Credits
 

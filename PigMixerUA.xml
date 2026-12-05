@@ -22,8 +22,8 @@
             <category>production</category>
             <tab>factories</tab>
         </brush>
-        <vertexBufferMemoryUsage>6907816</vertexBufferMemoryUsage>
-        <indexBufferMemoryUsage>462414</indexBufferMemoryUsage>
+        <vertexBufferMemoryUsage>6984760</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>466212</indexBufferMemoryUsage>
         <textureMemoryUsage>6684672</textureMemoryUsage>
         <audioMemoryUsage>0</audioMemoryUsage>
         <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>

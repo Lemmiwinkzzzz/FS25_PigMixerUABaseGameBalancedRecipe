@@ -95,6 +95,40 @@ def measure(path):
     return [Surface(level, shapes) for level in scene.find(".//TransformGroup[@name='visuals']")]
 
 
+def conveyor_lid(level, mesh, points, indices, materials):
+    # The removable straight lid measures 0.5 m across and 2.01 m along the
+    # conveyor. Check the physical sheet itself, omitting the flanges above it.
+    tri = points[indices]
+    centre = tri.mean(axis=1)
+    top_z = 1.335 - (centre[:, 1] - 2.52) * 0.295 / 2.34
+    up = unit(np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]))
+    lid = (
+        (np.abs(centre[:, 0] + 4.45) < 0.251)
+        & (centre[:, 1] > 2.85)
+        & (centre[:, 1] < 4.86)
+    )
+    lid &= (np.abs(centre[:, 2] - top_z) < 0.0001) & (up[:, 2] > 0.98)
+    triangles = tri[lid]
+    if not len(triangles) or not np.all(materials[lid] == 16):
+        raise AssertionError(
+            f"{level}: conveyor lid must use the original galvanized sheet"
+        )
+    plan = triangles[:, :, :2]
+    delta = plan[:, 1:] - plan[:, :1]
+    covered = np.abs(np.linalg.det(delta)).sum() / 2
+    if not 0.99 < covered < 1.01:
+        raise AssertionError(
+            f"{level}: incomplete conveyor lid, {covered:.4f} square metres"
+        )
+    uv = np.array([(v.u, v.v) for v in mesh.uv_sets[0]])[indices[lid]]
+    # Confirm continuous, equally scaled mapping across both sides of the lid.
+    expected = plan * 0.19 + 0.37
+    if not np.allclose(uv, expected, rtol=0, atol=0.00001):
+        raise AssertionError(
+            f"{level}: stretched or discontinuous galvanized sheet UVs"
+        )
+
+
 class Surface:
     def __init__(self, level, shapes):
         self.meshes = {}
@@ -114,7 +148,10 @@ class Surface:
             materials = np.repeat(
                 [int(i) for i in node.get("materialIds").split()], [s.num_indices // 3 for s in mesh.subsets]
             )
-            self.meshes[node.get("name")] = pos[:, [2, 0, 1]][idx], materials
+            world = pos[:, [2, 0, 1]]
+            if node.get("name") == "takeAway":
+                self.lid_data = mesh, world, idx, materials
+            self.meshes[node.get("name")] = world[idx], materials
 
     def ray(self, groups, start, direction, material=None, front=True):
         key = (tuple(groups.split()), material)
@@ -529,6 +566,7 @@ def main():
     failed = 0
     for model in measure(path):
         inspection(model)
+        conveyor_lid(model.name, *model.lid_data)
         for name, (rays, misses, example) in model.results.items():
             print(
                 f"{model.name} | {name} | {rays} rays | {misses} misses"

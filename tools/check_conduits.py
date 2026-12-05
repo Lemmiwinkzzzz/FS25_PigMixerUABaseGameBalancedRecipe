@@ -60,6 +60,86 @@ def sweep(model, route):
     return len(depth), len(ds)
 
 
+def boot_mounts(model, routes):
+    # Trace the actual support path in three places: the front of the boot,
+    # the rear face of the head crossmember and the fixed side of the conveyor.
+    # Each sample is outside the pipe so the pipe alone cannot pass as a clip.
+    up = np.array([0.0, 0.0, 1.0])
+    ex, ey = -4.45, 5.28
+    face_y = 4.804
+
+    def height(y):
+        return 1.135 - (y - 2.52) * 0.295 / 2.34
+
+    web_z = height(4.60) - 0.240
+    mounts = []
+    for x, z, od in [
+        (ex + 0.399, 0.515, 0.032),
+        (ex + 0.399, 0.97, 0.032),
+        (ex + 0.302, 0.96, 0.022),
+    ]:
+        mounts.append(("boot", [x, ey - 0.431, z], [x, face_y, z], up, od))
+    for x in (ex + 0.17, ex - 0.234):
+        mounts.append(("takeAway", [x, 4.715, web_z], [x, 4.746, web_z], X, 0.022))
+    z = height(4.09) - 0.14
+    mounts.append(
+        (
+            "takeAway",
+            [ex - 0.25, 4.09, z],
+            [ex - 0.335, 4.09, z],
+            unit([0, 1, -0.295 / 2.34]),
+            0.022,
+        )
+    )
+    for group, seat, centre, along, od in mounts:
+        seat, centre = np.array(seat), np.array(centre)
+        outward = unit(centre - seat)
+        across = unit(np.cross(along, outward))
+        separation = np.linalg.norm(centre - seat)
+        for side in (-1, 1):
+            # Confirm the face carrying the stand-off, then the two bolt heads,
+            # then the saddle crown. Distance gates exclude other nearby parts.
+            root = seat + side * 0.026 * across
+            carrier = model.ray(group, (root + 0.004 * outward)[None], -outward)[0]
+            if abs(carrier - 0.004) > 0.0004:
+                raise AssertionError(f"Missing {group} saddle seat at {root}")
+            expected = separation - od / 2 - 0.0004 + 0.0018 + 0.004 - 0.00028
+            head = model.ray(
+                "electricalServices", (root + 0.12 * outward)[None], -outward
+            )[0]
+            if abs(0.12 - head - expected) > 0.001:
+                raise AssertionError(f"Missing saddle fixing at {root}")
+        crown = model.ray(
+            "electricalServices", (centre + 0.055 * outward)[None], -outward
+        )[0]
+        if abs(0.055 - crown - (od / 2 + 0.002)) > 0.0005:
+            raise AssertionError(f"Missing pipe saddle at {centre}")
+
+    main = next(r for r in routes if r["from"] == "Elevator boot J in")
+    end = np.array(main["metres"][-1])
+    if np.linalg.norm(end - [-4.051, 4.804, 0.300]) > 0.001:
+        raise AssertionError("Boot feeder does not terminate at its cast-in sleeve")
+    for x in (-0.033, 0.033):
+        probe = (end + x * X + 0.032 * up)[None]
+        sleeve = model.ray("electricalServices", probe, -up)[0]
+        foundation = model.ray("elevator", probe, -up, material=9)[0]
+        if not (
+            0.005 < foundation - sleeve < 0.015
+            and abs(probe[0, 2] - foundation - 0.260) < 0.0005
+        ):
+            raise AssertionError(f"Missing sleeve flange or concrete at {probe[0]}")
+    branch = np.array(
+        next(r for r in routes if r["from"] == "Elevator boot J feeder")["metres"]
+    )
+    over_body = np.abs(branch[:, 0] - ex) < 0.25
+    if not over_body.any() or np.any(
+        branch[over_body, 2] > height(branch[over_body, 1]) - 0.20
+    ):
+        raise AssertionError(
+            "Boot branch must cross beneath the removable conveyor lid"
+        )
+
+
 def main():
     pkg = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "FS25_PigMixerUABaseGameBalancedRecipe.zip"
     routes = json.loads((ROOT / "qa/conduit-routes.json").read_text())["runs"]
@@ -67,6 +147,8 @@ def main():
         current = [r for r in routes if model.name in r["visible_at"]]
         if not current:
             raise ValueError(f"No conduit reference data for {model.name}")
+        if model.name == "LOD0":
+            boot_mounts(model, current)
         checks = np.sum([sweep(model, route) for route in current], axis=0)
         print(
             f"{model.name}: {len(current)} conduit runs, {checks[0]} clearance rays, {checks[1]} conductor surface rays."
