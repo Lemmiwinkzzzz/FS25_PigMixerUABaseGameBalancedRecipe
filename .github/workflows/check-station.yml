@@ -29,5 +29,7 @@ jobs:
           python tools/check_model_surfaces.py
           python tools/check_conduits.py
           python tools/check_drive_covers.py
+          python tools/check_service_routes.py
+          python tools/check_upper_access.py
         env:
           PYTHONPATH: .qa/i3d/blender_i3d_importer

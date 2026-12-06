@@ -22,8 +22,8 @@
             <category>production</category>
             <tab>factories</tab>
         </brush>
-        <vertexBufferMemoryUsage>6984760</vertexBufferMemoryUsage>
-        <indexBufferMemoryUsage>466212</indexBufferMemoryUsage>
+        <vertexBufferMemoryUsage>7396440</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>474216</indexBufferMemoryUsage>
         <textureMemoryUsage>6684672</textureMemoryUsage>
         <audioMemoryUsage>0</audioMemoryUsage>
         <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
@@ -215,8 +215,8 @@
         <i3dMapping id="mixerKnifeFar" node="0&gt;0|1|23" />
         <i3dMapping id="meteredReturnOutlet" node="0&gt;2|2" />
         <i3dMapping id="returnCropStream" node="0&gt;2|2|0" />
-        <i3dMapping id="liftClimb" node="0&gt;3|141" />
-        <i3dMapping id="storeClimb" node="0&gt;3|183" />
+        <i3dMapping id="liftClimb" node="0&gt;3|140" />
+        <i3dMapping id="storeClimb" node="0&gt;3|182" />
         <i3dMapping id="frontWearReceiver" node="0&gt;5|0|4" />
         <i3dMapping id="rearWearReceiver" node="0&gt;5|0|5" />
     </i3dMappings>

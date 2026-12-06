@@ -424,6 +424,10 @@ def inspection(a):
                 a.skin(name + " roof sheet", group, p, n, 0.009, grazing=True, cover=True)
         else:
             inside &= (abs(x - 1.65) > 0.315) | (abs(y - 6.37) > 0.315)
+            # The roof is punched to the welded manway coaming. Check its entire
+            # perimeter here and the actual open throat and closed lid independently.
+            aperture = np.hypot(x - 4.05555, np.maximum(abs(y - 7.14) - .10, 0))
+            inside &= aperture > .381
             p = np.c_[x[inside], y[inside], roof(x[inside], y[inside])]
             a.skin(name + " roof sheet", group, p, Z, 0.010, grazing=True, cover=True)
         eave = 10.92 if finished else orig
