@@ -87,6 +87,27 @@ def main():
     }
     for name, point in contacts.items():
         assert contains(solids[name], point), (name, point)
+    # Check both sides of every rolled ladder crown on the cooked shapes.
+    for key, origin, lateral, forward, spread, extension, top in (
+        ("liftExitGrab", [-5.24, 3.94, 0], X, Y, 0.410, 0.100, 17.825),
+        ("storeExitGrab", [6.80, 7.10, 0], Y, -X, 0.430, 0.136, 9.90),
+    ):
+        for sign in (-1, 1):
+            start = (
+                np.array(origin)
+                + sign * spread * lateral
+                + (extension - 0.238) * forward
+                + (top + 0.059) * Z
+            )
+            for angle in np.linspace(0, np.pi, 31):
+                centre = start + 0.119 * (
+                    (1 - np.cos(angle)) * forward + np.sin(angle) * Z
+                )
+                assert contains(solids[key], centre), (key, centre)
+                assert not contains(solids[key], centre + sign * 0.050 * lateral), (
+                    key,
+                    "oversized grip",
+                )
     for yy in (6.78, 7.39):
         z = 8.64 - (yy - 6.46) * 0.46 / 2.41
         assert contains(solids["storeRoofSheet"], (3.53, yy, z - 0.022)), yy

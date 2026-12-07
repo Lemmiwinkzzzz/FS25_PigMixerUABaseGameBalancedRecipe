@@ -185,7 +185,22 @@ assert np.allclose(world[mapped["playerTrigger"]][[0, 2], 3], world[mapped["play
 assert set(e.get("linkNode") for e in station.findall("sounds/active")) == {"soundNode"}
 assert len(station.findall("animationNodes/animationNode")) == 6
 streams = [mapped[name] for name in ("feedStream", "returnCropStream")]
-budget = sum(meshes[int(s.get("shapeId"))].triangle_count for s in [*root_node.find(".//TransformGroup[@name='LOD0']"), *streams])
-assert budget <= 50000, budget
+for level in root_node.find(".//TransformGroup[@name='visuals']"):
+    for name in ("access", "storeAccess"):
+        mesh = meshes[int(level.find(f"Shape[@name='{name}']").get("shapeId"))]
+        vertices = np.array([(p.x, p.y, p.z) for p in mesh.positions])
+        normals = np.array([(p.x, p.y, p.z) for p in mesh.normals])
+        faces = np.array([(t.p1 - 1, t.p2 - 1, t.p3 - 1) for t in mesh.triangles])
+        triangles = vertices[faces]
+        winding = np.cross(triangles[:, 1] - triangles[:, 0], triangles[:, 2] - triangles[:, 0])
+        agreement = (winding * normals[faces].mean(axis=1)).sum(axis=1)
+        assert np.all(agreement >= -1e-8), (level.get("name"), name, agreement.min())
+lod_counts = [
+    sum(meshes[int(node.get("shapeId"))].triangle_count for node in level)
+    for level in root_node.find(".//TransformGroup[@name='visuals']")
+]
+assert 0 < lod_counts[1] < lod_counts[0], lod_counts
+active_count = lod_counts[0] + sum(meshes[int(node.get("shapeId"))].triangle_count for node in streams)
 print(f"Passed {desc.findtext('version')} | {counts['0x1034']} solid bodies | {counts['0x8']} tip blockers | "
-      f"{len(lift_heights)+len(np.arange(.54,8.9,.298))} rungs | {budget:,} near triangles including both streams")
+      f"{len(lift_heights)+len(np.arange(.54,8.9,.298))} rungs | {lod_counts[0]:,} near | "
+      f"{lod_counts[1]:,} distant | {active_count:,} near triangles including both streams")

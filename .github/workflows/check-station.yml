@@ -31,5 +31,6 @@ jobs:
           python tools/check_drive_covers.py
           python tools/check_service_routes.py
           python tools/check_upper_access.py
+          python tools/check_rail_joints.py
         env:
           PYTHONPATH: .qa/i3d/blender_i3d_importer

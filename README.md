@@ -1,6 +1,6 @@
 # Pig Feed Production (Base Game Balanced)
 
-**Lemmiwinkzzzz · FS25 field-test build 1.5.3.4**
+**Lemmiwinkzzzz · FS25 field-test build 1.5.3.5**
 
 Tip crops into the green mixer. To collect pig food or take an unused ingredient back out, park a compatible trailer directly under the raised spout and select what to load. Withdrawing a crop frees space in its storage group.
 
@@ -31,11 +31,13 @@ The wrench interaction is in front of the control boxes on the short end. The gr
 
 ## Field test
 
-Both ladders now open onto guarded service decks. The silo walkway ends beside a 760 × 960 mm maintenance hatch. The elevator head junction box mounts to two rails on the fixed casing. The wiring follows the equipment frames, with flexible final connections at the drives. [Current model render](concepts/front-mixer-overhead-loadout/field-test/access-wiring-1534.jpg) · [Before and after](concepts/front-mixer-overhead-loadout/field-test/access-comparison-1534.jpg) · [Full inspection and circuit register](qa/inspection-1.5.3.4.md)
+Both ladders now have round, bent handholds. Their formed transitions join the rectangular ladder stiles to the upper grips. On the two landings, the knee rails fit the posts, the posts seat on the edge girders, and welded cross-rods sit flush with the grating. The elevator ladder stand-offs meet the back of the stiles.
 
-The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A 19.0 × 3.50 × 4.20 m vehicle envelope cleared the exported geometry. The two ladders have 83 individually tested rungs. The near model has **48,776 triangles**, or **50,000** with both material streams. The distant model has 26,972 triangles.
+[View all nine individual repairs and renders](qa/inspection-1.5.3.5.md) · [Silo catwalk guardrails](concepts/front-mixer-overhead-loadout/field-test/silo-catwalk-1535.jpg) · [Elevator ladder exit](concepts/front-mixer-overhead-loadout/field-test/elevator-exit-1535.jpg)
 
-The inspection workbook has one row for each of the 33 exposed wiring runs and 58 clip seats. It also covers both ladder dismounts, the hatch and the head equipment. The renders use the packaged near mesh and reference colors from the 1.4.2.0 shop image. [12-step checklist](qa/model-iteration-checklist.md) · [Fillable workbook](qa/model-iteration-checklist.xlsx?raw=true) · [1.5.3.3 inspection](qa/inspection-1.5.3.3.md)
+The packaged model contains **73,776 triangles** at close range and **31,383 triangles** at a distance. Both visible material streams together add 1,224 triangles. The straight loadout measures **5.66 m between footings** with **4.70 m of clearance** under the sleeve on level ground. A 19.0 × 3.50 × 4.20 m vehicle envelope cleared the exported geometry.
+
+Each field build includes a separate image for every visual change. The workbook records the camera, previous and current versions, image link and in-game result. [Model iteration checklist](qa/model-iteration-checklist.md) · [Fillable workbook](qa/model-iteration-checklist.xlsx?raw=true) · [Previous inspection and circuit register](qa/inspection-1.5.3.4.md)
 
 ## Credits
 
