@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <modDesc descVersion="104">
     <author>Lemmiwinkzzzz</author>
-    <version>1.4.2.0</version>
+    <version>1.5.3.5</version>
     <title>
         <en>Pig Feed Production (Base Game Balanced)</en>
         <de>Schweinefutterproduktion (Basisspiel-Mischung)</de>
@@ -16,6 +16,8 @@
 
 Each cycle produces 1,000 L of pig feed. Crops share storage within their group. Base holds 100,000 L, Grain 50,000 L, Protein 40,000 L, and Roots 10,000 L. Finished feed has a separate 75,000 L bin. The production menu shows how much is in each input pool and lists the crops it accepts.
 
+Tip crops over the rim of the green mixer. Pull a trailer under the raised left-hand bin to collect finished feed or withdraw a stored ingredient. Select the crop when loading starts.
+
 Category: Placeable - Production Sites
 Price: $80,000
 Daily Upkeep: $10
@@ -28,6 +30,8 @@ Modified by Lemmiwinkzzzz.]]></en>
 5 % Wurzelfrüchte: Kartoffeln, Zuckerrüben, Karotten, Pastinaken oder Rote Bete
 
 Pro Zyklus entstehen 1.000 L Schweinefutter. Die Feldfrüchte einer Gruppe teilen sich den Lagerplatz. Die Basis fasst 100.000 L, Getreide 50.000 L, Eiweiß 40.000 L und Wurzelfrüchte 10.000 L. Fertiges Futter hat ein eigenes Lager mit 75.000 L. Das Produktionsmenü zeigt den Lagerstand und die geeigneten Feldfrüchte jeder Gruppe.
+
+Die Feldfrüchte über den Rand in den grünen Mischer kippen. Unter dem linken Hochsilo kann der Anhänger Mischfutter oder eine gelagerte Zutat laden. Die Fruchtart beim Beladen auswählen.
 
 Kategorie: Platzierbar - Produktionsstätten
 Preis: 80.000 €
@@ -42,6 +46,8 @@ Originalmod von Alexander_Tarasenko.
 
 За цикл виробляється 1 000 л корму для свиней. Культури кожної групи використовують спільний обсяг сховища. Для основи доступно 100 000 л, для зернових 50 000 л, для білкових культур 40 000 л, для коренеплодів 10 000 л. Готовий корм зберігається окремо в бункері на 75 000 л. У меню виробництва показано запас і допустимі культури кожної групи.
 
+Висипайте культури через край у зелений змішувач. Під випускним рукавом лівого бункера можна завантажити готовий корм або вибраний запасений інгредієнт.
+
 Категорія: Розміщуване — виробничі об’єкти
 Ціна: 80 000 €
 Щоденне утримання: 10 €
@@ -49,33 +55,27 @@ Originalmod von Alexander_Tarasenko.
 Мод доопрацював Lemmiwinkzzzz.]]></uk>
     </description>
     <iconFilename>icon_PigMixerUA.dds</iconFilename>
-    <multiplayer supported="true" />
+    <multiplayer supported="true"/>
     <placeableSpecializations>
-        <specialization name="balancedPigFeed" className="BalancedPigFeed" filename="scripts/BalancedPigFeed.lua" />
+        <specialization name="balancedPigFeed" className="BalancedPigFeed" filename="scripts/BalancedPigFeed.lua"/>
+        <specialization name="pigMixerSlideGate" className="PigMixerSlideGate" filename="scripts/PigMixerSlideGate.lua"/>
+        <specialization name="pigMixerMaterialFlow" className="PigMixerMaterialFlow" filename="scripts/PigMixerMaterialFlow.lua"/>
     </placeableSpecializations>
     <placeableTypes>
         <type name="pigMixerUABalancedProductionPoint" parent="productionPoint" filename="$dataS/scripts/placeables/Placeable.lua">
-            <specialization name="balancedPigFeed" />
+            <specialization name="balancedPigFeed"/>
+            <specialization name="pigMixerSlideGate"/>
+            <specialization name="pigMixerMaterialFlow"/>
         </type>
     </placeableTypes>
     <storeItems>
-        <storeItem xmlFilename="PigMixerUA.xml" />
+        <storeItem xmlFilename="PigMixerUA.xml"/>
     </storeItems>
     <l10n>
         <text name="balancedPigFeedRecipe">
             <en>Balanced Pig Feed</en>
             <de>Ausgewogenes Schweinefutter</de>
             <uk>Збалансований корм для свиней</uk>
-        </text>
-        <text name="balancedPigFeedBatchAmount">
-            <en>%s of %s</en>
-            <de>%s %s</de>
-            <uk>%s — %s</uk>
-        </text>
-        <text name="balancedPigFeedBatchOutput">
-            <en>Produces %s of %s per cycle.</en>
-            <de>Ergibt %s %s pro Zyklus.</de>
-            <uk>За цикл виробляється %s (%s).</uk>
         </text>
         <text name="balancedPigFeedBase">
             <en>Base</en>

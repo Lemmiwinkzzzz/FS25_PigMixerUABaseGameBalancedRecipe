@@ -1,294 +1,760 @@
-<?xml version="1.0" encoding="iso-8859-1"?>
-
-<i3D name="PigMixerUA.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
-  <Asset>
-    <Export program="GIANTS Editor 64bit" version="10.0.8"/>
-  </Asset>
-
-  <Files>
-    <File fileId="45" filename="$data/maps/mapEU/textures/props/roofVents_diffuse.png"/>
-    <File fileId="46" filename="$data/maps/mapEU/textures/props/roofVents_normal.png"/>
-    <File fileId="47" filename="$data/maps/mapEU/textures/props/roofVents_specular.png"/>
-    <File fileId="44" filename="$data/placeables/agi/shared/agiBinManagerDecal_diffuse.png"/>
-    <File fileId="41" filename="$data/placeables/agi/shared/agiDecals_diffuse.png"/>
-    <File fileId="34" filename="$data/placeables/agi/shared/agiSilos_diffuse.png"/>
-    <File fileId="35" filename="$data/placeables/agi/shared/agiSilos_normal.png"/>
-    <File fileId="36" filename="$data/placeables/agi/shared/agiSilos_specular.png"/>
-    <File fileId="38" filename="$data/placeables/agi/shared/agiSilos_vmask.png"/>
-    <File fileId="28" filename="$data/placeables/planET/bga99kw/bgaConcrete_diffuse.dds"/>
-    <File fileId="29" filename="$data/placeables/planET/bga99kw/bgaConcrete_normal.dds"/>
-    <File fileId="30" filename="$data/placeables/planET/bga99kw/bgaConcrete_specular.dds"/>
-    <File fileId="13" filename="$data/placeables/planET/bga99kw/bgaGrid_diffuse.dds"/>
-    <File fileId="14" filename="$data/placeables/planET/bga99kw/bgaGrid_normal.dds"/>
-    <File fileId="15" filename="$data/placeables/planET/bga99kw/bgaGrid_specular.dds"/>
-    <File fileId="17" filename="$data/placeables/planET/bga99kw/bgaProps_diffuse.dds"/>
-    <File fileId="18" filename="$data/placeables/planET/bga99kw/bgaProps_normal.dds"/>
-    <File fileId="19" filename="$data/placeables/planET/bga99kw/bgaProps_specular.dds"/>
-    <File fileId="5" filename="$data/placeables/planET/bga99kw/bgaTile_diffuse.dds"/>
-    <File fileId="6" filename="$data/placeables/planET/bga99kw/bgaTile_normal.dds"/>
-    <File fileId="7" filename="$data/placeables/planET/bga99kw/bgaTile_specular.dds"/>
-    <File fileId="37" filename="$data/shaders/buildingShader.xml"/>
-    <File fileId="16" filename="$data/shaders/decalShader.xml"/>
-    <File fileId="8" filename="$data/shaders/placeableShader.xml"/>
-    <File fileId="21" filename="$data/shaders/vehicleShader.xml"/>
-    <File fileId="31" filename="$data/shared/assets/assetLibraryDecals_diffuse.dds"/>
-    <File fileId="32" filename="$data/shared/assets/assetLibraryDecals_normal.dds"/>
-    <File fileId="33" filename="$data/shared/assets/assetLibraryDecals_vmask.png"/>
-    <File fileId="42" filename="$data/shared/default_normal.png"/>
-    <File fileId="43" filename="$data/shared/default_specular.png"/>
-    <File fileId="23" filename="$data/shared/detailLibrary/flat_normal.png"/>
-    <File fileId="24" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.png"/>
-    <File fileId="22" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.png"/>
-    <File fileId="2" filename="$data/shared/warningStripes_diffuse.png"/>
-    <File fileId="3" filename="$data/shared/warningStripes_normal.png"/>
-    <File fileId="4" filename="$data/shared/warningStripes_specular.png"/>
-    <File fileId="20" filename="$data/shared/white_diffuse.png"/>
-    <File fileId="48" filename="$dataS/menu/hud/fillTypes/hud_fill_pig.png"/>
-  </Files>
-
-
-  <Materials>
-    <Material name="agiBinManagerDecal_mat" materialId="5" customShaderId="16">
-      <Texture fileId="44"/>
-      <Normalmap fileId="42"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<i3D name="PigMixerUA" version="1.6">
+    <Asset>
+        <Export program="Lemmiwinkzzzz model tools" version="1.0" />
+    </Asset>
+    <Files>
+        <File fileId="34" filename="$data/placeables/agi/shared/agiSilos_diffuse.png" />
+        <File fileId="35" filename="$data/placeables/agi/shared/agiSilos_normal.png" />
+        <File fileId="36" filename="$data/placeables/agi/shared/agiSilos_specular.png" />
+        <File fileId="38" filename="$data/placeables/agi/shared/agiSilos_vmask.png" />
+        <File fileId="28" filename="$data/placeables/planET/bga99kw/bgaConcrete_diffuse.dds" />
+        <File fileId="29" filename="$data/placeables/planET/bga99kw/bgaConcrete_normal.dds" />
+        <File fileId="30" filename="$data/placeables/planET/bga99kw/bgaConcrete_specular.dds" />
+        <File fileId="5" filename="$data/placeables/planET/bga99kw/bgaTile_diffuse.dds" />
+        <File fileId="6" filename="$data/placeables/planET/bga99kw/bgaTile_normal.dds" />
+        <File fileId="7" filename="$data/placeables/planET/bga99kw/bgaTile_specular.dds" />
+        <File fileId="37" filename="$data/shaders/buildingShader.xml" />
+        <File fileId="8" filename="$data/shaders/placeableShader.xml" />
+        <File fileId="21" filename="$data/shaders/vehicleShader.xml" />
+        <File fileId="23" filename="$data/shared/detailLibrary/flat_normal.png" />
+        <File fileId="24" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.png" />
+        <File fileId="22" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.png" />
+        <File fileId="20" filename="$data/shared/white_diffuse.png" />
+    </Files>
+    <Materials>
+        <Material name="agiSilos_mat" materialId="7" customShaderId="37">
+            <Texture fileId="34" />
+            <Normalmap fileId="35" />
+            <Glossmap fileId="36" />
+            <Custommap name="mMaskMap" fileId="38" />
+        </Material>
+        <Material name="beton_mat" materialId="9" customShaderId="8">
+            <Texture fileId="28" />
+            <Normalmap fileId="29" />
+            <Glossmap fileId="30" />
+        </Material>
+        <Material name="bgaTile_mat" materialId="12" customShaderId="8">
+            <Texture fileId="5" />
+            <Normalmap fileId="6" />
+            <Glossmap fileId="7" />
+        </Material>
+        <Material name="col_mat" materialId="13" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
     </Material>
-    <Material name="agiDecals_mat" materialId="6" alphaBlending="true" customShaderId="16">
-      <Texture fileId="41"/>
-      <Normalmap fileId="42"/>
-      <Glossmap fileId="43"/>
+        <Material name="lambert1" materialId="15" diffuseColor="0.501961 0.501961 0.501961 1">
     </Material>
-    <Material name="agiSilos_mat" materialId="7" customShaderId="37">
-      <Texture fileId="34"/>
-      <Normalmap fileId="35"/>
-      <Glossmap fileId="36"/>
-      <Custommap name="mMaskMap" fileId="38"/>
-    </Material>
-    <Material name="assetLibraryDecals_mat" materialId="8">
-      <Texture fileId="31"/>
-      <Normalmap fileId="32"/>
-      <Glossmap fileId="33"/>
-    </Material>
-    <Material name="beton_mat" materialId="9" customShaderId="8">
-      <Texture fileId="28"/>
-      <Normalmap fileId="29"/>
-      <Glossmap fileId="30"/>
-    </Material>
-    <Material name="bgaGrid_mat" materialId="10" customShaderId="16">
-      <Texture fileId="13"/>
-      <Normalmap fileId="14"/>
-      <Glossmap fileId="15"/>
-    </Material>
-    <Material name="bgaProps_mat" materialId="11" customShaderId="8">
-      <Texture fileId="17"/>
-      <Normalmap fileId="18"/>
-      <Glossmap fileId="19"/>
-    </Material>
-    <Material name="bgaTile_mat" materialId="12" customShaderId="8">
-      <Texture fileId="5"/>
-      <Normalmap fileId="6"/>
-      <Glossmap fileId="7"/>
-    </Material>
-    <Material name="col_mat" materialId="13" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
-    </Material>
-    <Material name="hud_fill_pig_mat" materialId="14">
-      <Texture fileId="48"/>
-    </Material>
-    <Material name="lambert1" materialId="15" diffuseColor="0.501961 0.501961 0.501961 1">
-    </Material>
-    <Material name="mixer_mat" materialId="16" customShaderId="21">
-      <Texture fileId="20"/>
-      <Custommap name="detailSpecular" fileId="22"/>
-      <Custommap name="detailNormal" fileId="23"/>
-      <Custommap name="detailDiffuse" fileId="24"/>
-      <CustomParameter name="colorScale" value="0.422111 0.422111 0.422111"/>
-    </Material>
-    <Material name="roofVents_mat" materialId="17" customShaderId="8">
-      <Texture fileId="45"/>
-      <Normalmap fileId="46"/>
-      <Glossmap fileId="47"/>
-    </Material>
-    <Material name="UnnamedMaterial" materialId="18" diffuseColor="1 1 1 1">
-    </Material>
-    <Material name="warningStripes_mat" materialId="19">
-      <Texture fileId="2"/>
-      <Normalmap fileId="3"/>
-      <Glossmap fileId="4"/>
-    </Material>
-  </Materials>
-
-
-  <Shapes externalShapesFile="PigMixerUA.i3d.shapes">
-  </Shapes>
-
-  <Scene>
-    <TransformGroup name="PigMixerUA" clipDistance="800" nodeId="51">
-      <TransformGroup name="clearAreas" nodeId="52">
-        <TransformGroup name="clearAreaStart01" translation="-11 0 -9" nodeId="53">
-          <TransformGroup name="clearAreaWidth01" translation="0 0 18" nodeId="54"/>
-          <TransformGroup name="clearAreaHeight01" translation="22 0 0" nodeId="55"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="levelAreas" nodeId="56">
-        <TransformGroup name="levelAreaStart01" translation="-11 0 -9" nodeId="57">
-          <TransformGroup name="levelAreaWidth01" translation="0 0 18" nodeId="58"/>
-          <TransformGroup name="levelAreaHeight01" translation="22 0 0" nodeId="59"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="indoorAreas" nodeId="60">
-        <TransformGroup name="indoorAreaStart01" translation="-5.0172 0 -8.4016" nodeId="61">
-          <TransformGroup name="indoorAreaWidth01" translation="0 0 16.456" nodeId="62"/>
-          <TransformGroup name="indoorAreaHeight01" translation="13.982 0 0" nodeId="63"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="testAreas" nodeId="64">
-        <TransformGroup name="testAreaStart01" translation="-11 0 -9" nodeId="65">
-          <TransformGroup name="testAreaEnd01" translation="22 11 18" nodeId="66"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="67">
-        <TransformGroup name="tipOcclusionUpdateAreaStart01" translation="-11 0 -9" nodeId="68">
-          <TransformGroup name="tipOcclusionUpdateAreaEnd01" translation="22 0 18" nodeId="69"/>
-        </TransformGroup>
-      </TransformGroup>
-      <Shape name="infoTrigger" shapeId="1" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="70" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-      <TransformGroup name="sellingStation" nodeId="71">
-        <Shape name="exactFillRootNode" translation="-2.609 0.157 -0.0320662" rotation="0 90 0" shapeId="2" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="72" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <Shape name="palletTrigger" translation="-2.60861 2.157 -0.0320662" rotation="0 90 0" shapeId="3" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="73" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="unloadTriggerMarker" translation="-2.60861 0 0.967934" nodeId="74"/>
-        <TransformGroup name="unloadTriggerAINode" translation="-2.60861 0 -0.0320662" rotation="0 90 0" nodeId="75"/>
-        <Shape name="loadingTrigger" translation="-2.93503 2 0.0777169" shapeId="4" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="76" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="loadingTriggerAINode" translation="-1.91997 0 -0.520351" nodeId="77"/>
-        <TransformGroup name="loadTriggerMarker" translation="-2.60861 0 -1.03207" nodeId="78"/>
-      </TransformGroup>
-      <TransformGroup name="productionPoint" nodeId="79">
-        <Shape name="playerTrigger" translation="0.785 1 -7.49207" shapeId="5" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="80" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        <TransformGroup name="playerTriggerMarker" translation="0.78517 0 -7.69207" nodeId="81"/>
-      </TransformGroup>
-      <TransformGroup name="warningStripes" nodeId="82">
-        <TransformGroup name="warningStripes" translation="-8.5 0 0" clipDistance="200" nodeId="83">
-          <Shape name="warningStripesCorner1" translation="3.5 0 -4.5" shapeId="6" clipDistance="200" nodeId="84" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner2" translation="8.2 4.54747e-15 -4.5" shapeId="7" clipDistance="200" nodeId="85" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner3" translation="8.2 0 4.5" rotation="0 180 0" shapeId="6" clipDistance="200" nodeId="86" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-          <Shape name="warningStripesCorner4" translation="3.5 -1.13687e-15 4.5" rotation="0 180 0" shapeId="7" clipDistance="200" nodeId="87" castsShadows="true" receiveShadows="true" nonRenderable="true" terrainDecal="true" decalLayer="1" materialIds="19"/>
-        </TransformGroup>
-      </TransformGroup>
-      <TransformGroup name="visuals" nodeId="88">
-        <TransformGroup name="mixer" translation="1.05889 -0.687374 0" nodeId="89">
-          <Shape name="mixers" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="8" clipDistance="500" nodeId="90" castsShadows="true" receiveShadows="true" materialIds="12">
-            <Shape name="mixerCol" translation="1.05889 -8.68393e-08 -0.993326" rotation="-90 -0 0" shapeId="9" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="91" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="13"/>
-          </Shape>
-          <Shape name="decals" translation="0 -1.16416 0" shapeId="10" clipDistance="500" nodeId="92" castsShadows="true" receiveShadows="true" materialIds="10"/>
-          <Shape name="props" translation="-1.05889 0.687374 0" rotation="90 -0 0" shapeId="11" clipDistance="500" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="11">
-            <Shape name="props.002" translation="1.05889 1.08927e-07 1.24598" rotation="-90 -0 0" shapeId="12" clipDistance="500" nodeId="94" castsShadows="true" receiveShadows="true" materialIds="11"/>
-          </Shape>
-          <TransformGroup name="mixerBlades" translation="0 3.13737 0" nodeId="95">
-            <TransformGroup name="mixers1" translation="-0.370001 -2.11558 3.41431" rotation="-0 90 0" nodeId="96">
-              <Shape name="mixerLeft1" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="97" castsShadows="true" receiveShadows="true" materialIds="16"/>
+        <Material name="mixer_mat" materialId="16" customShaderId="21">
+            <Texture fileId="20" />
+            <Custommap name="detailSpecular" fileId="22" />
+            <Custommap name="detailNormal" fileId="23" />
+            <Custommap name="detailDiffuse" fileId="24" />
+            <CustomParameter name="colorScale" value="0.422111 0.422111 0.422111" />
+        </Material>
+    </Materials>
+    <Shapes externalShapesFile="PigMixerUA.i3d.shapes" />
+    <Scene>
+        <TransformGroup name="PigMixerUA" nodeId="200">
+            <TransformGroup name="visuals" nodeId="1" lodDistance="0 75">
+                <TransformGroup name="LOD0" nodeId="2">
+                    <Shape name="ingredientStore" nodeId="3" shapeId="1" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="4" shapeId="2" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadout" nodeId="5" shapeId="3" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="6" shapeId="4" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew1" nodeId="7" shapeId="5" materialIds="16" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew2" nodeId="8" shapeId="6" materialIds="16" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew3" nodeId="9" shapeId="7" materialIds="16" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="10" shapeId="8" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="11" shapeId="9" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="12" shapeId="10" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="13" shapeId="11" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="14" shapeId="12" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="15" shapeId="13" materialIds="7 9 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="16" shapeId="14" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="roofConnections" nodeId="17" shapeId="15" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="18" shapeId="16" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="19" shapeId="17" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="20" shapeId="18" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="slideBlade" nodeId="21" shapeId="19" materialIds="7 16" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="electricalServices" nodeId="9010" shapeId="20" materialIds="7 9 12 16" translation="0.0000000 0.0000000 0.0000000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorCrank" nodeId="9012" shapeId="21" materialIds="7 16" translation="6.6700000 17.6100000 -4.4500000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorRod" nodeId="9014" shapeId="22" materialIds="16" translation="6.6700000 17.6780000 -4.2780000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorCylinder" nodeId="9016" shapeId="23" materialIds="12" translation="6.6700000 17.9740000 -4.0070000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerKnife" nodeId="9018" shapeId="24" materialIds="7 12 16" translation="0.0000000 0.0000000 0.0000000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                </TransformGroup>
+                <TransformGroup name="LOD1" nodeId="100">
+                    <Shape name="ingredientStore" nodeId="22" shapeId="25" materialIds="7 9 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="elevator" nodeId="23" shapeId="26" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadout" nodeId="24" shapeId="27" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerBody" nodeId="25" shapeId="28" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew1" nodeId="26" shapeId="29" materialIds="16" translation="1.00000 0.79000 -3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew2" nodeId="27" shapeId="30" materialIds="16" translation="1.00000 0.79000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixingScrew3" nodeId="28" shapeId="31" materialIds="16" translation="1.00000 0.79000 3.92000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="controls" nodeId="29" shapeId="32" materialIds="7 12" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="transfer" nodeId="30" shapeId="33" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="boot" nodeId="31" shapeId="34" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="access" nodeId="32" shapeId="35" materialIds="7" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="storeAccess" nodeId="33" shapeId="36" materialIds="7 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="gantry" nodeId="34" shapeId="37" materialIds="7 9 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="distributor" nodeId="35" shapeId="38" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="roofConnections" nodeId="36" shapeId="39" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="reclaim" nodeId="37" shapeId="40" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="takeAway" nodeId="38" shapeId="41" materialIds="7 9 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="loadoutGate" nodeId="39" shapeId="42" materialIds="7 12 16" translation="0.00000 0.00000 0.00000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="slideBlade" nodeId="40" shapeId="43" materialIds="7 16" translation="-0.64 0 0" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="electricalServices" nodeId="9011" shapeId="44" materialIds="7 9 12 16" translation="0.0000000 0.0000000 0.0000000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorCrank" nodeId="9013" shapeId="45" materialIds="7 16" translation="6.6700000 17.6100000 -4.4500000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorRod" nodeId="9015" shapeId="46" materialIds="16" translation="6.6700000 17.6780000 -4.2780000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="selectorCylinder" nodeId="9017" shapeId="47" materialIds="12" translation="6.6700000 17.9740000 -4.0070000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                    <Shape name="mixerKnife" nodeId="9019" shapeId="48" materialIds="7 12 16" translation="0.0000000 0.0000000 0.0000000" castsShadows="true" receiveShadows="true" clipDistance="500" />
+                </TransformGroup>
             </TransformGroup>
-            <TransformGroup name="mixers2" translation="-0.370001 -2.11558 -0.185694" rotation="-0 90 0" nodeId="98">
-              <Shape name="mixerLeft2" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="16"/>
+            <TransformGroup name="loadoutCollision" nodeId="201">
+                <Shape name="pierPad203" nodeId="203" shapeId="49" materialIds="13" translation="3.68000 0.14000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion204" nodeId="204" shapeId="50" materialIds="13" translation="3.68000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad205" nodeId="205" shapeId="49" materialIds="13" translation="7.90000 0.14000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion206" nodeId="206" shapeId="50" materialIds="13" translation="7.90000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad208" nodeId="208" shapeId="49" materialIds="13" translation="3.68000 0.14000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion209" nodeId="209" shapeId="50" materialIds="13" translation="3.68000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="pierPad210" nodeId="210" shapeId="49" materialIds="13" translation="7.90000 0.14000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="stanchion211" nodeId="211" shapeId="50" materialIds="13" translation="7.90000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="portalHeader213" nodeId="213" shapeId="51" materialIds="13" translation="3.68000 7.47000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="portalHeader214" nodeId="214" shapeId="51" materialIds="13" translation="7.90000 7.47000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="flexibleSleeve215" nodeId="215" shapeId="52" materialIds="13" translation="5.79000 4.86500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="gateGuides216" nodeId="216" shapeId="53" materialIds="13" translation="6.10000 5.12500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedBinBody217" nodeId="217" shapeId="54" materialIds="13" translation="5.79000 9.25000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper218" nodeId="218" shapeId="55" materialIds="13" translation="5.79000 5.45500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper219" nodeId="219" shapeId="56" materialIds="13" translation="5.79000 6.10000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="finishedHopper220" nodeId="220" shapeId="57" materialIds="13" translation="5.79000 7.00000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" castsShadows="false" receiveShadows="false" />
+                <Shape name="sideDiagonal" nodeId="1023" translation="5.79 3.4 -12.591" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="58" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1024" translation="5.79 3.4 -12.563" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="58" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1025" translation="5.79 3.4 -5.909" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -54.51729" shapeId="58" materialIds="13" />
+                <Shape name="sideDiagonal" nodeId="1026" translation="5.79 3.4 -5.937" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 54.51729" shapeId="58" materialIds="13" />
             </TransformGroup>
-            <TransformGroup name="mixers3" translation="-0.370001 -2.11558 -3.78569" rotation="-0 90 0" nodeId="100">
-              <Shape name="mixerLeft3" translation="-0.10593 0.592513 0.395205" rotation="2.03539e-06 0 -0.000134884" scale="1.2 1.5 1.2" shapeId="13" clipDistance="80" nodeId="101" castsShadows="true" receiveShadows="true" materialIds="16"/>
+            <TransformGroup name="equipmentDatums" nodeId="202">
+                <TransformGroup name="finishedRoofInlet" nodeId="300" translation="5.79000 12.39000 -9.25000" />
+                <TransformGroup name="ingredientRoofInlet" nodeId="301" translation="6.37000 8.81000 1.65000" />
+                <TransformGroup name="meteredReturnOutlet" nodeId="302" translation="1.92000 3.20000 2.24000">
+                    <Shape name="returnCropStream" nodeId="1506" shapeId="59" rotation="90 0 0" translation="0 -0.004 0" visibility="false" materialIds="15" castsShadows="true" receiveShadows="true" clipDistance="115" />
+                </TransformGroup>
+                <TransformGroup name="trailerFillOutlet" nodeId="303" translation="5.79000 4.70000 -9.25000" />
             </TransformGroup>
-          </TransformGroup>
-          <Shape name="bunkerFillVolume" shapeId="14" clipDistance="300" nodeId="102" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          <Shape name="blok" translation="-1.05889 0.687374 0" shapeId="15" clipDistance="500" nodeId="103" castsShadows="true" receiveShadows="true" materialIds="9"/>
+            <TransformGroup name="equipmentCollision" nodeId="400">
+                <Shape name="tubFront" nodeId="401" shapeId="60" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="-0.49 2.095 0" />
+                <Shape name="tubFrontShoulder" nodeId="402" shapeId="61" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="-0.35 0.871 0" rotation="0 0 30.82" />
+                <Shape name="tubEndL" nodeId="405" shapeId="62" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 1.82 -6.08" />
+                <Shape name="tubEndR" nodeId="406" shapeId="62" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 1.82 6.08" />
+                <Shape name="tubFloor" nodeId="407" shapeId="63" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="1 0.715 0" />
+                <Shape name="rawStoreBody" nodeId="408" shapeId="64" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 5.69 2.3" />
+                <Shape name="rawCone173" nodeId="409" shapeId="65" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 1.95 2.3" />
+                <Shape name="rawCone217" nodeId="410" shapeId="66" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 2.405 2.3" />
+                <Shape name="rawCone264" nodeId="411" shapeId="67" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="6.37 2.925 2.3" />
+                <Shape name="storePost412" nodeId="413" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 -1.65" />
+                <Shape name="storePost414" nodeId="415" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 -1.65" />
+                <Shape name="storePost416" nodeId="417" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 2.3" />
+                <Shape name="storePost418" nodeId="419" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 6.25" />
+                <Shape name="storePost420" nodeId="421" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="8.51 1.61 6.25" />
+                <Shape name="storePost422" nodeId="423" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 1.5" />
+                <Shape name="storePost424" nodeId="425" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" translation="4.23 1.61 3.08" />
+                <Shape name="rearBasinWall" nodeId="1000" translation="2.49 2.095 -5.4325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="69" materialIds="13" />
+                <Shape name="rearBasinShoulder" nodeId="1001" translation="2.35 0.871 -5.4325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -30.82" shapeId="70" materialIds="13" />
+                <Shape name="rearBasinWall" nodeId="1002" translation="2.49 2.095 0.9825" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="71" materialIds="13" />
+                <Shape name="rearBasinShoulder" nodeId="1003" translation="2.35 0.871 0.9825" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -30.82" shapeId="72" materialIds="13" />
+                <Shape name="storeMotorControlCabinet" nodeId="1004" translation="4.775 1.82 6.592" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="73" materialIds="13" />
+                <Shape name="outletLintel" nodeId="1005" translation="2.49 2.265 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="74" materialIds="13" />
+                <Shape name="feederSide" nodeId="1006" translation="3.69 0.9875 -4.707" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -7.18528" shapeId="75" materialIds="13" />
+                <Shape name="feederCover" nodeId="1007" translation="3.69 0.7765 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -7.18528" shapeId="76" materialIds="13" />
+                <Shape name="bootSide" nodeId="1008" translation="5.28 0.7345 -5.02" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="77" materialIds="13" />
+                <Shape name="bootFrontJamb" nodeId="1009" translation="4.86 0.7345 -4.8675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="78" materialIds="13" />
+                <Shape name="feederSide" nodeId="1010" translation="3.69 0.9875 -4.193" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -7.18528" shapeId="75" materialIds="13" />
+                <Shape name="feederCover" nodeId="1011" translation="3.69 1.1985 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -7.18528" shapeId="76" materialIds="13" />
+                <Shape name="bootSide" nodeId="1012" translation="5.28 0.7345 -3.88" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="77" materialIds="13" />
+                <Shape name="bootFrontJamb" nodeId="1013" translation="4.86 0.7345 -4.0325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="78" materialIds="13" />
+                <Shape name="bootCoverBelowInlet" nodeId="1014" translation="4.86 0.4795 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="79" materialIds="13" />
+                <Shape name="bootCoverAboveInlet" nodeId="1015" translation="4.86 1.095 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="80" materialIds="13" />
+                <Shape name="bootBack" nodeId="1016" translation="5.69 0.65 -4.8575" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="81" materialIds="13" />
+                <Shape name="bootBack" nodeId="1017" translation="5.69 0.65 -4.0425" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="81" materialIds="13" />
+                <Shape name="bootBack" nodeId="1018" translation="5.69 0.46725 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="82" materialIds="13" />
+                <Shape name="bootBack" nodeId="1019" translation="5.69 1.09475 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="83" materialIds="13" />
+                <Shape name="bootFloor" nodeId="1020" translation="5.28 0.319 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="84" materialIds="13" />
+                <Shape name="headDriveGuard" nodeId="1021" translation="4.6 0.873 -5.06" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="85" materialIds="13" />
+                <Shape name="feederFoot" nodeId="1022" translation="3.04 0.1 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="86" materialIds="13" />
+                <Shape name="headLanding" nodeId="1027" translation="4.92 16.805 -5.425" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="87" materialIds="13" />
+                <Shape name="headLanding" nodeId="1028" translation="4.92 16.805 -3.366" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="88" materialIds="13" />
+                <Shape name="headLanding" nodeId="1029" translation="4.51 16.805 -4.426" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="89" materialIds="13" />
+                <Shape name="headLanding" nodeId="1030" translation="5.69 16.805 -4.426" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="90" materialIds="13" />
+                <Shape name="storeWalkway" nodeId="1031" translation="7.1 8.8575 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="91" materialIds="13" />
+                <Shape name="controlEnclosure" nodeId="1032" translation="-0.06 1.52 6.22" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="92" materialIds="13" />
+                <Shape name="frontMixerVLower" nodeId="1033" translation="-0.5175836 0.9505597 -1.7725" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0.4214994 -50.92455 -59.18429" shapeId="93" materialIds="13" />
+                <Shape name="frontMixerVUpper" nodeId="1034" translation="-0.634 2.0065 -0.8475" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -49.26949 -90" shapeId="94" materialIds="13" />
+                <Shape name="frontMixerVLower" nodeId="1035" translation="-0.5175836 0.9505597 1.7725" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="179.5785 -50.92455 120.8157" shapeId="93" materialIds="13" />
+                <Shape name="frontMixerVUpper" nodeId="1036" translation="-0.634 2.0065 0.8475" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -49.26949 90" shapeId="94" materialIds="13" />
+                <Shape name="storeDiagonal" nodeId="1037" translation="4.091 2.045 -0.075" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-26.86385 0 0" shapeId="95" materialIds="13" />
+                <Shape name="storeDiagonal" nodeId="1038" translation="4.091 2.045 4.665" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-153.2863 0 0" shapeId="96" materialIds="13" />
+                <Shape name="storeDiagonal" nodeId="1039" translation="8.649 2.045 0.325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-21.87814 0 0" shapeId="97" materialIds="13" />
+                <Shape name="storeDiagonal" nodeId="1040" translation="8.649 2.045 4.275" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-158.1219 0 0" shapeId="97" materialIds="13" />
+                <Shape name="portalKnee" nodeId="1041" translation="3.68 6.921 -11.921" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -52.00938 -90" shapeId="98" materialIds="13" />
+                <Shape name="portalKnee" nodeId="1042" translation="7.9 6.921 -11.921" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -52.00938 -90" shapeId="98" materialIds="13" />
+                <Shape name="portalKnee" nodeId="1043" translation="3.68 6.921 -6.579" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -52.00938 90" shapeId="98" materialIds="13" />
+                <Shape name="portalKnee" nodeId="1044" translation="7.9 6.921 -6.579" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -52.00938 90" shapeId="98" materialIds="13" />
+                <Shape name="roofSpoutForkStay" nodeId="1045" translation="5.482178 14.37753 -5.997842" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.77326 17.39411 -90" shapeId="99" materialIds="13" />
+                <Shape name="roofSpoutForkStay" nodeId="1046" translation="5.743325 14.37382 -5.995384" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="11.23783 17.24472 -90" shapeId="100" materialIds="13" />
+                <Shape name="roofSpoutLowerStay" nodeId="1047" translation="5.628059 13.93182 -6.019767" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="164.8062 -37.27984 90" shapeId="101" materialIds="13" />
+                <Shape name="roofSpoutForkStay" nodeId="1048" translation="5.636612 12.4471 -2.548711" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-156.879 13.53382 90" shapeId="102" materialIds="13" />
+                <Shape name="roofSpoutForkStay" nodeId="1049" translation="5.897878 12.44478 -2.552134" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-165.445 13.47516 90" shapeId="103" materialIds="13" />
+                <Shape name="roofSpoutLowerStay" nodeId="1050" translation="5.777217 12.00283 -2.525699" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-17.42402 -29.83597 -90" shapeId="104" materialIds="13" />
+                <Shape name="returnHeadStrut" nodeId="1051" translation="2.4261 3.26838 1.942" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="34.04335 -88.90246 -90" shapeId="105" materialIds="13" />
+                <Shape name="returnHeadStrut" nodeId="1052" translation="2.4261 3.26838 2.538" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-145.9567 -88.90246 90" shapeId="105" materialIds="13" />
+                <Shape name="reclaimMotorKnee" nodeId="1053" translation="6.185 1.22725 6.577" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -12.02431 -90" shapeId="106" materialIds="13" />
+                <Shape name="reclaimMotorKnee" nodeId="1054" translation="6.555 1.22725 6.577" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -12.02431 -90" shapeId="106" materialIds="13" />
+                <Shape name="rawRecoveryDrag" nodeId="1055" translation="5.875 1.579534 -1.26" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0.8896145 0 0" shapeId="107" materialIds="13" />
+                <Shape name="liftLadderRail" nodeId="1056" translation="3.94 8.5945 -5.445" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="108" materialIds="13" />
+                <Shape name="liftLadderRail" nodeId="1057" translation="3.94 8.5945 -5.035" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="108" materialIds="13" />
+                <Shape name="liftRung" nodeId="1058" translation="3.94 0.697 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1059" translation="3.94 1 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1060" translation="3.94 1.303 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1061" translation="3.94 1.606 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1062" translation="3.94 1.909 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1063" translation="3.94 2.212 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1064" translation="3.94 2.515 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1065" translation="3.94 2.818 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1066" translation="3.94 3.121 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1067" translation="3.94 3.424 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1068" translation="3.94 3.727 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1069" translation="3.94 4.03 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1070" translation="3.94 4.333 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1071" translation="3.94 4.636 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1072" translation="3.94 4.939 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1073" translation="3.94 5.242 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1074" translation="3.94 5.545 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1075" translation="3.94 5.848 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1076" translation="3.94 6.151 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1077" translation="3.94 6.454 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1078" translation="3.94 6.757 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1079" translation="3.94 7.06 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1080" translation="3.94 7.363 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1081" translation="3.94 7.666 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1082" translation="3.94 7.969 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1083" translation="3.94 8.272 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1084" translation="3.94 8.575 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1085" translation="3.94 8.878 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1086" translation="3.94 9.181 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1087" translation="3.94 9.484 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1088" translation="3.94 9.787 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1089" translation="3.94 10.09 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1090" translation="3.94 10.393 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1091" translation="3.94 10.696 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1092" translation="3.94 10.999 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1093" translation="3.94 11.302 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1094" translation="3.94 11.605 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1095" translation="3.94 11.908 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1096" translation="3.94 12.211 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1097" translation="3.94 12.514 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1098" translation="3.94 12.817 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1099" translation="3.94 13.12 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1100" translation="3.94 13.44 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1101" translation="3.94 13.74 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1102" translation="3.94 14.04 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1103" translation="3.94 14.34 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1104" translation="3.94 14.64 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1105" translation="3.94 14.94 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1106" translation="3.94 15.24 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1107" translation="3.94 15.54 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1108" translation="3.94 15.84 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1109" translation="3.94 16.123 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1110" translation="3.94 16.426 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftRung" nodeId="1111" translation="3.94 16.729 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="109" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1112" translation="4.484 1.2 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1113" translation="4.484 1.2 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1114" translation="4.484 3.3 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1115" translation="4.484 3.3 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1116" translation="4.484 5.4 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1117" translation="4.484 5.4 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1118" translation="4.484 7.5 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1119" translation="4.484 7.5 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1120" translation="4.484 9.6 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1121" translation="4.484 9.6 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1122" translation="4.484 11.7 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1123" translation="4.484 11.7 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1124" translation="4.484 14.92 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1125" translation="4.484 14.92 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1126" translation="4.484 16.5 -5.1675" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-118.6223 0 90" shapeId="110" materialIds="13" />
+                <Shape name="liftLadderArm" nodeId="1127" translation="4.484 16.5 -4.8325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-111.7139 0 90" shapeId="111" materialIds="13" />
+                <Shape name="liftClimb" nodeId="1128" translation="3.69 8.82 -5.24" static="true" nonRenderable="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" shapeId="112" materialIds="13" trigger="true" />
+                <Shape name="storeLadderRail" nodeId="1129" translation="6.88 4.6275 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="113" materialIds="13" />
+                <Shape name="storeLadderRail" nodeId="1130" translation="7.32 4.6275 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="113" materialIds="13" />
+                <Shape name="storeRung" nodeId="1131" translation="7.1 0.54 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1132" translation="7.1 0.838 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1133" translation="7.1 1.136 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1134" translation="7.1 1.434 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1135" translation="7.1 1.732 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1136" translation="7.1 2.03 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1137" translation="7.1 2.328 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1138" translation="7.1 2.626 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1139" translation="7.1 2.924 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1140" translation="7.1 3.222 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1141" translation="7.1 3.52 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1142" translation="7.1 3.818 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1143" translation="7.1 4.116 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1144" translation="7.1 4.414 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1145" translation="7.1 4.712 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1146" translation="7.1 5.01 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1147" translation="7.1 5.308 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1148" translation="7.1 5.606 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1149" translation="7.1 5.904 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1150" translation="7.1 6.202 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1151" translation="7.1 6.5 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1152" translation="7.1 6.798 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1153" translation="7.1 7.096 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1154" translation="7.1 7.394 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1155" translation="7.1 7.692 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1156" translation="7.1 7.99 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1157" translation="7.1 8.288 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1158" translation="7.1 8.586 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeRung" nodeId="1159" translation="7.1 8.884 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="114" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1160" translation="6.88 1.1 6.6225" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="115" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1161" translation="7.32 1.1 6.6225" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="115" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1162" translation="6.88 3.08 6.6225" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="115" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1163" translation="7.32 3.08 6.6225" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="115" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1164" translation="6.88 5.18 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1165" translation="7.32 5.18 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1166" translation="6.88 7.22 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1167" translation="7.32 7.22 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1168" translation="6.88 8.1 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeLadderArm" nodeId="1169" translation="7.32 8.1 6.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="116" materialIds="13" />
+                <Shape name="storeClimb" nodeId="1170" translation="7.1 4.825 7.05" static="true" nonRenderable="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" shapeId="117" materialIds="13" trigger="true" />
+                <Shape name="storeSideGirder" nodeId="1171" translation="4.14 3.1 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="118" materialIds="13" />
+                <Shape name="storeSideGirder" nodeId="1172" translation="8.6 3.1 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="118" materialIds="13" />
+                <Shape name="storeCrossGirder" nodeId="1173" translation="6.37 3.1 -1.67" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="119" materialIds="13" />
+                <Shape name="storeCrossGirder" nodeId="1174" translation="6.37 3.1 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="119" materialIds="13" />
+                <Shape name="storeCrossGirder" nodeId="1175" translation="6.37 3.1 6.27" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="119" materialIds="13" />
+                <Shape name="storeLadderGirt" nodeId="1176" translation="6.37 1.1 6.395" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="120" materialIds="13" />
+                <Shape name="storeLadderGirt" nodeId="1177" translation="6.37 3.08 6.395" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="120" materialIds="13" />
+                <Shape name="mixerBearer" nodeId="1178" translation="1 0.6 -5.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="121" materialIds="13" />
+                <Shape name="mixerBearer" nodeId="1179" translation="1 0.6 -1.96" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="121" materialIds="13" />
+                <Shape name="mixerBearer" nodeId="1180" translation="1 0.6 1.96" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="121" materialIds="13" />
+                <Shape name="mixerBearer" nodeId="1181" translation="1 0.6 5.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="121" materialIds="13" />
+                <Shape name="binUpperRail" nodeId="1182" translation="5.79 7.555 -11.36" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="122" materialIds="13" />
+                <Shape name="binUpperRail" nodeId="1183" translation="5.79 7.555 -7.14" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="122" materialIds="13" />
+                <Shape name="elevatorTie" nodeId="1184" translation="5.28 3.4 -2.968" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="123" materialIds="13" />
+                <Shape name="elevatorTie" nodeId="1185" translation="5.28 2.99 -2.968" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -24.11321 -90" shapeId="124" materialIds="13" />
+                <Shape name="elevatorBackGirt" nodeId="1186" translation="6.37 3.4 -1.963" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="125" materialIds="13" />
+                <Shape name="elevatorTie" nodeId="1187" translation="5.28 7.88 -2.968" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="123" materialIds="13" />
+                <Shape name="elevatorTie" nodeId="1188" translation="5.28 7.47 -2.968" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -24.11321 -90" shapeId="124" materialIds="13" />
+                <Shape name="elevatorBackGirt" nodeId="1189" translation="6.37 7.88 -1.963" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="125" materialIds="13" />
+                <Shape name="portalBeam" nodeId="1190" translation="3.68 7.47 -9.25" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="51" materialIds="13" />
+                <Shape name="portalBeam" nodeId="1191" translation="7.9 7.47 -9.25" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="51" materialIds="13" />
+                <Shape name="portalWashRail" nodeId="1192" translation="5.79 7.45 -12.4" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="126" materialIds="13" />
+                <Shape name="portalWashRail" nodeId="1193" translation="5.79 7.45 -6.1" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="126" materialIds="13" />
+                <Shape name="returnBarrel" nodeId="1194" translation="4.065 2.545 2.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-30.77667 -90 0" shapeId="127" materialIds="13" />
+                <Shape name="straightFeederMotor" nodeId="1195" translation="4.6 0.873 -5.075" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 0" shapeId="128" materialIds="13" />
+                <Shape name="returnBarrelStay" nodeId="1196" translation="4.207999 2.774412 1.910037" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-163.9485 -59.47606 90" shapeId="129" materialIds="13" />
+                <Shape name="returnBarrelStay" nodeId="1197" translation="4.207999 2.774412 2.569963" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="16.05148 -59.47606 -90" shapeId="129" materialIds="13" />
+                <Shape name="elevatorDriveBedKnee" nodeId="1198" translation="5.51 17.58 -3.645" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-12.67919 -6.458816 -90" shapeId="130" materialIds="13" />
+                <Shape name="elevatorDriveBedKnee" nodeId="1199" translation="5.775 17.865 -3.645" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-50.76184 -3.2397 -90" shapeId="131" materialIds="13" />
+                <Shape name="elevatorDriveBearer" nodeId="1200" translation="5.84 17.745 -4.02" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-153.4349 -90 0" shapeId="132" materialIds="13" />
+                <Shape name="elevatorDriveBearer" nodeId="1201" translation="5.84 17.745 -3.38" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-153.4349 -90 0" shapeId="132" materialIds="13" />
+                <Shape name="returnSupportRail" nodeId="1202" translation="2.673 2.827 2.91" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="133" materialIds="13" />
+                <Shape name="returnDriveCasing" nodeId="1203" translation="2.1 3.66 2.24" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="134" materialIds="13" />
+                <Shape name="feederLeg" nodeId="1204" translation="3.04 0.5087222 -4.75" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="135" materialIds="13" />
+                <Shape name="feederLeg" nodeId="1205" translation="3.04 0.5087222 -4.15" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="135" materialIds="13" />
+                <Shape name="feederLeg" nodeId="1206" translation="4.6 0.4403889 -4.75" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="136" materialIds="13" />
+                <Shape name="feederLeg" nodeId="1207" translation="4.6 0.4403889 -4.15" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="136" materialIds="13" />
+                <Shape name="recoveryConveyorFoot" nodeId="1208" translation="5.875 0.125 -3.57" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="137" materialIds="13" />
+                <Shape name="recoveryConveyorLeg" nodeId="1209" translation="5.875 0.8218323 -3.57" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="138" materialIds="13" />
+                <Shape name="recoveryConveyorFoot" nodeId="1210" translation="5.875 0.125 -0.25" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="137" materialIds="13" />
+                <Shape name="recoveryConveyorLeg" nodeId="1211" translation="5.875 0.8476087 -0.25" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="139" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1212" translation="3.94 16.796 -5.445" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="140" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1213" translation="3.937035 16.84887 -5.449404" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-172.4315 -78.6163 90" shapeId="141" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1214" translation="3.926254 16.89263 -5.46542" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-162.4835 -62.04048 90" shapeId="142" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1215" translation="3.907387 16.93638 -5.493447" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-157.9985 -53.11374 90" shapeId="143" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1216" translation="3.871 17.002 -5.5475" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-156.2979 -49.29565 90" shapeId="144" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1217" translation="3.834613 17.06762 -5.601553" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-157.9985 -53.11374 90" shapeId="143" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1218" translation="3.815746 17.11138 -5.62958" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-162.4835 -62.04048 90" shapeId="142" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1219" translation="3.804965 17.15513 -5.645596" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-172.4315 -78.6163 90" shapeId="141" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1220" translation="3.802 17.5305 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="145" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1221" translation="3.804027 17.8994 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-97.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1222" translation="3.811999 17.92915 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-112.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1223" translation="3.827399 17.95582 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-127.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1224" translation="3.849177 17.9776 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-142.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1225" translation="3.87585 17.993 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-22.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1226" translation="3.9056 18.00097 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-7.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1227" translation="3.9364 18.00097 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1228" translation="3.96615 17.993 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1229" translation="3.992823 17.9776 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="37.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1230" translation="4.014601 17.95582 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="52.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1231" translation="4.030001 17.92915 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="67.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1232" translation="4.037973 17.8994 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="82.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1233" translation="4.04 17.3655 -5.65" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="147" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1234" translation="3.94 16.796 -5.035" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="140" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1235" translation="3.937035 16.84887 -5.030596" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.568523 -78.6163 -90" shapeId="141" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1236" translation="3.926254 16.89263 -5.01458" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="17.51645 -62.04048 -90" shapeId="142" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1237" translation="3.907387 16.93638 -4.986553" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.00148 -53.11374 -90" shapeId="143" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1238" translation="3.871 17.002 -4.9325" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="23.70207 -49.29565 -90" shapeId="144" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1239" translation="3.834613 17.06762 -4.878447" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.00148 -53.11374 -90" shapeId="143" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1240" translation="3.815746 17.11138 -4.85042" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="17.51645 -62.04048 -90" shapeId="142" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1241" translation="3.804965 17.15513 -4.834404" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.568523 -78.6163 -90" shapeId="141" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1242" translation="3.802 17.5305 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="145" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1243" translation="3.804027 17.8994 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-97.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1244" translation="3.811999 17.92915 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-112.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1245" translation="3.827399 17.95582 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-127.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1246" translation="3.849177 17.9776 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-142.5 -90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1247" translation="3.87585 17.993 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-22.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1248" translation="3.9056 18.00097 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-7.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1249" translation="3.9364 18.00097 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1250" translation="3.96615 17.993 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1251" translation="3.992823 17.9776 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="37.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1252" translation="4.014601 17.95582 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="52.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1253" translation="4.030001 17.92915 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="67.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1254" translation="4.037973 17.8994 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="82.5 90 0" shapeId="146" materialIds="13" />
+                <Shape name="liftExitGrab" nodeId="1255" translation="4.04 17.3655 -4.83" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="147" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1256" translation="4.04 17.825 -5.6885" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="148" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1257" translation="4.041414 17.825 -5.737741" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="172.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1258" translation="4.046974 17.825 -5.758491" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="157.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1259" translation="4.057715 17.825 -5.777095" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="142.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1260" translation="4.072905 17.825 -5.792285" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="127.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1261" translation="4.091509 17.825 -5.803026" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 67.5 180" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1262" translation="4.112259 17.825 -5.808586" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 82.5 180" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1263" translation="4.92 17.825 -5.81" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="150" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1264" translation="5.727741 17.825 -5.808586" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 82.5 0" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1265" translation="5.748491 17.825 -5.803026" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 67.5 0" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1266" translation="5.767095 17.825 -5.792285" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-52.5 1.272222e-14 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1267" translation="5.782285 17.825 -5.777095" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-37.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1268" translation="5.793026 17.825 -5.758491" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-22.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1269" translation="5.798586 17.825 -5.737741" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-7.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1270" translation="5.8 17.825 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="151" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1271" translation="5.798586 17.825 -2.992259" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1272" translation="5.793026 17.825 -2.971509" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1273" translation="5.782285 17.825 -2.952905" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="37.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1274" translation="5.767095 17.825 -2.937715" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="52.5 0 -90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1275" translation="5.748491 17.825 -2.926974" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -67.5 0" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1276" translation="5.727741 17.825 -2.921414" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -82.5 0" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1277" translation="4.92 17.825 -2.92" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -90 0" shapeId="150" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1278" translation="4.112259 17.825 -2.921414" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -82.5 180" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1279" translation="4.091509 17.825 -2.926974" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -67.5 180" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1280" translation="4.072905 17.825 -2.937715" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-127.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1281" translation="4.057715 17.825 -2.952905" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-142.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1282" translation="4.046974 17.825 -2.971509" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-157.5 -1.272222e-14 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1283" translation="4.041414 17.825 -2.992259" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-172.5 0 90" shapeId="149" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1284" translation="4.04 17.825 -3.9165" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="152" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1285" translation="4.04 17.38 -5.6885" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="153" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1286" translation="4.041414 17.38 -5.737741" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="172.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1287" translation="4.046974 17.38 -5.758491" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="157.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1288" translation="4.057715 17.38 -5.777095" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="142.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1289" translation="4.072905 17.38 -5.792285" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="127.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1290" translation="4.091509 17.38 -5.803026" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 67.5 180" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1291" translation="4.112259 17.38 -5.808586" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 82.5 180" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1292" translation="4.92 17.38 -5.81" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-0 90 0" shapeId="155" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1293" translation="5.727741 17.38 -5.808586" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 82.5 0" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1294" translation="5.748491 17.38 -5.803026" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 67.5 0" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1295" translation="5.767095 17.38 -5.792285" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-52.5 1.272222e-14 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1296" translation="5.782285 17.38 -5.777095" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-37.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1297" translation="5.793026 17.38 -5.758491" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-22.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1298" translation="5.798586 17.38 -5.737741" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-7.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1299" translation="5.8 17.38 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="156" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1300" translation="5.798586 17.38 -2.992259" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="7.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1301" translation="5.793026 17.38 -2.971509" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="22.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1302" translation="5.782285 17.38 -2.952905" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="37.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1303" translation="5.767095 17.38 -2.937715" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="52.5 0 -90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1304" translation="5.748491 17.38 -2.926974" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -67.5 0" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1305" translation="5.727741 17.38 -2.921414" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -82.5 0" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1306" translation="4.92 17.38 -2.92" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -90 0" shapeId="155" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1307" translation="4.112259 17.38 -2.921414" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -82.5 180" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1308" translation="4.091509 17.38 -2.926974" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -67.5 180" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1309" translation="4.072905 17.38 -2.937715" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-127.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1310" translation="4.057715 17.38 -2.952905" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-142.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1311" translation="4.046974 17.38 -2.971509" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-157.5 -1.272222e-14 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1312" translation="4.041414 17.38 -2.992259" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-172.5 0 90" shapeId="154" materialIds="13" />
+                <Shape name="liftGuardRail" nodeId="1313" translation="4.04 17.38 -3.9165" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="157" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1314" translation="4.23 17.336 -5.81" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1315" translation="5.61 17.336 -5.81" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1316" translation="4.23 17.336 -2.92" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1317" translation="5.61 17.336 -2.92" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1318" translation="5.8 17.336 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="liftGuardPost" nodeId="1319" translation="4.04 17.336 -3.85" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="158" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1320" translation="6.88 8.926 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="140" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1321" translation="6.875488 8.978875 6.802191" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="11.59738 -84.27928 -90" shapeId="159" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1322" translation="6.859082 9.022625 6.81016" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="27.73197 -75.20558 -90" shapeId="160" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1323" translation="6.775 9.132 6.851" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="37.44505 -68.16332 -90" shapeId="161" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1324" translation="6.690918 9.241375 6.89184" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="27.73197 -75.20558 -90" shapeId="160" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1325" translation="6.674512 9.285125 6.899809" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="11.59738 -84.27928 -90" shapeId="159" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1326" translation="6.67 9.633 6.902" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="162" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1327" translation="6.67 9.9744 6.899973" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -82.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1328" translation="6.67 10.00415 6.892001" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -67.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1329" translation="6.67 10.03082 6.876601" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -52.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1330" translation="6.67 10.0526 6.854823" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -37.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1331" translation="6.67 10.068 6.82815" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -22.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1332" translation="6.67 10.07597 6.7984" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -7.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1333" translation="6.67 10.07597 6.7676" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 7.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1334" translation="6.67 10.068 6.73785" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 22.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1335" translation="6.67 10.0526 6.711177" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 37.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1336" translation="6.67 10.03082 6.689399" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 52.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1337" translation="6.67 10.00415 6.673999" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 67.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1338" translation="6.67 9.9744 6.666027" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 82.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1339" translation="6.67 9.427 6.664" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="163" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1340" translation="7.32 8.926 6.8" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="140" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1341" translation="7.324512 8.978875 6.802191" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-11.59738 -84.27928 -90" shapeId="159" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1342" translation="7.340918 9.022625 6.81016" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-27.73197 -75.20558 -90" shapeId="160" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1343" translation="7.425 9.132 6.851" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-37.44505 -68.16332 -90" shapeId="161" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1344" translation="7.509082 9.241375 6.89184" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-27.73197 -75.20558 -90" shapeId="160" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1345" translation="7.525488 9.285125 6.899809" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-11.59738 -84.27928 -90" shapeId="159" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1346" translation="7.53 9.633 6.902" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="162" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1347" translation="7.53 9.9744 6.899973" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -82.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1348" translation="7.53 10.00415 6.892001" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -67.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1349" translation="7.53 10.03082 6.876601" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -52.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1350" translation="7.53 10.0526 6.854823" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -37.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1351" translation="7.53 10.068 6.82815" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -22.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1352" translation="7.53 10.07597 6.7984" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -7.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1353" translation="7.53 10.07597 6.7676" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 7.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1354" translation="7.53 10.068 6.73785" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 22.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1355" translation="7.53 10.0526 6.711177" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 37.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1356" translation="7.53 10.03082 6.689399" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 52.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1357" translation="7.53 10.00415 6.673999" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 67.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1358" translation="7.53 9.9744 6.666027" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 82.5 90" shapeId="146" materialIds="13" />
+                <Shape name="storeExitGrab" nodeId="1359" translation="7.53 9.427 6.664" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="163" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1360" translation="6.67 9.9 5.687" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="164" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1361" translation="6.67 9.89816 4.696024" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 7.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1362" translation="6.67 9.890925 4.669024" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 22.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1363" translation="6.67 9.876949 4.644816" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 37.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1364" translation="6.67 9.857184 4.625051" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 52.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1365" translation="6.67 9.832976 4.611075" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 67.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1366" translation="6.67 9.805976 4.60384" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 82.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1367" translation="6.67 9.3435 4.602" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="166" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1368" translation="6.67 9.37 5.633" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="167" materialIds="13" />
+                <Shape name="storeGuardPost" nodeId="1369" translation="6.67 9.3975 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="168" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1370" translation="7.53 9.9 5.687" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 0 90" shapeId="164" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1371" translation="7.53 9.89816 4.696024" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 7.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1372" translation="7.53 9.890925 4.669024" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 22.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1373" translation="7.53 9.876949 4.644816" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 37.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1374" translation="7.53 9.857184 4.625051" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 52.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1375" translation="7.53 9.832976 4.611075" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 67.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1376" translation="7.53 9.805976 4.60384" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-180 82.5 90" shapeId="165" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1377" translation="7.53 9.3435 4.602" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="90 90 0" shapeId="166" materialIds="13" />
+                <Shape name="storeHandrail" nodeId="1378" translation="7.53 9.37 5.633" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 0 -90" shapeId="167" materialIds="13" />
+                <Shape name="storeGuardPost" nodeId="1379" translation="7.53 9.3975 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-90 -90 0" shapeId="168" materialIds="13" />
+                <Shape name="liftDeckEdge" nodeId="1380" translation="4.04 16.8165 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="169" materialIds="13" />
+                <Shape name="liftDeckEdge" nodeId="1381" translation="5.8 16.8165 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="169" materialIds="13" />
+                <Shape name="liftDeckEdge" nodeId="1382" translation="4.92 16.809 -5.81" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="170" materialIds="13" />
+                <Shape name="liftDeckEdge" nodeId="1383" translation="4.92 16.809 -2.92" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="170" materialIds="13" />
+                <Shape name="liftToeBoard" nodeId="1384" translation="4.002 16.904 -5.766" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="171" materialIds="13" />
+                <Shape name="liftToeBoard" nodeId="1385" translation="4.92 16.904 -5.848" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="172" materialIds="13" />
+                <Shape name="liftToeBoard" nodeId="1386" translation="5.838 16.904 -4.365" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="173" materialIds="13" />
+                <Shape name="liftToeBoard" nodeId="1387" translation="4.92 16.904 -2.882" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="172" materialIds="13" />
+                <Shape name="liftToeBoard" nodeId="1388" translation="4.002 16.904 -3.839" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="174" materialIds="13" />
+                <Shape name="storeDeckEdge" nodeId="1389" translation="6.67 8.86425 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="175" materialIds="13" />
+                <Shape name="storeToeBoard" nodeId="1390" translation="6.632 8.947 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="176" materialIds="13" />
+                <Shape name="storeDeckEdge" nodeId="1391" translation="7.53 8.86425 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="175" materialIds="13" />
+                <Shape name="storeToeBoard" nodeId="1392" translation="7.568 8.947 5.639" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="176" materialIds="13" />
+                <Shape name="storeWalkwayPedestal" nodeId="1393" translation="6.8 8.72731 4.9" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="177" materialIds="13" />
+                <Shape name="storeWalkwayPedestal" nodeId="1394" translation="6.8 8.72731 6.46" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="177" materialIds="13" />
+                <Shape name="storeWalkwayPedestal" nodeId="1395" translation="7.46 8.66493 4.9" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="178" materialIds="13" />
+                <Shape name="storeWalkwayPedestal" nodeId="1396" translation="7.46 8.66493 6.46" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="178" materialIds="13" />
+                <Shape name="liftLandingKnee" nodeId="1397" translation="4.56 14.935 -5.055" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-167.8999 -71.07951 90" shapeId="179" materialIds="13" />
+                <Shape name="liftLandingKnee" nodeId="1398" translation="4.56 14.935 -3.76" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="11.91865 -68.64774 -90" shapeId="180" materialIds="13" />
+                <Shape name="liftRearLandingKnee" nodeId="1399" translation="5.63 14.92 -5.31" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="176.8756 -77.70865 90" shapeId="181" materialIds="13" />
+                <Shape name="liftRearLandingKnee" nodeId="1400" translation="5.63 14.92 -3.505" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-3.090804 -75.13833 -90" shapeId="182" materialIds="13" />
+                <Shape name="elevatorTrunk" nodeId="1401" translation="5.28 9.4625 -4.737" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="183" materialIds="13" />
+                <Shape name="elevatorTrunk" nodeId="1402" translation="5.28 9.4625 -4.163" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="183" materialIds="13" />
+                <Shape name="headCheek" nodeId="1403" translation="4.81 17.985 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="184" materialIds="13" />
+                <Shape name="headHoodSide" nodeId="1404" translation="5.28 17.985 -5.111" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="185" materialIds="13" />
+                <Shape name="headHoodSide" nodeId="1405" translation="5.28 17.985 -3.789" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="185" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1406" translation="5.28 18.25859 -3.791415" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-99.44905 0 0" shapeId="186" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1407" translation="5.28 18.39109 -3.836296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-117.6378 0 0" shapeId="187" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1408" translation="4.81 18.25859 -3.836296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="188" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1409" translation="5.75 18.25859 -3.836296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="188" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1410" translation="5.28 18.50988 -3.923001" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-134.128 0 0" shapeId="189" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1411" translation="4.81 18.3225 -3.923001" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="190" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1412" translation="5.75 18.3225 -3.923001" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="190" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1413" translation="5.28 18.60688 -4.045619" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-148.7427 0 0" shapeId="191" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1414" translation="4.81 18.37738 -4.045619" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="192" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1415" translation="5.75 18.37738 -4.045619" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="192" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1416" translation="5.28 18.67547 -4.195796" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-161.858 0 0" shapeId="193" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1417" translation="4.81 18.4195 -4.195796" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="194" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1418" translation="5.75 18.4195 -4.195796" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="194" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1419" translation="5.28 18.71097 -4.363296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-174.0545 0 0" shapeId="195" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1420" translation="4.81 18.44597 -4.363296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="196" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1421" translation="5.75 18.44597 -4.363296" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="196" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1422" translation="5.28 18.71097 -4.536704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="174.0545 0 0" shapeId="195" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1423" translation="4.81 18.44597 -4.536704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="196" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1424" translation="5.75 18.44597 -4.536704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="196" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1425" translation="5.28 18.67547 -4.704204" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="161.858 0 0" shapeId="193" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1426" translation="4.81 18.4195 -4.704204" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="194" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1427" translation="5.75 18.4195 -4.704204" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="194" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1428" translation="5.28 18.60688 -4.854381" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="148.7427 0 0" shapeId="191" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1429" translation="4.81 18.37738 -4.854381" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="192" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1430" translation="5.75 18.37738 -4.854381" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="192" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1431" translation="5.28 18.50988 -4.976999" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="134.128 0 0" shapeId="189" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1432" translation="4.81 18.3225 -4.976999" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="190" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1433" translation="5.75 18.3225 -4.976999" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="190" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1434" translation="5.28 18.39109 -5.063704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="117.6378 0 0" shapeId="187" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1435" translation="4.81 18.25859 -5.063704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="188" materialIds="13" />
+                <Shape name="headCheekUpper" nodeId="1436" translation="5.75 18.25859 -5.063704" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="188" materialIds="13" />
+                <Shape name="headHoodCrown" nodeId="1437" translation="5.28 18.25859 -5.108585" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="99.44905 0 0" shapeId="186" materialIds="13" />
+                <Shape name="headCheek" nodeId="1438" translation="5.75 17.985 -4.9425" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="197" materialIds="13" />
+                <Shape name="headCheek" nodeId="1439" translation="5.75 17.985 -4.0775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="198" materialIds="13" />
+                <Shape name="headOutletSill" nodeId="1440" translation="5.75 17.928 -4.57" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="199" materialIds="13" />
+                <Shape name="headJunctionBox" nodeId="1441" translation="5.175 17.56 -3.832" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="200" materialIds="13" />
+                <Shape name="headBoxBracket" nodeId="1442" translation="5.175 17.422 -3.9" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="201" materialIds="13" />
+                <Shape name="headBoxBracket" nodeId="1443" translation="5.175 17.698 -3.9" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="201" materialIds="13" />
+                <Shape name="headMotorBed" nodeId="1444" translation="5.98 17.908 -3.69" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="202" materialIds="13" />
+                <Shape name="headGearbox" nodeId="1445" translation="5.97 18.18 -3.94" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="203" materialIds="13" />
+                <Shape name="headMotor" nodeId="1446" translation="5.98 18.19 -3.475" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="204" materialIds="13" />
+                <Shape name="headDistributor" nodeId="1447" translation="6.31 17.62 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="205" materialIds="13" />
+                <Shape name="headDischargeThroat" nodeId="1448" translation="6.045 18.04 -4.51" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="0 -79.9375 141.6048" shapeId="206" materialIds="13" />
+                <Shape name="headBranchSocket" nodeId="1449" translation="6.31 17.31 -4.823" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="130.2364 0 0" shapeId="207" materialIds="13" />
+                <Shape name="gravitySpout" nodeId="1450" translation="6.057362 15.02772 -7.03038" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="134.159 3.351705 -3.445443" shapeId="208" materialIds="13" />
+                <Shape name="headBranchSocket" nodeId="1451" translation="6.31 17.31 -4.077" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="49.76364 0 0" shapeId="207" materialIds="13" />
+                <Shape name="gravitySpout" nodeId="1452" translation="6.339584 13.23057 -1.19747" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="54.96051 0.2017484 0.2877013" shapeId="209" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1453" translation="5.075 8.389 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="-169.1939 -90 0" shapeId="210" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1454" translation="6.37 8.619 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="180 -90 0" shapeId="211" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1455" translation="6.56 8.599913 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="212" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1456" translation="8.245 8.278295 2.3" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="213" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1457" translation="6.686667 8.575736 0.9407069" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="214" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1458" translation="6.686667 8.575736 5.414843" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="215" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1459" translation="6.74 8.565556 0.9057817" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="216" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1460" translation="6.74 8.565556 5.449768" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="217" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1461" translation="6.793333 8.555376 0.8828557" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="218" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1462" translation="6.793333 8.555376 5.472694" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="219" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1463" translation="6.846667 8.545196 0.867025" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="220" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1464" translation="6.846667 8.545196 5.488525" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="221" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1465" translation="6.9 8.535017 0.8564221" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="222" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1466" translation="6.9 8.535017 5.499128" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="223" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1467" translation="6.953333 8.524837 0.8501584" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="224" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1468" translation="6.953333 8.524837 5.505392" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="225" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1469" translation="7.006667 8.514657 0.8478042" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="226" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1470" translation="7.006667 8.514657 5.507746" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="227" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1471" translation="7.06 8.504477 0.847775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="228" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1472" translation="7.06 8.504477 5.507775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="229" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1473" translation="7.113333 8.494297 0.847775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="228" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1474" translation="7.113333 8.494297 5.507775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="229" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1475" translation="7.166667 8.484118 0.847775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="228" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1476" translation="7.166667 8.484118 5.507775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="229" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1477" translation="7.22 8.473938 0.847775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="228" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1478" translation="7.22 8.473938 5.507775" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="229" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1479" translation="7.273333 8.463758 0.8478042" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="226" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1480" translation="7.273333 8.463758 5.507746" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="227" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1481" translation="7.326667 8.453578 0.8501584" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="224" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1482" translation="7.326667 8.453578 5.505392" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="225" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1483" translation="7.38 8.443398 0.8564221" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="222" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1484" translation="7.38 8.443398 5.499128" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="223" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1485" translation="7.433333 8.433219 0.867025" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="220" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1486" translation="7.433333 8.433219 5.488525" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="221" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1487" translation="7.486667 8.423039 0.8828557" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="218" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1488" translation="7.486667 8.423039 5.472694" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="219" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1489" translation="7.54 8.412859 0.9057817" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="216" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1490" translation="7.54 8.412859 5.449768" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="217" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1491" translation="7.593333 8.402679 0.9407069" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="214" materialIds="13" />
+                <Shape name="storeRoofSheet" nodeId="1492" translation="7.593333 8.402679 5.414843" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" rotation="169.1939 -90 0" shapeId="215" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1493" translation="6.694545 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="230" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1494" translation="6.783636 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="231" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1495" translation="6.872727 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="232" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1496" translation="6.961818 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="233" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1497" translation="7.050909 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="234" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1498" translation="7.14 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="234" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1499" translation="7.229091 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="234" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1500" translation="7.318182 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="233" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1501" translation="7.407273 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="232" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1502" translation="7.496364 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="231" materialIds="13" />
+                <Shape name="storeHatchLid" nodeId="1503" translation="7.585455 8.845 4.05555" static="true" nonRenderable="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" shapeId="230" materialIds="13" />
+                <TransformGroup name="tipCollision" nodeId="1507">
+                    <Shape name="tubFrontTip" nodeId="1508" shapeId="60" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="-0.49 2.095 0" />
+                    <Shape name="tubFrontShoulderTip" nodeId="1509" shapeId="61" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="-0.35 0.871 0" rotation="0 0 30.82" />
+                    <Shape name="tubEndLTip" nodeId="1510" shapeId="62" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="1 1.82 -6.08" />
+                    <Shape name="tubEndRTip" nodeId="1511" shapeId="62" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="1 1.82 6.08" />
+                    <Shape name="tubFloorTip" nodeId="1512" shapeId="63" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="1 0.715 0" />
+                    <Shape name="rawStoreBodyTip" nodeId="1513" shapeId="64" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="6.37 5.69 2.3" />
+                    <Shape name="rawCone173Tip" nodeId="1514" shapeId="65" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="6.37 1.95 2.3" />
+                    <Shape name="rawCone217Tip" nodeId="1515" shapeId="66" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="6.37 2.405 2.3" />
+                    <Shape name="rawCone264Tip" nodeId="1516" shapeId="67" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="6.37 2.925 2.3" />
+                    <Shape name="storePost412Tip" nodeId="1517" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="4.23 1.61 -1.65" />
+                    <Shape name="storePost414Tip" nodeId="1518" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="8.51 1.61 -1.65" />
+                    <Shape name="storePost416Tip" nodeId="1519" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="8.51 1.61 2.3" />
+                    <Shape name="storePost418Tip" nodeId="1520" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="4.23 1.61 6.25" />
+                    <Shape name="storePost420Tip" nodeId="1521" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="8.51 1.61 6.25" />
+                    <Shape name="storePost422Tip" nodeId="1522" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="4.23 1.61 1.5" />
+                    <Shape name="storePost424Tip" nodeId="1523" shapeId="68" nonRenderable="true" materialIds="13" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" translation="4.23 1.61 3.08" />
+                    <Shape name="rearBasinWallTip" nodeId="1524" translation="2.49 2.095 -5.4325" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" shapeId="69" materialIds="13" />
+                    <Shape name="rearBasinShoulderTip" nodeId="1525" translation="2.35 0.871 -5.4325" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" rotation="0 0 -30.82" shapeId="70" materialIds="13" />
+                    <Shape name="rearBasinWallTip" nodeId="1526" translation="2.49 2.095 0.9825" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" shapeId="71" materialIds="13" />
+                    <Shape name="rearBasinShoulderTip" nodeId="1527" translation="2.35 0.871 0.9825" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" rotation="0 0 -30.82" shapeId="72" materialIds="13" />
+                    <Shape name="outletLintelTip" nodeId="1528" translation="2.49 2.265 -4.45" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" shapeId="74" materialIds="13" />
+                    <Shape name="stanchion204Tip" nodeId="1529" shapeId="50" materialIds="13" translation="3.68000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="stanchion206Tip" nodeId="1530" shapeId="50" materialIds="13" translation="7.90000 3.96000 -12.40000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="stanchion209Tip" nodeId="1531" shapeId="50" materialIds="13" translation="3.68000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="stanchion211Tip" nodeId="1532" shapeId="50" materialIds="13" translation="7.90000 3.96000 -6.10000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="finishedBinBody217Tip" nodeId="1533" shapeId="54" materialIds="13" translation="5.79000 9.25000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="finishedHopper218Tip" nodeId="1534" shapeId="55" materialIds="13" translation="5.79000 5.45500 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="finishedHopper219Tip" nodeId="1535" shapeId="56" materialIds="13" translation="5.79000 6.10000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                    <Shape name="finishedHopper220Tip" nodeId="1536" shapeId="57" materialIds="13" translation="5.79000 7.00000 -9.25000" static="true" nonRenderable="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" castsShadows="false" receiveShadows="false" />
+                </TransformGroup>
+            </TransformGroup>
+            <TransformGroup name="site" nodeId="428">
+                <TransformGroup name="clearAreaStart01" nodeId="429" translation="-13.01 0 -13.02">
+                    <TransformGroup name="clearAreaWidth01" nodeId="430" translation="0 0 7.54" />
+                    <TransformGroup name="clearAreaHeight01" nodeId="431" translation="37.6 0 0" />
+                </TransformGroup>
+                <TransformGroup name="clearAreaStart02" nodeId="432" translation="-4.8 0 -5.48">
+                    <TransformGroup name="clearAreaWidth02" nodeId="433" translation="0 0 14.83" />
+                    <TransformGroup name="clearAreaHeight02" nodeId="434" translation="15 0 0" />
+                </TransformGroup>
+                <TransformGroup name="levelAreaStart01" nodeId="435" translation="-13.01 0 -13.02">
+                    <TransformGroup name="levelAreaWidth01" nodeId="436" translation="0 0 7.54" />
+                    <TransformGroup name="levelAreaHeight01" nodeId="437" translation="37.6 0 0" />
+                </TransformGroup>
+                <TransformGroup name="levelAreaStart02" nodeId="438" translation="-4.8 0 -5.48">
+                    <TransformGroup name="levelAreaWidth02" nodeId="439" translation="0 0 14.83" />
+                    <TransformGroup name="levelAreaHeight02" nodeId="440" translation="15 0 0" />
+                </TransformGroup>
+                <TransformGroup name="testAreaStart01" nodeId="441" translation="-13.01 0 -13.02">
+                    <TransformGroup name="testAreaEnd01" nodeId="442" translation="37.6 13.3 7.54" />
+                </TransformGroup>
+                <TransformGroup name="testAreaStart02" nodeId="443" translation="-4.8 0 -5.48">
+                    <TransformGroup name="testAreaEnd02" nodeId="444" translation="15 19.1 14.83" />
+                </TransformGroup>
+                <TransformGroup name="tipOcclusionStart01" nodeId="445" translation="-13.01 0 -13.02">
+                    <TransformGroup name="tipOcclusionEnd01" nodeId="446" translation="37.6 0 7.54" />
+                </TransformGroup>
+                <TransformGroup name="tipOcclusionStart02" nodeId="447" translation="-4.8 0 -5.48">
+                    <TransformGroup name="tipOcclusionEnd02" nodeId="448" translation="15 0 14.83" />
+                </TransformGroup>
+                <TransformGroup name="aiUpdateStart01" nodeId="449" translation="-13.01 0 -13.02">
+                    <TransformGroup name="aiUpdateEnd01" nodeId="450" translation="37.6 0 7.54" />
+                </TransformGroup>
+                <TransformGroup name="aiUpdateStart02" nodeId="451" translation="-4.8 0 -5.48">
+                    <TransformGroup name="aiUpdateEnd02" nodeId="452" translation="15 0 14.83" />
+                </TransformGroup>
+                <TransformGroup name="indoorAreaStart01" nodeId="453" translation="3.56 0 -11.46">
+                    <TransformGroup name="indoorAreaWidth01" nodeId="454" translation="0 0 4.42" />
+                    <TransformGroup name="indoorAreaHeight01" nodeId="455" translation="4.46 0 0" />
+                </TransformGroup>
+                <TransformGroup name="indoorAreaStart02" nodeId="456" translation="3.97 0 -1.9">
+                    <TransformGroup name="indoorAreaWidth02" nodeId="457" translation="0 0 8.4" />
+                    <TransformGroup name="indoorAreaHeight02" nodeId="458" translation="4.8 0 0" />
+                </TransformGroup>
+            </TransformGroup>
+            <TransformGroup name="operation" nodeId="459">
+                <TransformGroup name="sellingStation" nodeId="460">
+                    <Shape name="exactFillNode" nodeId="461" shapeId="235" nonRenderable="true" materialIds="15" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" translation="1 0.801 0" />
+                    <Shape name="palletTrigger" nodeId="462" shapeId="236" nonRenderable="true" materialIds="15" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" translation="1 2.45 0" />
+                    <TransformGroup name="unloadTriggerMarker" nodeId="463" translation="-2.60861 0 0.967934" />
+                    <TransformGroup name="unloadTriggerAINode" nodeId="464" rotation="0 90 0" translation="-2.60861 0 -0.0320662" />
+                    <Shape name="frontWearReceiver" nodeId="1504" shapeId="237" nonRenderable="true" materialIds="15" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" translation="-0.3475 0.981 0" rotation="0 0 -59.15341" />
+                    <Shape name="rearWearReceiver" nodeId="1505" shapeId="238" nonRenderable="true" materialIds="15" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" translation="2.3475 0.981 0" rotation="0 0 59.15341" />
+                </TransformGroup>
+                <TransformGroup name="loadingStation" nodeId="465">
+                    <TransformGroup name="feedSpout" nodeId="466" translation="5.79 4.695 -9.25">
+                        <Shape name="feedStream" nodeId="475" shapeId="239" rotation="90 0 0" visibility="false" materialIds="15" castsShadows="true" receiveShadows="true" clipDistance="160" />
+                        <Shape name="feedEmitter" nodeId="476" shapeId="240" materialIds="15" nonRenderable="true" />
+                    </TransformGroup>
+                    <Shape name="loadingTrigger" nodeId="467" shapeId="241" nonRenderable="true" materialIds="15" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" translation="5.79 2.295 -9.25" />
+                    <TransformGroup name="loadingTriggerAINode" nodeId="468" rotation="0 -90 0" translation="5.79 0 -9.25" />
+                    <TransformGroup name="loadTriggerMarker" nodeId="469" translation="5.79 0 -9.25" />
+                </TransformGroup>
+                <Shape name="playerTrigger" nodeId="470" shapeId="242" nonRenderable="true" materialIds="15" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" translation="-0.06 1.02 7.36" rotation="0 90 0" />
+                <TransformGroup name="playerTriggerMarker" nodeId="471" translation="-0.06 0 7.36" rotation="0 180 0" />
+                <Shape name="infoTrigger" nodeId="472" shapeId="243" nonRenderable="true" materialIds="15" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" translation="-0.8 1.15 0.12" />
+                <TransformGroup name="soundNode" nodeId="473" translation="1 1.05 0" />
+                <Shape name="bunkerFillVolume" nodeId="474" materialIds="15" shapeId="244" nonRenderable="true" translation="1 0 0" />
+            </TransformGroup>
         </TransformGroup>
-        <TransformGroup name="hopperBin1805" translation="5.79448 0 3.78399" rotation="0 -41.8388 0" clipDistance="800" nodeId="104">
-          <TransformGroup name="visuals" nodeId="105">
-            <TransformGroup name="visuals_lod" lodDistance="0 110" nodeId="106">
-              <TransformGroup name="hopperBin1805_lod0" nodeId="107">
-                <TransformGroup name="hopperBin1805_top" nodeId="108">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 5.82263 0" clipDistance="600" nodeId="109"/>
-                  <Shape name="hopperBin1805_screwDecals" shapeId="16" clipDistance="20" nodeId="110" castsShadows="false" receiveShadows="true" decalLayer="1" skinBindNodeIds="110 112 116 119" materialIds="8"/>
-                  <TransformGroup name="hopperBin1805Cover" translation="-0.273679 8.42603 -0.326158" rotation="-178 -38.4741 180" clipDistance="600" nodeId="111">
-                    <TransformGroup name="hopperBin1805CoverScrewDecals" translation="-0.011338 -8.43585 -0.124668" rotation="30 -1e-06 -1e-06" clipDistance="20" nodeId="112"/>
-                  </TransformGroup>
-                  <Shape name="hopperBin1805CoverWire" translation="-1.76363 6.92697 -2.20102" rotation="-32.045 38.4741 0" shapeId="17" clipDistance="600" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="7"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_mid" nodeId="114">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 3.58598 0" clipDistance="600" nodeId="115"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" translation="0 3.58598 0" clipDistance="20" nodeId="116"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_ground" nodeId="117">
-                  <TransformGroup name="hopperBin1805_visual" clipDistance="600" nodeId="118"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" clipDistance="20" nodeId="119"/>
-                  <Shape name="hopperBin1805_decals" rotation="0 -83.8494 0" shapeId="18" clipDistance="100" nodeId="120" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-                  <TransformGroup name="hopperBin1805CoverHandle" translation="-1.77507 3.1439 -2.21463" rotation="90.051 50.5402 -180" clipDistance="600" nodeId="121"/>
-                </TransformGroup>
-                <Shape name="binManager01" translation="0.975859 3.68197 -2.67419" rotation="0 159.561 0" shapeId="19" clipDistance="600" nodeId="122" castsShadows="true" receiveShadows="true" skinBindNodeIds="122 109 111 115 118 121" materialIds="7">
-                  <Shape name="decal" translation="-0.003104 -0.890699 -0.018848" shapeId="20" clipDistance="50" nodeId="123" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
-                </Shape>
-              </TransformGroup>
-              <TransformGroup name="hopperBin1805_lod1" nodeId="124">
-                <Shape name="hopperBin1805" shapeId="21" clipDistance="500" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="7"/>
-              </TransformGroup>
-            </TransformGroup>
-            <Shape name="decals" translation="0 5.82263 0" rotation="0 105.924 0" shapeId="22" clipDistance="100" nodeId="126" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          </TransformGroup>
-          <TransformGroup name="collisions" nodeId="127">
-            <Shape name="col" translation="0 0.106832 0" rotation="0 -9.61853 0" shapeId="23" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="128" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-            <Shape name="tipCollision" translation="0.083235 0 0.014797" rotation="0 -10.0802 0" shapeId="24" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="129" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          </TransformGroup>
-          <Shape name="occluder" shapeId="25" nodeId="130" castsShadows="true" receiveShadows="true" nonRenderable="true" occluder="true" materialIds="15"/>
-        </TransformGroup>
-        <TransformGroup name="hopperBin1805" translation="5.79448 0 -3.15568" rotation="0 -41.8388 0" clipDistance="800" nodeId="131">
-          <TransformGroup name="visuals" nodeId="132">
-            <TransformGroup name="visuals_lod" lodDistance="0 110" nodeId="133">
-              <TransformGroup name="hopperBin1805_lod0" nodeId="134">
-                <TransformGroup name="hopperBin1805_top" nodeId="135">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 5.82263 0" clipDistance="600" nodeId="136"/>
-                  <Shape name="hopperBin1805_screwDecals" shapeId="16" clipDistance="20" nodeId="137" castsShadows="false" receiveShadows="true" decalLayer="1" skinBindNodeIds="137 139 143 146" materialIds="8"/>
-                  <TransformGroup name="hopperBin1805Cover" translation="-0.273679 8.42603 -0.326158" rotation="-178 -38.4741 180" clipDistance="600" nodeId="138">
-                    <TransformGroup name="hopperBin1805CoverScrewDecals" translation="-0.011338 -8.43585 -0.124668" rotation="30 -1e-06 -1e-06" clipDistance="20" nodeId="139"/>
-                  </TransformGroup>
-                  <Shape name="hopperBin1805CoverWire" translation="-1.76363 6.92697 -2.20102" rotation="-32.045 38.4741 0" shapeId="17" clipDistance="600" nodeId="140" castsShadows="true" receiveShadows="true" materialIds="7"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_mid" nodeId="141">
-                  <TransformGroup name="hopperBin1805_visual" translation="0 3.58598 0" clipDistance="600" nodeId="142"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" translation="0 3.58598 0" clipDistance="20" nodeId="143"/>
-                </TransformGroup>
-                <TransformGroup name="hopperBin1805_ground" nodeId="144">
-                  <TransformGroup name="hopperBin1805_visual" clipDistance="600" nodeId="145"/>
-                  <TransformGroup name="hopperBin1805_screwDecals" clipDistance="20" nodeId="146"/>
-                  <Shape name="hopperBin1805_decals" rotation="0 -83.8494 0" shapeId="18" clipDistance="100" nodeId="147" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-                  <TransformGroup name="hopperBin1805CoverHandle" translation="-1.77507 3.1439 -2.21463" rotation="90.051 50.5402 -180" clipDistance="600" nodeId="148"/>
-                </TransformGroup>
-                <Shape name="binManager01" translation="0.975859 3.68197 -2.67419" rotation="0 159.561 0" shapeId="19" clipDistance="600" nodeId="149" castsShadows="true" receiveShadows="true" skinBindNodeIds="149 136 138 142 145 148" materialIds="7">
-                  <Shape name="decal" translation="-0.003104 -0.890699 -0.018848" shapeId="20" clipDistance="50" nodeId="150" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="5"/>
-                </Shape>
-              </TransformGroup>
-              <TransformGroup name="hopperBin1805_lod1" nodeId="151">
-                <Shape name="hopperBin1805" shapeId="21" clipDistance="500" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="7"/>
-              </TransformGroup>
-            </TransformGroup>
-            <Shape name="decals" translation="0 5.82263 0" rotation="0 105.924 0" shapeId="22" clipDistance="100" nodeId="153" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          </TransformGroup>
-          <TransformGroup name="collisions" nodeId="154">
-            <Shape name="col" translation="0 0.106832 0" rotation="0 -9.61853 0" shapeId="23" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="155" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-            <Shape name="tipCollision" translation="0.083235 0 0.014797" rotation="0 -10.0802 0" shapeId="24" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="156" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-          </TransformGroup>
-          <Shape name="occluder" shapeId="25" nodeId="157" castsShadows="true" receiveShadows="true" nonRenderable="true" occluder="true" materialIds="15"/>
-        </TransformGroup>
-        <Shape name="mixers.001" translation="0.984476 -0.271114 -3.86839" shapeId="26" clipDistance="500" nodeId="158" castsShadows="true" receiveShadows="true" materialIds="12"/>
-        <Shape name="mixers.001" translation="1.00448 -0.271114 3.11516" shapeId="26" clipDistance="500" nodeId="159" castsShadows="true" receiveShadows="true" materialIds="12"/>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 -3.68165" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="160" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="161" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 -0.083042" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="162" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="163" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="ventPipe" lockedgroup="true" translation="1.08635 0.259 3.52477" scale="1.2 0.4 1.2" shapeId="27" clipDistance="175" nodeId="164" castsShadows="true" receiveShadows="true" materialIds="17">
-          <Shape name="collision" shapeId="28" static="true" collisionFilterMask="0xfffffbff" nodeId="165" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="15"/>
-        </Shape>
-        <Shape name="iconPigDecal" translation="-0.368201 2.73241 5.60576" rotation="90 -90 0" scale="0.6 1 0.6" shapeId="29" clipDistance="100" nodeId="166" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="14"/>
-      </TransformGroup>
-      <TransformGroup name="collisions" nodeId="167">
-        <Shape name="tipCollision" translation="-2.66775 0 0" shapeId="30" static="true" collisionFilterGroup="0x8" collisionFilterMask="0x1" nodeId="168" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="18"/>
-      </TransformGroup>
-      <TransformGroup name="soundNode" translation="1.03027 1.8456 -0.0452465" nodeId="169"/>
-    </TransformGroup>
-  </Scene>
-
+    </Scene>
 </i3D>

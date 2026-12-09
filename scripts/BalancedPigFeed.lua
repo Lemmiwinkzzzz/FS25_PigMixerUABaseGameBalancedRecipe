@@ -15,6 +15,7 @@ end
 
 function BalancedPigFeed.registerEventListeners(placeableType)
     SpecializationUtil.registerEventListener(placeableType, "onLoad", BalancedPigFeed)
+    SpecializationUtil.registerEventListener(placeableType, "onPostFinalizePlacement", BalancedPigFeed)
 end
 
 local function getGroups(production, storage)
@@ -266,18 +267,15 @@ local function populateCellForItemInSection(frame, superFunc, list, section, ind
         outputLayout.elements[i]:delete()
     end
 
-    local batchAmountText = g_i18n:getText("balancedPigFeedBatchAmount", modName)
+    local batchAmountText = "%dx %s"
     for _, group in ipairs(groups) do
         local title = g_i18n:getText(group.title, modName)
-        local amount = g_i18n:formatVolume(group.amount, 0)
-        addRecipeText(template, inputLayout, string.format(batchAmountText, amount, title), false, 2)
+        addRecipeText(template, inputLayout, string.format(batchAmountText, group.amount, title), false, 2)
     end
 
     local output = production.outputs[1]
-    local batchOutputText = g_i18n:getText("balancedPigFeedBatchOutput", modName)
-    local outputAmount = g_i18n:formatVolume(output.amount, 0)
     local outputTitle = g_fillTypeManager:getFillTypeTitleByIndex(output.type)
-    addRecipeText(template, outputLayout, string.format(batchOutputText, outputAmount, outputTitle), true, 3)
+    addRecipeText(template, outputLayout, string.format(batchAmountText, output.amount, outputTitle), true, 3)
 
     local height = math.max(inputLayout:invalidateLayout(), outputLayout:invalidateLayout())
     cell:setSize(cell.size[1], height)
@@ -369,7 +367,79 @@ local function updateProduction(point, originalUpdate, production, groups, ...)
     if not ok then
         error(result, 0)
     end
+    if point.owningPlaceable and production.status == ProductionPoint.PROD_STATUS.RUNNING then
+        PigMixerMaterialFlow.recordDose(point.owningPlaceable, tickInputs)
+    end
     return result
+end
+
+-- The production point exposes finished products to its normal output modes.
+-- Expose raw stock at this specific load trigger while keeping the same farm
+-- access policy, supported trailer compartments, and single stock ledger.
+local function configurePickup(point, groups)
+    local station = point.loadingStation
+    local trigger = station and station.loadTriggers[1]
+    local source = trigger and trigger.source
+    if source == nil or trigger.balancedRawPickup then return end
+    local raw = {}
+    for _, group in ipairs(groups) do
+        for _, crop in ipairs(group.inputs) do raw[crop.source.type] = true end
+    end
+    local storage = point.storage
+    local pickup = {}
+    function pickup:getIsFillAllowedToFarm(farmId)
+        return source:getIsFillAllowedToFarm(farmId)
+    end
+    function pickup:getName() return source:getName() end
+    function pickup:raiseActive()
+        if source.raiseActive then source:raiseActive() end
+    end
+    function pickup:getSupportedFillTypes()
+        local types = {}
+        for id, value in pairs(source:getSupportedFillTypes() or {}) do types[id] = value end
+        for id in pairs(raw) do types[id] = true end
+        return types
+    end
+    function pickup:getAllFillLevels(farmId)
+        local levels = {}
+        for id, level in pairs(source:getAllFillLevels(farmId) or {}) do
+            if not raw[id] then levels[id] = level end
+        end
+        if self:getIsFillAllowedToFarm(farmId) and station:hasFarmAccessToStorage(farmId, storage) then
+            for id in pairs(raw) do
+                local amount = storage:getFillLevel(id)
+                if amount > 0 then levels[id] = amount end
+            end
+        end
+        return levels
+    end
+    function pickup:addFillLevelToFillableObject(vehicle, index, fillType, requested, position, tool)
+        if not raw[fillType] then
+            return source:addFillLevelToFillableObject(vehicle, index, fillType, requested, position, tool)
+        end
+        local farmId = trigger:farmIdForFillableObject(vehicle)
+        if not point.isServer or not self:getIsFillAllowedToFarm(farmId)
+            or not station:hasFarmAccessToStorage(farmId, storage)
+            or not vehicle:getFillUnitAllowsFillType(index, fillType) then return 0 end
+        local available = storage:getFillLevel(fillType)
+        local amount = math.min(available, requested, vehicle:getFillUnitFreeCapacity(index, fillType, farmId))
+        if amount <= 0 then return 0 end
+        local accepted = vehicle:addFillUnitFillLevel(farmId, index, amount, fillType, tool, position)
+        if accepted > 0 then
+            storage:setFillLevel(storage:getFillLevel(fillType) - accepted, fillType)
+        end
+        return accepted
+    end
+    trigger:setSource(pickup)
+    trigger.balancedRawPickup = true
+end
+
+function BalancedPigFeed:onPostFinalizePlacement()
+    local point = self.spec_productionPoint.productionPoint
+    local production = point and point.productionsIdToObj[recipeId]
+    if production and production.balancedPigFeedGroups then
+        configurePickup(point, production.balancedPigFeedGroups)
+    end
 end
 
 function BalancedPigFeed:onLoad()

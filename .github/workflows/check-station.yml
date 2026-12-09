@@ -1,0 +1,36 @@
+name: Check station model
+on:
+  push:
+    paths: ['**.i3d', '**.shapes', '**.dds', '**.xml', '**.lua', '**.zip', 'tools/check_*.py', 'qa/conduit-routes.json', '.github/workflows/check-station.yml']
+  pull_request:
+    paths: ['**.i3d', '**.shapes', '**.dds', '**.xml', '**.lua', '**.zip', 'tools/check_*.py', 'qa/conduit-routes.json', '.github/workflows/check-station.yml']
+permissions:
+  contents: read
+jobs:
+  collision-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: nadine-brinkmann/blender-i3d-importer
+          ref: c1526968b64be9a6e7de04f1c16e2d0a12ce9446
+          path: .qa/i3d
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 embreex==4.4.0.post1
+      - name: Inspect the installable ZIP
+        run: |
+          python tools/check_station.py
+          python tools/check_model_surfaces.py
+          python tools/check_conduits.py
+          python tools/check_drive_covers.py
+          python tools/check_service_routes.py
+          python tools/check_upper_access.py
+          python tools/check_rail_joints.py
+        env:
+          PYTHONPATH: .qa/i3d/blender_i3d_importer
