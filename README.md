@@ -4,9 +4,11 @@
 
 Tip crops into the green mixer. To collect pig food or take an unused ingredient back out, park a compatible trailer directly under the raised spout and select what to load. Withdrawing a crop frees space in its storage group.
 
-[Download the installable mod ZIP for v1.5.3.5](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/releases/download/v1.5.3.5/FS25_PigMixerUABaseGameBalancedRecipe.zip)
+[Download the installable mod ZIP with Silo source detection](https://github.com/Lemmiwinkzzzz/FS25_PigMixerUABaseGameBalancedRecipe/raw/refs/heads/main/FS25_PigMixerUABaseGameBalancedRecipe.zip)
 
 Place the ZIP directly in your FS25 mods folder and enable **Pig Feed Production (Base Game Balanced)** in your save. An existing installation uses the same filename and placeable identity.
+
+In Silo, open the mod's details and select **Link** in the prefilled **GitHub repo** section to enable update checks.
 
 ![Station viewed from the green mixer and overhead trailer loadout](concepts/front-mixer-overhead-loadout/field-test/loader-side.jpg)
 
